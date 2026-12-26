@@ -1,6 +1,7 @@
 [
   {
     "id": "light-flow",
+    "source": "LIGHTKRUSHER/LIGHT-Flow",
     "name": "LIGHT-Flow",
     "category": "apk",
     "version": "v1.0.5",
@@ -36,6 +37,7 @@
   },
   {
     "id": "light-zenith",
+    "source": "LIGHTKRUSHER/LIGHT-Zenith",
     "name": "LIGHT-Zenith",
     "category": "apk",
     "version": "v2.6.0",
@@ -71,6 +73,7 @@
   },
   {
     "id": "light-multitool",
+    "source": "LIGHTKRUSHER/LIGHT-Multitool",
     "name": "LIGHT Multitool",
     "category": "apk",
     "version": "v1.1.0",
@@ -107,6 +110,7 @@
   },
   {
     "id": "light-apex",
+    "source": "LIGHTKRUSHER/LIGHT-APEX",
     "name": "LIGHT-APEX",
     "category": "apk",
     "version": "v7.6",
@@ -142,6 +146,7 @@
   },
   {
     "id": "light-vanguard",
+    "source": "LIGHTKRUSHER/LIGHT-VANGUARD",
     "name": "LIGHT-VANGUARD",
     "category": "apk",
     "version": "v1.0.4",

@@ -1,0 +1,38 @@
+name: Update APK dari GitHub Releases
+
+on:
+  schedule:
+    # Tiap hari 03:00 UTC (10:00 WIB)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-releases
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Cek rilis terbaru & perbarui katalog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-releases.mjs
+
+      - name: Commit & push kalau ada perubahan
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Tidak ada perubahan untuk di-commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: auto-update APK & katalog dari rilis GitHub"
+          git push
