@@ -227,7 +227,9 @@
           "Per-module download counts on every module card and detail sheet, based on GitHub Releases APK asset statistics",
           "Search across module names, tags, versions, and descriptions",
           "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
-          "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch"
+          "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
+          "Native dark neon cyan/violet interface with a custom adaptive icon",
+          "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
         ]
       },
       {
