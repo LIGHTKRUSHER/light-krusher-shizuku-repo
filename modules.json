@@ -198,5 +198,37 @@
         ]
       }
     ]
+  },
+  {
+    "id": "light-repo",
+    "source": "LIGHTKRUSHER/LIGHT-REPO",
+    "name": "LIGHT Repo",
+    "category": "apk",
+    "version": "v1.0.0",
+    "subtitle": "Katalog APK Native",
+    "description": "Aplikasi katalog APK native (Kotlin + Jetpack Compose, tanpa HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi langsung lihat daftar modul, total unduhan di atas, jumlah unduhan tiap modul, cari modul, lihat detail + changelog, lalu unduh dan pasang APK langsung dari aplikasi.",
+    "author": "LIGHT Krusher",
+    "size": "6.3 MB",
+    "updated": "2026-12-26",
+    "requires": "Android 8+ · Tanpa Shizuku untuk katalog",
+    "tags": [
+      "Katalog",
+      "Native",
+      "Compose"
+    ],
+    "file": "./downloads/LIGHT-REPO.apk",
+    "changelog": [
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-26",
+        "changes": [
+          "Daftar modul/APK langsung dari modules.json situs + cache offline",
+          "Total unduhan di bagian atas dan jumlah unduhan tiap modul (statistik GitHub Releases)",
+          "Pencarian modul, detail, kebutuhan perangkat, dan changelog tiap versi",
+          "Unduh APK dengan progress bar, nama file tetap, lalu installer Android terbuka otomatis",
+          "Tema gelap neon cyan/violet khas LIGHT Repo"
+        ]
+      }
+    ]
   }
 ]

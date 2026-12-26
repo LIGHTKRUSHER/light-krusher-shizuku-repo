@@ -12,6 +12,7 @@ Daftar APK (sesuai modules.json):
 - LIGHT-Multitool.apk   LIGHT Multitool v1.1.0
 - LIGHT-APEX.apk        LIGHT-APEX v7.6 — APEX Tuner
 - LIGHT-Vanguard.apk    LIGHT-VANGUARD v1.0.4
+- LIGHT-REPO.apk        LIGHT Repo v1.0.0 — Katalog APK native (Jetpack Compose)
 
 Cara update: cukup rilis versi baru di repo GitHub masing-masing dengan
 asset .apk. Workflow harian akan mengganti isi file di atas dengan APK
