@@ -4,6 +4,10 @@
     "source": "LIGHTKRUSHER/LIGHT-Flow",
     "name": "LIGHT-Flow",
     "category": "apk",
+    "categories": [
+      "shizuku",
+      "performance"
+    ],
     "version": "v1.0.5",
     "subtitle": "Smooth 60Hz Engine",
     "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Ada SMOOTH 60 satu tombol, pilihan refresh rate, Game Boost dengan OS Downscale, dan fine tuning. Dioptimalkan untuk OPPO A53 / ColorOS 12.1.",
@@ -44,6 +48,10 @@
     "source": "LIGHTKRUSHER/LIGHT-Zenith",
     "name": "LIGHT-Zenith",
     "category": "apk",
+    "categories": [
+      "shizuku",
+      "performance"
+    ],
     "version": "v2.6.0",
     "subtitle": "VANTA Edition",
     "description": "Dashboard optimasi non-root, HUD, dan 24 tools untuk ekosistem LIGHT dengan tampilan dark neon-purple VANTA. Berisi 194 fitur dalam 9 grup, Settings Editor, Manual Tuning, dan dukungan 9 bahasa.",
@@ -84,6 +92,11 @@
     "source": "LIGHTKRUSHER/LIGHT-Multitool",
     "name": "LIGHT Multitool",
     "category": "apk",
+    "categories": [
+      "shizuku",
+      "tools",
+      "root"
+    ],
     "version": "v1.1.0",
     "subtitle": "Command Center & Workbench",
     "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, dan Shizuku/Root Workbench. Ada Optic Studio, sensor presisi, Field Utilities, telemetri sistem, dan Security Center dengan kunci biometrik.",
@@ -125,6 +138,11 @@
     "source": "LIGHTKRUSHER/LIGHT-APEX",
     "name": "LIGHT-APEX",
     "category": "apk",
+    "categories": [
+      "shizuku",
+      "performance",
+      "root"
+    ],
     "version": "v7.6",
     "subtitle": "APEX Tuner",
     "description": "Toolkit tuning performa dan game dengan 60 fungsi APEX Tuner: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, dan ROOT GPU Props. 50 fungsi non-root jalan lewat Shizuku, 10 prop GPU root dikunci otomatis di perangkat non-root.",
@@ -165,6 +183,10 @@
     "source": "LIGHTKRUSHER/LIGHT-VANGUARD",
     "name": "LIGHT-VANGUARD",
     "category": "apk",
+    "categories": [
+      "shizuku",
+      "tools"
+    ],
     "version": "v1.0.4",
     "subtitle": "Shizuku Control & Updater",
     "description": "Aplikasi Android dengan kontrol berbasis Shizuku, Shell Terminal, Game Lab, dan update checker bawaan. Mendukung Android 8.0+ dengan lokalisasi 9 bahasa.",
@@ -204,6 +226,9 @@
     "source": "LIGHTKRUSHER/LIGHT-REPO",
     "name": "LIGHT Repo",
     "category": "apk",
+    "categories": [
+      "catalog"
+    ],
     "version": "v1.0.1",
     "subtitle": "Katalog APK Native",
     "description": "Aplikasi katalog APK native (Kotlin + Jetpack Compose, tanpa HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi langsung lihat daftar modul, total unduhan di atas, jumlah unduhan tiap modul, cari modul, lihat detail + changelog, lalu unduh dan pasang APK langsung dari aplikasi.",
