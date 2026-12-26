@@ -5,29 +5,31 @@
     "category": "apk",
     "version": "v1.0.5",
     "subtitle": "Smooth 60Hz Engine",
-    "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Dioptimalkan untuk OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1), tetap jalan di perangkat Android lain.",
+    "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Ada SMOOTH 60 satu tombol, pilihan refresh rate, Game Boost dengan OS Downscale, dan fine tuning. Dioptimalkan untuk OPPO A53 / ColorOS 12.1.",
     "author": "LIGHT Krusher",
-    "size": "6.8 MB",
-    "updated": "2026-12-20",
+    "size": "3.2 MB",
+    "updated": "2026-12-25",
     "requires": "Android 8+ · Shizuku",
-    "tags": ["Smooth", "60Hz", "Shizuku"],
+    "tags": ["Smooth", "60Hz", "Game Boost"],
     "file": "./downloads/LIGHT-Flow-v1.0.5.apk",
     "changelog": [
       {
         "version": "v1.0.5",
-        "date": "2026-12-20",
+        "date": "2026-12-25",
         "changes": [
-          "Tambah tab Game dengan profil per-game",
-          "Optimasi frame pacing di layar 60Hz",
-          "Perbaikan minor pada mode Tuning"
+          "SMOOTH 60 satu tombol: kunci refresh rate 60Hz, animasi 0.5x, matikan blur & scan Wi-Fi/Bluetooth latar",
+          "Game Boost: deteksi game otomatis dan OS Downscale via cmd game downscale",
+          "Fine Tuning: animasi cepat, blur off, Wi-Fi/Bluetooth scan off, Fixed Performance Mode",
+          "Live Summary: refresh rate aktif, suhu & level baterai, RAM bebas, dan dukungan cmd game ROM"
         ]
       },
       {
-        "version": "v1.0.0",
-        "date": "2026-12-02",
+        "version": "v1.0.4",
+        "date": "2026-12-25",
         "changes": [
-          "Rilis awal dengan 4 tab: Beranda, Game, Tuning, Info",
-          "Integrasi layanan Shizuku untuk akses non-root"
+          "Pilihan Refresh Rate Auto / 60 / 90 / 120Hz sesuai mode display perangkat",
+          "Tab bawah 4 menu: Home, Game, Tuning, Info",
+          "Dukungan perangkat OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
         ]
       }
     ]
@@ -38,29 +40,31 @@
     "category": "apk",
     "version": "v2.6.0",
     "subtitle": "VANTA Edition",
-    "description": "Dashboard optimasi non-root, HUD, dan tools untuk ekosistem LIGHT. Tampilan dark neon-purple VANTA dengan 194 fitur dalam 9 grup, 24 tools, dan dukungan 9 bahasa.",
+    "description": "Dashboard optimasi non-root, HUD, dan 24 tools untuk ekosistem LIGHT dengan tampilan dark neon-purple VANTA. Berisi 194 fitur dalam 9 grup, Settings Editor, Manual Tuning, dan dukungan 9 bahasa.",
     "author": "LIGHT Krusher",
-    "size": "12.4 MB",
-    "updated": "2026-12-24",
+    "size": "4.3 MB",
+    "updated": "2026-12-19",
     "requires": "Android 9+ · Shizuku",
     "tags": ["Dashboard", "HUD", "VANTA"],
     "file": "./downloads/LIGHT-Zenith-v2.6.0.apk",
     "changelog": [
       {
         "version": "v2.6.0",
-        "date": "2026-12-24",
+        "date": "2026-12-19",
         "changes": [
-          "Tema VANTA baru untuk seluruh panel",
-          "Tambah 6 tools baru di grup utilitas",
-          "Dukungan bahasa diperluas jadi 9 bahasa"
+          "Manual Tuning: atur refresh rate / target FPS, skala animasi, DPI, dan edit tabel settings via Shizuku",
+          "Settings Editor dengan pencarian, tab per tabel (system, secure, global), dan edit nilai inline",
+          "Perintah Shizuku tambahan: haptic feedback, scan Wi-Fi/Bluetooth, Wi-Fi wakeup, captive portal probe, idle doze, storage fstrim",
+          "Dialog dan banner notifikasi VANTA untuk setiap perubahan"
         ]
       },
       {
         "version": "v2.5.0",
-        "date": "2026-12-10",
+        "date": "2026-12-19",
         "changes": [
-          "HUD overlay lebih hemat baterai",
-          "Perbaikan crash saat rotasi layar"
+          "Rilis VANTA Edition: 194 fitur dalam 9 grup dan 24 tools",
+          "Akses cepat Manual Tuning dari Home, Features, dan Settings",
+          "Label jujur: fitur tanpa perintah otomatis ditandai saved-only, tools info ditandai Info only"
         ]
       }
     ]
@@ -69,23 +73,103 @@
     "id": "light-multitool",
     "name": "LIGHT Multitool",
     "category": "apk",
-    "version": "v1.0.0",
-    "subtitle": "Diagnostics Toolkit",
-    "description": "Multitool diagnostik optik, sensor, akustik, dan sistem dengan Kotlin dan Jetpack Compose. Ada Optic Studio, Lux Meter, Spirit Level, Screen Ruler, Tone Generator, dan telemetri baterai.",
+    "version": "v1.1.0",
+    "subtitle": "Command Center & Workbench",
+    "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, dan Shizuku/Root Workbench. Ada Optic Studio, sensor presisi, Field Utilities, telemetri sistem, dan Security Center dengan kunci biometrik.",
     "author": "LIGHT Krusher",
-    "size": "4.2 MB",
-    "updated": "2026-12-18",
-    "requires": "Android 8+",
-    "tags": ["Tools", "Sensor", "Compose"],
-    "file": "./downloads/LIGHT-Multitool-v1.0.0.apk",
+    "size": "24.0 MB",
+    "updated": "2026-12-16",
+    "requires": "Android 8+ · Shizuku / Root opsional",
+    "tags": ["Tools", "Sensor", "Privacy Vault"],
+    "file": "./downloads/LIGHT-Multitool-v1.1.0.apk",
     "changelog": [
       {
-        "version": "v1.0.0",
-        "date": "2026-12-18",
+        "version": "v1.1.0",
+        "date": "2026-12-16",
         "changes": [
-          "Rilis perdana dengan Material 3",
-          "Optic Studio: strobo 1–20 Hz, SOS, dan lampu variabel",
-          "Telemetri baterai, termal, RAM, dan penyimpanan"
+          "Command Center: status bar SoC live, pencarian tool instan, privilege bridge Standard/Shizuku/Root, preset runner dengan Dry-Run",
+          "Field & Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utilities, Offline Privacy Vault",
+          "System & Lab: telemetri baterai/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+          "Security Center: 3 mode tema, kunci Biometric/PIN, Demo Privacy Mask, FLAG_SECURE, verifikasi SHA-256 APK"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-16",
+        "changes": [
+          "Light Studio: torch brightness, strobo, SOS, Morse, dan screen fill light",
+          "Precision Sensors: Lux meter, spirit level 3-axis, kompas",
+          "Field Utilities: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
+          "Integrasi Shizuku API, biometrics, dan update alerts otomatis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-apex",
+    "name": "LIGHT-APEX",
+    "category": "apk",
+    "version": "v7.6",
+    "subtitle": "APEX Tuner",
+    "description": "Toolkit tuning performa dan game dengan 60 fungsi APEX Tuner: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, dan ROOT GPU Props. 50 fungsi non-root jalan lewat Shizuku, 10 prop GPU root dikunci otomatis di perangkat non-root.",
+    "author": "LIGHT Krusher",
+    "size": "12.2 MB",
+    "updated": "2026-12-21",
+    "requires": "Android 8+ · Shizuku (root opsional)",
+    "tags": ["Tuner", "Game Mode", "GPU"],
+    "file": "./downloads/LIGHT-APEX-v7.6.apk",
+    "changelog": [
+      {
+        "version": "v7.6",
+        "date": "2026-12-21",
+        "changes": [
+          "APEX Tuner Category 1: 60 fungsi dalam tab TUNER lengkap dengan apply/reset per fungsi",
+          "Deteksi root otomatis dan kunci 10 prop GPU root di perangkat non-root",
+          "Changelog tampil di dialog update sebelum mengunduh",
+          "Push FCM otomatis setiap rilis ke topik light_apex_updates"
+        ]
+      },
+      {
+        "version": "v7.5",
+        "date": "2026-12-21",
+        "changes": [
+          "Cek update otomatis ke GitHub Releases saat aplikasi dibuka",
+          "Unduh APK langsung di dalam aplikasi dengan progress bar dan installer Android",
+          "Notifikasi update lokal + FCM dengan tap-to-update"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-vanguard",
+    "name": "LIGHT-VANGUARD",
+    "category": "apk",
+    "version": "v1.0.4",
+    "subtitle": "Shizuku Control & Updater",
+    "description": "Aplikasi Android dengan kontrol berbasis Shizuku, Shell Terminal, Game Lab, dan update checker bawaan. Mendukung Android 8.0+ dengan lokalisasi 9 bahasa.",
+    "author": "LIGHT Krusher",
+    "size": "12.0 MB",
+    "updated": "2026-12-16",
+    "requires": "Android 8+ · Shizuku",
+    "tags": ["Shizuku", "Terminal", "Updater"],
+    "file": "./downloads/LIGHT-Vanguard-v1.0.4.apk",
+    "changelog": [
+      {
+        "version": "v1.0.4",
+        "date": "2026-12-16",
+        "changes": [
+          "Cek rilis GitHub instan, notifikasi pembaruan latar belakang, dan pemicu update FCM",
+          "Pengunduh APK di dalam aplikasi dengan progres langsung",
+          "Dukungan instalasi via Shizuku / Android package installer"
+        ]
+      },
+      {
+        "version": "v1.0.3",
+        "date": "2026-12-15",
+        "changes": [
+          "Lokalisasi penuh 9 bahasa di seluruh layar dan dialog",
+          "Perbaikan diagnostik Wi-Fi Game Lab di Android 10–15+",
+          "Umpan balik error perintah Shizuku + output live di Shell Terminal"
         ]
       }
     ]
@@ -94,30 +178,23 @@
     "id": "light-aim-assist",
     "name": "LIGHT Aim Assist",
     "category": "script",
-    "version": "v1.2.0",
+    "version": "v1.0.0",
     "subtitle": "HTML5 / Canvas Game Module",
-    "description": "Modul JavaScript tanpa dependensi untuk game HTML5/Canvas buatan sendiri. Menyediakan auto-lock musuh, sticky target, cycle target, dan prediksi arah proyektil.",
+    "description": "Modul JavaScript tanpa dependensi untuk game HTML5/Canvas buatan sendiri (2D top-down maupun FPS). Menyediakan auto-lock musuh, sticky target, cycle target, prediksi arah proyektil & zona, dan magnet kamera FPS.",
     "author": "LIGHT Krusher",
-    "size": "14 KB",
-    "updated": "2026-12-22",
+    "size": "13 KB",
+    "updated": "2026-12-25",
     "requires": "Browser modern / Node.js",
-    "tags": ["JavaScript", "Canvas", "Game"],
+    "tags": ["JavaScript", "Canvas", "Aim Assist"],
     "file": "./downloads/light-aim-assist.js",
     "changelog": [
       {
-        "version": "v1.2.0",
-        "date": "2026-12-22",
-        "changes": [
-          "Tambah prediksi arah proyektil dan zona",
-          "Magnet kamera FPS lebih halus",
-          "Contoh integrasi di folder demo"
-        ]
-      },
-      {
         "version": "v1.0.0",
-        "date": "2026-12-15",
+        "date": "2026-12-25",
         "changes": [
-          "Rilis awal: auto-lock, sticky target, cycle target"
+          "Rilis awal 1.0.0: auto-lock, sticky target, dan cycle target",
+          "Prediksi arah proyektil & zona serta magnet kamera FPS",
+          "Demo shooting gallery top-down dan test headless (node test/test.js)"
         ]
       }
     ]
@@ -126,91 +203,23 @@
     "id": "light-perf-guard",
     "name": "LIGHT Perf Guard",
     "category": "script",
-    "version": "v1.1.0",
+    "version": "v1.0.0",
     "subtitle": "Anti Lag Game Loop",
-    "description": "Modul anti patah-patah untuk game HTML5/Canvas: game loop dengan cap FPS, sub-step saat frame berat supaya tidak slow-mo, dan adaptive resolution.",
+    "description": "Modul anti patah-patah untuk game HTML5/Canvas: game loop dengan cap FPS, sub-step saat frame berat supaya tidak slow-mo, dan adaptive resolution. Tanpa dependensi.",
     "author": "LIGHT Krusher",
-    "size": "9 KB",
-    "updated": "2026-12-22",
+    "size": "6.6 KB",
+    "updated": "2026-12-25",
     "requires": "Browser modern / Node.js",
     "tags": ["JavaScript", "Performa", "Game Loop"],
     "file": "./downloads/light-perf-guard.js",
     "changelog": [
       {
-        "version": "v1.1.0",
-        "date": "2026-12-22",
-        "changes": [
-          "Adaptive resolution lebih agresif saat frame drop",
-          "Cap FPS hemat daya di layar 90/120Hz"
-        ]
-      },
-      {
         "version": "v1.0.0",
-        "date": "2026-12-15",
+        "date": "2026-12-25",
         "changes": [
-          "Rilis awal game loop dengan sub-step"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "zenith-60hz-tweak",
-    "name": "Zenith 60Hz Tweak",
-    "category": "tweak",
-    "version": "v1.3.0",
-    "subtitle": "Refresh Rate & Animasi",
-    "description": "Tweak Shizuku buat mengunci refresh rate, merapikan skala animasi, dan mengurangi beban rendering sistem. Cocok dipasangkan dengan LIGHT-Flow.",
-    "author": "LIGHT Krusher",
-    "size": "6 KB",
-    "updated": "2026-12-21",
-    "requires": "Shizuku aktif",
-    "tags": ["Refresh Rate", "Animasi", "Shizuku"],
-    "file": "./downloads/zenith-60hz-tweak.sh",
-    "changelog": [
-      {
-        "version": "v1.3.0",
-        "date": "2026-12-21",
-        "changes": [
-          "Tambah opsi skala animasi 0.5x dan 0.75x",
-          "Backup setelan awal sebelum menerapkan tweak"
-        ]
-      },
-      {
-        "version": "v1.0.0",
-        "date": "2026-12-05",
-        "changes": [
-          "Rilis awal: kunci refresh rate dan kurangi animasi berat"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "thermal-guard-tweak",
-    "name": "Thermal Guard Tweak",
-    "category": "tweak",
-    "version": "v1.1.0",
-    "subtitle": "Suhu & Background Control",
-    "description": "Tweak untuk membatasi aplikasi latar belakang boros dan menjaga suhu perangkat tetap stabil saat main game. Semua perubahan bisa dikembalikan manual.",
-    "author": "LIGHT Krusher",
-    "size": "5 KB",
-    "updated": "2026-12-19",
-    "requires": "Shizuku aktif",
-    "tags": ["Thermal", "Battery", "Shizuku"],
-    "file": "./downloads/thermal-guard-tweak.sh",
-    "changelog": [
-      {
-        "version": "v1.1.0",
-        "date": "2026-12-19",
-        "changes": [
-          "Daftar aplikasi latar belakang bisa dikustomisasi",
-          "Mode hemat daya tambahan untuk sesi game panjang"
-        ]
-      },
-      {
-        "version": "v1.0.0",
-        "date": "2026-12-08",
-        "changes": [
-          "Rilis awal pembatas aplikasi latar belakang"
+          "Rilis awal 1.0.0: game loop dengan cap FPS",
+          "Sub-step saat frame berat supaya tidak slow-mo",
+          "Adaptive resolution untuk menjaga frame rate tetap stabil"
         ]
       }
     ]

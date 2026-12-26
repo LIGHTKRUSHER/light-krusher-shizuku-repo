@@ -1,15 +1,18 @@
 LIGHT Krusher Shizuku Repo — Folder Unduhan
 ===========================================
 
-Taruh file modul di folder ini sesuai nama file yang tertera di modules.json:
+File modul asli yang tersedia di folder ini (sesuai modules.json):
 
-- LIGHT-Flow-v1.0.5.apk
-- LIGHT-Zenith-v2.6.0.apk
-- LIGHT-Multitool-v1.0.0.apk
-- light-aim-assist.js
-- light-perf-guard.js
-- zenith-60hz-tweak.sh
-- thermal-guard-tweak.sh
+APK (diambil dari GitHub Releases LIGHTKRUSHER):
+- LIGHT-Flow-v1.0.5.apk        (LIGHT-Flow v1.0.5 — Smooth 60Hz Engine)
+- LIGHT-Zenith-v2.6.0.apk      (LIGHT-Zenith v2.6.0 — VANTA Edition)
+- LIGHT-Multitool-v1.1.0.apk   (LIGHT Multitool v1.1.0)
+- LIGHT-APEX-v7.6.apk          (LIGHT-APEX v7.6 — APEX Tuner)
+- LIGHT-Vanguard-v1.0.4.apk    (LIGHT-VANGUARD v1.0.4)
+
+Script (dari proyek light-game-toolkit):
+- light-aim-assist.js          (LIGHT Aim Assist v1.0.0)
+- light-perf-guard.js          (LIGHT Perf Guard v1.0.0)
 
 Kalau mau menambah modul baru, edit modules.json lalu samakan field "file"
 dengan nama file di folder ini (contoh: "./downloads/NamaModul.apk").
