@@ -229,11 +229,11 @@
     "categories": [
       "catalog"
     ],
-    "version": "v1.0.2",
+    "version": "v1.0.3",
     "subtitle": "Katalog APK Native",
     "description": "Aplikasi katalog APK native (Kotlin + Jetpack Compose, tanpa HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi langsung lihat daftar modul, total unduhan di atas, jumlah unduhan tiap modul, cari modul, lihat detail + changelog, lalu unduh dan pasang APK langsung dari aplikasi.",
     "author": "LIGHT Krusher",
-    "size": "6.3 MB",
+    "size": "8.0 MB",
     "updated": "2026-12-26",
     "requires": "Android 8+ · Tanpa Shizuku untuk katalog",
     "tags": [
@@ -243,6 +243,20 @@
     ],
     "file": "./downloads/LIGHT-REPO.apk",
     "changelog": [
+      {
+        "version": "v1.0.3",
+        "date": "2026-12-26",
+        "changes": [
+          "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+          "Total download counter displayed at the top of the catalog",
+          "Per-module download counts on every module card and detail sheet, based on GitHub Releases asset statistics",
+          "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+          "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+          "Search across module names, tags, versions, and descriptions",
+          "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+          "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place"
+        ]
+      },
       {
         "version": "v1.0.2",
         "date": "2026-12-26",
