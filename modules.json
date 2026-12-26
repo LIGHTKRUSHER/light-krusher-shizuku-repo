@@ -8,7 +8,7 @@
       "shizuku",
       "performance"
     ],
-    "version": "v1.0.6",
+    "version": "v1.0.7",
     "subtitle": "Smooth 60Hz Engine",
     "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Ada SMOOTH 60 satu tombol, pilihan refresh rate, Game Boost dengan OS Downscale, dan fine tuning. Dioptimalkan untuk OPPO A53 / ColorOS 12.1.",
     "author": "LIGHT Krusher",
@@ -22,6 +22,26 @@
     ],
     "file": "./downloads/LIGHT-Flow.apk",
     "changelog": [
+      {
+        "version": "v1.0.7",
+        "date": "2026-12-26",
+        "changes": [
+          "SMOOTH 60 (one tap): locks refresh rate to 60Hz, 0.5x animations, disables window blur, reduces Wi-Fi/Bluetooth background scans, turns off battery saver, runs Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_backpressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-automatically false, heads-up off), enables performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes other third-party apps to restricted (no force-stop, no kill-all, no trim-caches), and starts Smart Thermal Guard. Restricted debug.sf.* props are logged as skipped, not errors.",
+          "Smart Thermal Guard: lightweight foreground service reads battery temperature every 10s via ACTION_BATTERY_CHANGED. Stage 1 (>=42°C) shows a 3s advisory to remove the case / use a fan; Stage 2 (>=44°C) shows a critical warning + 200ms vibration and automatically runs cmd thermalservice reset; below 40°C it re-applies cmd thermalservice override-status 0. 3-minute cooldown; stops on Restore Defaults.",
+          "Real Game FPS & Temp Overlay (Touch-Through): toggle in Tuning (default OFF, requests SYSTEM_ALERT_WINDOW). Minimal pill [60 FPS | 38°C] at top-right, 50% black background, 11sp monospace, dynamic FPS color (green >=55, yellow 40–54, red <40), flags FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Real FPS every 1s via foreground package detection + dumpsys SurfaceFlinger --list/--latency (SurfaceView/BLAST prioritized), fallback dumpsys gfxinfo framestats, over one persistent Shizuku shell stream.",
+          "Refresh Rate: choose Auto / 60 / 90 / 120Hz based on the display modes detected on your device.",
+          "Game Boost: auto-detects installed games (CODM global/Garena/VNG/Warzone/CN prioritized), add custom games by package name, per-game toggles, OS Downscale via cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x), Apply Game Mode, Compile AOT, and an EXTREME 60 button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+          "Bottom tab bar: 4 tabs — Home, Game, Tuning, Info.",
+          "Fine Tuning: toggles for fast animations, blur off, Wi-Fi/Bluetooth scan off, Real Game FPS & Temp Monitor (Overlay) (off by default), and Fixed Performance Mode (off by default).",
+          "Live Summary: active refresh rate, battery temperature & level, free RAM, active game count, and cmd game support on the ROM.",
+          "In-app Update Checker: auto-checks GitHub Releases on every launch + manual Check Update button in the Info tab; update dialog, APK download via DownloadManager, and in-app install.",
+          "Push Notifications (FCM): release update notifications arrive even when the app is closed, sent to LIGHT-Flow's own flow_updates topic (channel flow_updates, no longer shared with LIGHT-Zenith). Notification title/body automatically follow the phone's system language; Android 13+ notification permission.",
+          "Automatic System Language: follows the phone's locale — Bahasa Indonesia for in/id, English for every other country/locale (UI, notifications, thermal alerts, overlay labels, activity log and dialogs).",
+          "CODM Anti-Stutter Tips + honest notes for OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+          "Backup & Restore Defaults: restores surface pacing props (to 0), runs cmd thermalservice reset, re-enables master sync + heads-up notifications, sets other apps' standby bucket back to working_set, game mode to standard, and stops Thermal Guard.",
+          "Activity Log: every Shizuku command result (✓ / ✗ / –) with expandable details (reliable process wait, no false timeout)."
+        ]
+      },
       {
         "version": "v1.0.6",
         "date": "2026-12-26",
@@ -163,12 +183,12 @@
       "performance",
       "root"
     ],
-    "version": "v7.6",
+    "version": "v7.7",
     "subtitle": "APEX Tuner",
     "description": "Toolkit tuning performa dan game dengan 60 fungsi APEX Tuner: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, dan ROOT GPU Props. 50 fungsi non-root jalan lewat Shizuku, 10 prop GPU root dikunci otomatis di perangkat non-root.",
     "author": "LIGHT Krusher",
     "size": "12.2 MB",
-    "updated": "2026-12-21",
+    "updated": "2026-12-26",
     "requires": "Android 8+ · Shizuku (root opsional)",
     "tags": [
       "Tuner",
@@ -177,6 +197,26 @@
     ],
     "file": "./downloads/LIGHT-APEX.apk",
     "changelog": [
+      {
+        "version": "v7.7",
+        "date": "2026-12-26",
+        "changes": [
+          "Quick Settings Tile \"APEX BOOST\": Apply your saved Battery, Balance, or Maximum profile (Hz lock, FPS cap, render scale, AA, engine config) straight from the notification panel, with live profile/Hz subtitle and Shizuku/root status feedback.",
+          "Home screen profile shortcuts: Battery (60Hz), Balance (90Hz), and Maximum (120Hz + FXAA) shortcuts are registered dynamically and can be pinned to the home screen from GAME › TARGET; tapping one launches LIGHT APEX and applies that profile immediately.",
+          "APEX Tuner — Category 1 (60 functions): New TUNER tab with 60 registry-driven functions across Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props — each with apply/reset, per-game active state, Reset Group, and Reset All Tuner.",
+          "Automatic root detection & locking: Detects root automatically and keeps the 10 root-only GPU props locked with a ROOT badge on non-root devices, while the 50 non-root functions run through Shizuku/ADB.",
+          "Changelog in update dialog: Update notifications and the in-app update dialog now show release highlights before downloading.",
+          "Automatic FCM push on release: Every new release automatically sends an update notification to the light_apex_updates topic.",
+          "Automatic update check: Checks the latest GitHub release on launch and shows an update dialog when a newer version is available.",
+          "In-app APK download: Downloads the new APK directly inside the app with a live progress bar, then opens the Android installer.",
+          "Update notifications: Local notifications when an update is found, plus Firebase Cloud Messaging push notifications to the light_apex_updates topic with tap-to-update support.",
+          "Changelog in update dialog: Displays the release highlights (\"What's New\") inside the update dialog before downloading.",
+          "Automatic release push: GitHub Actions builds, signs, publishes the release, and sends the FCM update notification automatically.",
+          "Game target & profiles: Auto-detects installed games/apps, supports custom package names, and applies Battery, Balance, or Maximum profiles plus Weak-Chip Assist (anti-frame-drop).",
+          "Light APEX Engine: One-tap FPS lock, render scale, anti-aliasing, animation scale, window blur toggle, and War Net lock, with Restore Default System.",
+          "Game driver & graphics engine: Select Default (stock), Game Driver (opt-in boost), Prerelease (dev driver), or System GPU (ANGLE / Native)."
+        ]
+      },
       {
         "version": "v7.6",
         "date": "2026-12-21",
