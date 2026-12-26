@@ -1,0 +1,218 @@
+[
+  {
+    "id": "light-flow",
+    "name": "LIGHT-Flow",
+    "category": "apk",
+    "version": "v1.0.5",
+    "subtitle": "Smooth 60Hz Engine",
+    "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Dioptimalkan untuk OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1), tetap jalan di perangkat Android lain.",
+    "author": "LIGHT Krusher",
+    "size": "6.8 MB",
+    "updated": "2026-12-20",
+    "requires": "Android 8+ · Shizuku",
+    "tags": ["Smooth", "60Hz", "Shizuku"],
+    "file": "./downloads/LIGHT-Flow-v1.0.5.apk",
+    "changelog": [
+      {
+        "version": "v1.0.5",
+        "date": "2026-12-20",
+        "changes": [
+          "Tambah tab Game dengan profil per-game",
+          "Optimasi frame pacing di layar 60Hz",
+          "Perbaikan minor pada mode Tuning"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-02",
+        "changes": [
+          "Rilis awal dengan 4 tab: Beranda, Game, Tuning, Info",
+          "Integrasi layanan Shizuku untuk akses non-root"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-zenith",
+    "name": "LIGHT-Zenith",
+    "category": "apk",
+    "version": "v2.6.0",
+    "subtitle": "VANTA Edition",
+    "description": "Dashboard optimasi non-root, HUD, dan tools untuk ekosistem LIGHT. Tampilan dark neon-purple VANTA dengan 194 fitur dalam 9 grup, 24 tools, dan dukungan 9 bahasa.",
+    "author": "LIGHT Krusher",
+    "size": "12.4 MB",
+    "updated": "2026-12-24",
+    "requires": "Android 9+ · Shizuku",
+    "tags": ["Dashboard", "HUD", "VANTA"],
+    "file": "./downloads/LIGHT-Zenith-v2.6.0.apk",
+    "changelog": [
+      {
+        "version": "v2.6.0",
+        "date": "2026-12-24",
+        "changes": [
+          "Tema VANTA baru untuk seluruh panel",
+          "Tambah 6 tools baru di grup utilitas",
+          "Dukungan bahasa diperluas jadi 9 bahasa"
+        ]
+      },
+      {
+        "version": "v2.5.0",
+        "date": "2026-12-10",
+        "changes": [
+          "HUD overlay lebih hemat baterai",
+          "Perbaikan crash saat rotasi layar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-multitool",
+    "name": "LIGHT Multitool",
+    "category": "apk",
+    "version": "v1.0.0",
+    "subtitle": "Diagnostics Toolkit",
+    "description": "Multitool diagnostik optik, sensor, akustik, dan sistem dengan Kotlin dan Jetpack Compose. Ada Optic Studio, Lux Meter, Spirit Level, Screen Ruler, Tone Generator, dan telemetri baterai.",
+    "author": "LIGHT Krusher",
+    "size": "4.2 MB",
+    "updated": "2026-12-18",
+    "requires": "Android 8+",
+    "tags": ["Tools", "Sensor", "Compose"],
+    "file": "./downloads/LIGHT-Multitool-v1.0.0.apk",
+    "changelog": [
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-18",
+        "changes": [
+          "Rilis perdana dengan Material 3",
+          "Optic Studio: strobo 1–20 Hz, SOS, dan lampu variabel",
+          "Telemetri baterai, termal, RAM, dan penyimpanan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-aim-assist",
+    "name": "LIGHT Aim Assist",
+    "category": "script",
+    "version": "v1.2.0",
+    "subtitle": "HTML5 / Canvas Game Module",
+    "description": "Modul JavaScript tanpa dependensi untuk game HTML5/Canvas buatan sendiri. Menyediakan auto-lock musuh, sticky target, cycle target, dan prediksi arah proyektil.",
+    "author": "LIGHT Krusher",
+    "size": "14 KB",
+    "updated": "2026-12-22",
+    "requires": "Browser modern / Node.js",
+    "tags": ["JavaScript", "Canvas", "Game"],
+    "file": "./downloads/light-aim-assist.js",
+    "changelog": [
+      {
+        "version": "v1.2.0",
+        "date": "2026-12-22",
+        "changes": [
+          "Tambah prediksi arah proyektil dan zona",
+          "Magnet kamera FPS lebih halus",
+          "Contoh integrasi di folder demo"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-15",
+        "changes": [
+          "Rilis awal: auto-lock, sticky target, cycle target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-perf-guard",
+    "name": "LIGHT Perf Guard",
+    "category": "script",
+    "version": "v1.1.0",
+    "subtitle": "Anti Lag Game Loop",
+    "description": "Modul anti patah-patah untuk game HTML5/Canvas: game loop dengan cap FPS, sub-step saat frame berat supaya tidak slow-mo, dan adaptive resolution.",
+    "author": "LIGHT Krusher",
+    "size": "9 KB",
+    "updated": "2026-12-22",
+    "requires": "Browser modern / Node.js",
+    "tags": ["JavaScript", "Performa", "Game Loop"],
+    "file": "./downloads/light-perf-guard.js",
+    "changelog": [
+      {
+        "version": "v1.1.0",
+        "date": "2026-12-22",
+        "changes": [
+          "Adaptive resolution lebih agresif saat frame drop",
+          "Cap FPS hemat daya di layar 90/120Hz"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-15",
+        "changes": [
+          "Rilis awal game loop dengan sub-step"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zenith-60hz-tweak",
+    "name": "Zenith 60Hz Tweak",
+    "category": "tweak",
+    "version": "v1.3.0",
+    "subtitle": "Refresh Rate & Animasi",
+    "description": "Tweak Shizuku buat mengunci refresh rate, merapikan skala animasi, dan mengurangi beban rendering sistem. Cocok dipasangkan dengan LIGHT-Flow.",
+    "author": "LIGHT Krusher",
+    "size": "6 KB",
+    "updated": "2026-12-21",
+    "requires": "Shizuku aktif",
+    "tags": ["Refresh Rate", "Animasi", "Shizuku"],
+    "file": "./downloads/zenith-60hz-tweak.sh",
+    "changelog": [
+      {
+        "version": "v1.3.0",
+        "date": "2026-12-21",
+        "changes": [
+          "Tambah opsi skala animasi 0.5x dan 0.75x",
+          "Backup setelan awal sebelum menerapkan tweak"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-05",
+        "changes": [
+          "Rilis awal: kunci refresh rate dan kurangi animasi berat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thermal-guard-tweak",
+    "name": "Thermal Guard Tweak",
+    "category": "tweak",
+    "version": "v1.1.0",
+    "subtitle": "Suhu & Background Control",
+    "description": "Tweak untuk membatasi aplikasi latar belakang boros dan menjaga suhu perangkat tetap stabil saat main game. Semua perubahan bisa dikembalikan manual.",
+    "author": "LIGHT Krusher",
+    "size": "5 KB",
+    "updated": "2026-12-19",
+    "requires": "Shizuku aktif",
+    "tags": ["Thermal", "Battery", "Shizuku"],
+    "file": "./downloads/thermal-guard-tweak.sh",
+    "changelog": [
+      {
+        "version": "v1.1.0",
+        "date": "2026-12-19",
+        "changes": [
+          "Daftar aplikasi latar belakang bisa dikustomisasi",
+          "Mode hemat daya tambahan untuk sesi game panjang"
+        ]
+      },
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-08",
+        "changes": [
+          "Rilis awal pembatas aplikasi latar belakang"
+        ]
+      }
+    ]
+  }
+]

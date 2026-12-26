@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05070d">
+  <title>LIGHT Krusher Shizuku Repo — Katalog APK, Script &amp; Tweak</title>
+  <meta name="description" content="Katalog repositori APK, script, dan tweak Shizuku buatan LIGHT Krusher. Dilengkapi detail modul, changelog, dan unduhan langsung.">
+  <meta property="og:title" content="LIGHT Krusher Shizuku Repo">
+  <meta property="og:description" content="Kumpulan APK, script, dan tweak Shizuku racikan LIGHT Krusher. Cari modul, baca changelog, lalu unduh langsung.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NCA2NCc+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSdnJyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMSc+PHN0b3Agc3RvcC1jb2xvcj0nIzY3ZThmOScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzNiODJmNicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgcng9JzE2JyBmaWxsPScjMDcwZDE5Jy8+PHJlY3QgeD0nNicgeT0nNicgd2lkdGg9JzUyJyBoZWlnaHQ9JzUyJyByeD0nMTMnIGZpbGw9J3VybCgjZyknLz48cGF0aCBkPSdNMzUgMTIgMTkgMzZoMTFsLTIgMTYgMTctMjVIMzRsMS0xNVonIGZpbGw9JyMwNDExMWMnLz48L3N2Zz4=">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#katalog">Langsung ke katalog modul</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__orb ambient__orb--one"></span>
+    <span class="ambient__orb ambient__orb--two"></span>
+    <span class="ambient__orb ambient__orb--three"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="LIGHT Krusher Shizuku Repo — kembali ke atas">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M13.4 2.2 4.8 13.4a.6.6 0 0 0 .5 1h5.6l-1 7.2a.6.6 0 0 0 1.1.4l8.7-11.3a.6.6 0 0 0-.5-1h-5.6l1-6.9a.6.6 0 0 0-1.2-.6Z"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">LIGHT <strong>Krusher</strong></span>
+          <span class="brand__sub">Shizuku Repo</span>
+        </span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Navigasi utama">
+        <a class="topbar__link" href="#katalog">Katalog</a>
+        <a class="topbar__link" href="#komunitas">Komunitas</a>
+        <span class="status-pill">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          Repo Aktif
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Shizuku Module Repository
+          </p>
+
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__title-light">LIGHT Krusher</span>
+            <span class="hero__title-glow">Shizuku Repo</span>
+          </h1>
+
+          <p class="hero__desc">
+            Kumpulan <strong>APK, script, dan tweak Shizuku</strong> racikan LIGHT Krusher.
+            Cari modul, baca changelog, lalu unduh langsung.
+          </p>
+
+          <form class="search" id="search-form" role="search" autocomplete="off">
+            <button class="search__submit" type="submit" aria-label="Jalankan pencarian">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-3.2-3.2"></path>
+              </svg>
+            </button>
+            <label class="sr-only" for="search-input">Cari modul berdasarkan nama atau kategori</label>
+            <input
+              class="search__input"
+              id="search-input"
+              name="q"
+              type="search"
+              placeholder="Cari nama modul atau kategori…"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              enterkeyhint="search"
+              aria-controls="module-grid"
+            >
+            <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            <button class="search__clear" id="search-clear" type="button" aria-label="Hapus pencarian" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <path d="M6 6l12 12M18 6 6 18"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="filters" role="group" aria-label="Filter kategori modul">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">
+              Semua <span class="filter__count" data-filter-count="all">–</span>
+            </button>
+            <button class="filter" type="button" data-filter="apk" aria-pressed="false">
+              APK <span class="filter__count" data-filter-count="apk">–</span>
+            </button>
+            <button class="filter" type="button" data-filter="script" aria-pressed="false">
+              Script <span class="filter__count" data-filter-count="script">–</span>
+            </button>
+            <button class="filter" type="button" data-filter="tweak" aria-pressed="false">
+              Tweak <span class="filter__count" data-filter-count="tweak">–</span>
+            </button>
+          </div>
+
+          <dl class="hero__stats">
+            <div class="stat">
+              <dt>Modul tersedia</dt>
+              <dd><span data-stat="total">–</span><small>item</small></dd>
+            </div>
+            <div class="stat">
+              <dt>Kategori</dt>
+              <dd><span data-stat="categories">–</span><small>jenis</small></dd>
+            </div>
+            <div class="stat">
+              <dt>Update terakhir</dt>
+              <dd><span data-stat="latest">–</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero__visual" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="terminal__dots"><i></i><i></i><i></i></span>
+              <span class="terminal__title">shizuku://light-krusher-repo</span>
+              <span class="terminal__signal"><i></i>ONLINE</span>
+            </div>
+            <div class="terminal__body">
+              <p><span class="t-prompt">$</span>shizuku status</p>
+              <p class="t-out"><span class="t-ok">✓</span>service aktif · binder terdeteksi</p>
+              <p><span class="t-prompt">$</span>repo list --category all</p>
+              <div class="t-table">
+                <div class="t-row t-row--head"><span>KATEGORI</span><span>MODUL</span></div>
+                <div class="t-row"><span><i class="t-dot t-dot--apk"></i>APK</span><span data-stat="apk">–</span></div>
+                <div class="t-row"><span><i class="t-dot t-dot--script"></i>Script</span><span data-stat="script">–</span></div>
+                <div class="t-row"><span><i class="t-dot t-dot--tweak"></i>Tweak</span><span data-stat="tweak">–</span></div>
+              </div>
+              <p><span class="t-prompt">$</span>whoami</p>
+              <p class="t-out t-out--accent">LIGHT Krusher <span class="t-comment">// author &amp; maintainer</span></p>
+              <p class="t-cursor"><span class="t-prompt">$</span><span class="t-blink"></span></p>
+            </div>
+          </div>
+          <span class="float-chip float-chip--one"><i></i>APK</span>
+          <span class="float-chip float-chip--two"><i></i>Script</span>
+          <span class="float-chip float-chip--three"><i></i>Tweak</span>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG ================= -->
+    <section class="catalog" id="katalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog__head">
+          <div class="catalog__intro">
+            <p class="eyebrow eyebrow--small">// Katalog Modul</p>
+            <h2 class="section-title" id="catalog-title">Pilih modulmu.</h2>
+            <p class="section-desc">Klik kartu untuk melihat detail dan changelog lengkap sebelum mengunduh.</p>
+          </div>
+          <p class="catalog__result" id="result-summary" role="status" aria-live="polite">Memuat katalog…</p>
+        </div>
+
+        <div class="module-grid" id="module-grid" aria-busy="true">
+          <!-- Skeleton loading; akan diganti oleh app.js -->
+          <article class="module-card module-card--skeleton" aria-hidden="true">
+            <div class="module-card__top">
+              <span class="skeleton skeleton--badge"></span>
+              <span class="skeleton skeleton--version"></span>
+            </div>
+            <div class="module-card__identity">
+              <span class="skeleton skeleton--icon"></span>
+              <div class="skeleton-stack">
+                <span class="skeleton skeleton--title"></span>
+                <span class="skeleton skeleton--subtitle"></span>
+              </div>
+            </div>
+            <div class="skeleton-lines">
+              <span class="skeleton skeleton--line"></span>
+              <span class="skeleton skeleton--line skeleton--line-short"></span>
+            </div>
+            <div class="module-card__meta">
+              <span class="skeleton skeleton--meta"></span>
+              <span class="skeleton skeleton--meta skeleton--meta-short"></span>
+            </div>
+            <div class="module-card__footer">
+              <span class="skeleton skeleton--ghost-btn"></span>
+              <span class="skeleton skeleton--action-btn"></span>
+            </div>
+          </article>
+          <article class="module-card module-card--skeleton" aria-hidden="true">
+            <div class="module-card__top">
+              <span class="skeleton skeleton--badge"></span>
+              <span class="skeleton skeleton--version"></span>
+            </div>
+            <div class="module-card__identity">
+              <span class="skeleton skeleton--icon"></span>
+              <div class="skeleton-stack">
+                <span class="skeleton skeleton--title"></span>
+                <span class="skeleton skeleton--subtitle"></span>
+              </div>
+            </div>
+            <div class="skeleton-lines">
+              <span class="skeleton skeleton--line"></span>
+              <span class="skeleton skeleton--line skeleton--line-short"></span>
+            </div>
+            <div class="module-card__meta">
+              <span class="skeleton skeleton--meta"></span>
+              <span class="skeleton skeleton--meta skeleton--meta-short"></span>
+            </div>
+            <div class="module-card__footer">
+              <span class="skeleton skeleton--ghost-btn"></span>
+              <span class="skeleton skeleton--action-btn"></span>
+            </div>
+          </article>
+          <article class="module-card module-card--skeleton" aria-hidden="true">
+            <div class="module-card__top">
+              <span class="skeleton skeleton--badge"></span>
+              <span class="skeleton skeleton--version"></span>
+            </div>
+            <div class="module-card__identity">
+              <span class="skeleton skeleton--icon"></span>
+              <div class="skeleton-stack">
+                <span class="skeleton skeleton--title"></span>
+                <span class="skeleton skeleton--subtitle"></span>
+              </div>
+            </div>
+            <div class="skeleton-lines">
+              <span class="skeleton skeleton--line"></span>
+              <span class="skeleton skeleton--line skeleton--line-short"></span>
+            </div>
+            <div class="module-card__meta">
+              <span class="skeleton skeleton--meta"></span>
+              <span class="skeleton skeleton--meta skeleton--meta-short"></span>
+            </div>
+            <div class="module-card__footer">
+              <span class="skeleton skeleton--ghost-btn"></span>
+              <span class="skeleton skeleton--action-btn"></span>
+            </div>
+          </article>
+        </div>
+
+        <noscript>
+          <div class="notice">
+            <strong>JavaScript nonaktif.</strong> Aktifkan JavaScript di browser kamu agar katalog modul dari
+            <code>modules.json</code> bisa dimuat dan pencarian bisa digunakan.
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER / KOMUNITAS ================= -->
+  <footer class="footer" id="komunitas">
+    <div class="container">
+      <div class="footer__panel">
+        <div class="footer__cta">
+          <p class="eyebrow eyebrow--small">// Komunitas</p>
+          <h2 class="footer__title">Ngobrol, request, atau lapor bug.</h2>
+          <p>Gabung komunitas Telegram LIGHT Krusher atau cek rilisan modul lainnya di Magisk Module.</p>
+        </div>
+        <div class="footer__actions">
+          <a class="btn btn--telegram" href="https://t.me/lightkrushercommunity" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M21.5 3.5 2.8 10.8c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.7 5c.2.7 1.1.9 1.6.3l2.5-2.8 4.4 3.2c.6.4 1.5.1 1.7-.6l2.7-14.5c.2-.9-.7-1.6-1.6-1.3Z"></path>
+              <path d="m7.5 14.2 11-7.7-8.2 8.9-.3 3.4"></path>
+            </svg>
+            <span>Telegram Community</span>
+          </a>
+          <a class="btn btn--ghost" href="https://www.magiskmodule.com/author/lightkrusher" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3Z"></path>
+            </svg>
+            <span>Magisk Module</span>
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/LIGHTKRUSHER" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <a class="brand brand--footer" href="#top" aria-label="LIGHT Krusher Shizuku Repo — kembali ke atas">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M13.4 2.2 4.8 13.4a.6.6 0 0 0 .5 1h5.6l-1 7.2a.6.6 0 0 0 1.1.4l8.7-11.3a.6.6 0 0 0-.5-1h-5.6l1-6.9a.6.6 0 0 0-1.2-.6Z"/></svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">LIGHT <strong>Krusher</strong></span>
+            <span class="brand__sub">Shizuku Repo</span>
+          </span>
+        </a>
+
+        <p class="footer__copy">Copyright © <span id="year">2026</span> <strong>LIGHT Krusher</strong>. All rights reserved.</p>
+
+        <nav class="footer__social" aria-label="Tautan sosial dan komunitas">
+          <a class="social-btn" href="https://t.me/lightkrushercommunity" target="_blank" rel="noopener noreferrer" aria-label="Telegram Community LIGHT Krusher" title="Telegram Community">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M21.5 3.5 2.8 10.8c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.7 5c.2.7 1.1.9 1.6.3l2.5-2.8 4.4 3.2c.6.4 1.5.1 1.7-.6l2.7-14.5c.2-.9-.7-1.6-1.6-1.3Z"></path>
+              <path d="m7.5 14.2 11-7.7-8.2 8.9-.3 3.4"></path>
+            </svg>
+          </a>
+          <a class="social-btn" href="https://www.magiskmodule.com/author/lightkrusher" target="_blank" rel="noopener noreferrer" aria-label="Magisk Module Author LIGHT Krusher" title="Magisk Module Author">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3Z"></path>
+            </svg>
+          </a>
+          <a class="social-btn" href="https://github.com/LIGHTKRUSHER" target="_blank" rel="noopener noreferrer" aria-label="GitHub LIGHTKRUSHER" title="GitHub LIGHTKRUSHER">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+
+      <p class="footer__disclaimer">
+        Proyek komunitas independen. Tidak berafiliasi dengan Shizuku, Magisk, atau Android.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DETAIL ================= -->
+  <dialog class="modal" id="detail-modal" aria-labelledby="modal-title" aria-describedby="modal-desc">
+    <div class="modal__panel" id="modal-panel">
+      <div class="modal__accent" aria-hidden="true"></div>
+
+      <div class="modal__header">
+        <div class="modal__tags" id="modal-tags"></div>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Tutup detail modul">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal__scroll" id="modal-scroll">
+        <div class="modal__intro">
+          <div class="modal__icon" id="modal-icon" aria-hidden="true"></div>
+          <div class="modal__heading">
+            <p class="modal__kicker">Detail Modul</p>
+            <h2 class="modal__title" id="modal-title">Detail Modul</h2>
+            <p class="modal__author">
+              oleh <strong id="modal-author">LIGHT Krusher</strong>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="m8.2 12.2 2.5 2.5 5.2-5.4"></path>
+              </svg>
+            </p>
+          </div>
+        </div>
+
+        <p class="modal__desc" id="modal-desc"></p>
+
+        <div class="modal__facts" id="modal-facts"></div>
+
+        <section class="changelog" aria-labelledby="changelog-title">
+          <div class="changelog__head">
+            <h3 id="changelog-title">Changelog</h3>
+            <span class="changelog__count" id="modal-changelog-count"></span>
+          </div>
+          <ol class="changelog__list" id="modal-changelog"></ol>
+        </section>
+      </div>
+
+      <div class="modal__footer">
+        <div class="modal__file">
+          <span class="modal__file-label">Lokasi file</span>
+          <code id="modal-file">./downloads/</code>
+        </div>
+        <a class="btn btn--primary modal__download" id="modal-download" href="#" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 4v11"></path>
+            <path d="m7.5 11 4.5 4.5 4.5-4.5"></path>
+            <path d="M5 20h14"></path>
+          </svg>
+          <span>Download Sekarang</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
