@@ -254,7 +254,13 @@
           "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
           "Search across module names, tags, versions, and descriptions",
           "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
-          "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place"
+          "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+          "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+          "New neon lightning app icon and header logo from LIGHT branding",
+          "Footer social links: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+          "FCM push notifications for new LIGHT Repo releases (topic `light_repo_updates`)",
+          "Native dark neon cyan/violet interface",
+          "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
         ]
       },
       {

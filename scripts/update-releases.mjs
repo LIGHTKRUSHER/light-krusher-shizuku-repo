@@ -66,7 +66,7 @@ function parseChangelog(body) {
     if (!text || text.length < 4) continue;
     if (/^(add files via upload|co-authored-by)/i.test(text)) continue;
     if (!changes.includes(text)) changes.push(text);
-    if (changes.length >= 8) break;
+    if (changes.length >= 14) break;
   }
 
   if (changes.length === 0) {
