@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 /**
  * Cek GitHub Releases terbaru untuk setiap modul yang punya field "source".
- * Kalau ada versi baru: unduh APK terbaru, ganti file lama, perbarui
- * version / size / updated / file / changelog di modules.json.
+ * Kalau ada versi baru: unduh APK terbaru dan TIMPA file APK yang sama
+ * (nama file di modules.json tidak berubah), lalu perbarui
+ * version / size / updated / changelog di modules.json.
+ * Kalau versi di rilis masih sama, tidak ada file yang disentuh.
  *
  * Pemakaian: node scripts/update-releases.mjs [--dry-run]
  */
-import { readFile, writeFile, unlink } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const API = 'https://api.github.com';
@@ -88,7 +90,7 @@ function relativeFile(mod) {
   return String(mod.file || '').replace(/^\.\//, '');
 }
 
-async function updateModule(mod, modules) {
+async function updateModule(mod) {
   const res = await request(`${API}/repos/${mod.source}/releases/latest`);
   const release = await res.json();
   const version = normalizeVersion(release.tag_name);
@@ -109,14 +111,14 @@ async function updateModule(mod, modules) {
     return false;
   }
 
-  const oldRel = relativeFile(mod);
-  const newRel = `downloads/${asset.name}`;
+  const currentRel = relativeFile(mod);
+  const targetRel = currentRel || `downloads/${asset.name}`;
   const updated = String(release.published_at || release.created_at || new Date().toISOString()).slice(0, 10);
   const changes = parseChangelog(release.body);
 
   console.log(`  + update ${current || '(kosong)'} -> ${version}`);
   console.log(`    asset : ${asset.name} (${asset.size} bytes)`);
-  console.log(`    file  : ${oldRel || '-'} -> ${newRel}`);
+  console.log(`    file  : ${targetRel} (ditimpa, nama file tetap)`);
 
   if (!DRY_RUN) {
     const download = await request(asset.url, { Accept: 'application/octet-stream' });
@@ -127,21 +129,12 @@ async function updateModule(mod, modules) {
     if (buffer.length !== asset.size) {
       console.warn(`    ! ukuran unduhan ${buffer.length} beda dari metadata ${asset.size}`);
     }
-    await writeFile(path.join(ROOT, newRel), buffer);
-
-    const stillUsed = modules.some((other) => other !== mod && relativeFile(other) === oldRel);
-    if (oldRel && oldRel !== newRel && oldRel.startsWith('downloads/') && !stillUsed) {
-      try {
-        await unlink(path.join(ROOT, oldRel));
-        console.log(`    - file lama dihapus: ${oldRel}`);
-      } catch (error) {
-        if (error.code !== 'ENOENT') throw error;
-      }
-    }
+    await writeFile(path.join(ROOT, targetRel), buffer);
+    console.log(`    - ${targetRel} ditimpa (${formatSize(buffer.length)})`);
   }
 
   mod.version = version;
-  mod.file = `./${newRel}`;
+  mod.file = `./${targetRel}`;
   mod.size = formatSize(asset.size);
   mod.updated = updated;
 
@@ -166,7 +159,7 @@ async function main() {
   for (const mod of targets) {
     console.log(`== ${mod.name} (${mod.source})`);
     try {
-      if (await updateModule(mod, modules)) changed = true;
+      if (await updateModule(mod)) changed = true;
     } catch (error) {
       console.error(`  ! gagal: ${error.message}`);
       failures.push(`${mod.name}: ${error.message}`);

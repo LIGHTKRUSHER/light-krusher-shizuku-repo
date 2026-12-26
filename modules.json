@@ -11,8 +11,12 @@
     "size": "3.2 MB",
     "updated": "2026-12-25",
     "requires": "Android 8+ · Shizuku",
-    "tags": ["Smooth", "60Hz", "Game Boost"],
-    "file": "./downloads/LIGHT-Flow-v1.0.5.apk",
+    "tags": [
+      "Smooth",
+      "60Hz",
+      "Game Boost"
+    ],
+    "file": "./downloads/LIGHT-Flow.apk",
     "changelog": [
       {
         "version": "v1.0.5",
@@ -47,8 +51,12 @@
     "size": "4.3 MB",
     "updated": "2026-12-19",
     "requires": "Android 9+ · Shizuku",
-    "tags": ["Dashboard", "HUD", "VANTA"],
-    "file": "./downloads/LIGHT-Zenith-v2.6.0.apk",
+    "tags": [
+      "Dashboard",
+      "HUD",
+      "VANTA"
+    ],
+    "file": "./downloads/LIGHT-Zenith.apk",
     "changelog": [
       {
         "version": "v2.6.0",
@@ -83,8 +91,12 @@
     "size": "24.0 MB",
     "updated": "2026-12-16",
     "requires": "Android 8+ · Shizuku / Root opsional",
-    "tags": ["Tools", "Sensor", "Privacy Vault"],
-    "file": "./downloads/LIGHT-Multitool-v1.1.0.apk",
+    "tags": [
+      "Tools",
+      "Sensor",
+      "Privacy Vault"
+    ],
+    "file": "./downloads/LIGHT-Multitool.apk",
     "changelog": [
       {
         "version": "v1.1.0",
@@ -120,8 +132,12 @@
     "size": "12.2 MB",
     "updated": "2026-12-21",
     "requires": "Android 8+ · Shizuku (root opsional)",
-    "tags": ["Tuner", "Game Mode", "GPU"],
-    "file": "./downloads/LIGHT-APEX-v7.6.apk",
+    "tags": [
+      "Tuner",
+      "Game Mode",
+      "GPU"
+    ],
+    "file": "./downloads/LIGHT-APEX.apk",
     "changelog": [
       {
         "version": "v7.6",
@@ -156,8 +172,12 @@
     "size": "12.0 MB",
     "updated": "2026-12-16",
     "requires": "Android 8+ · Shizuku",
-    "tags": ["Shizuku", "Terminal", "Updater"],
-    "file": "./downloads/LIGHT-Vanguard-v1.0.4.apk",
+    "tags": [
+      "Shizuku",
+      "Terminal",
+      "Updater"
+    ],
+    "file": "./downloads/LIGHT-Vanguard.apk",
     "changelog": [
       {
         "version": "v1.0.4",
@@ -175,56 +195,6 @@
           "Lokalisasi penuh 9 bahasa di seluruh layar dan dialog",
           "Perbaikan diagnostik Wi-Fi Game Lab di Android 10–15+",
           "Umpan balik error perintah Shizuku + output live di Shell Terminal"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "light-aim-assist",
-    "name": "LIGHT Aim Assist",
-    "category": "script",
-    "version": "v1.0.0",
-    "subtitle": "HTML5 / Canvas Game Module",
-    "description": "Modul JavaScript tanpa dependensi untuk game HTML5/Canvas buatan sendiri (2D top-down maupun FPS). Menyediakan auto-lock musuh, sticky target, cycle target, prediksi arah proyektil & zona, dan magnet kamera FPS.",
-    "author": "LIGHT Krusher",
-    "size": "13 KB",
-    "updated": "2026-12-25",
-    "requires": "Browser modern / Node.js",
-    "tags": ["JavaScript", "Canvas", "Aim Assist"],
-    "file": "./downloads/light-aim-assist.js",
-    "changelog": [
-      {
-        "version": "v1.0.0",
-        "date": "2026-12-25",
-        "changes": [
-          "Rilis awal 1.0.0: auto-lock, sticky target, dan cycle target",
-          "Prediksi arah proyektil & zona serta magnet kamera FPS",
-          "Demo shooting gallery top-down dan test headless (node test/test.js)"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "light-perf-guard",
-    "name": "LIGHT Perf Guard",
-    "category": "script",
-    "version": "v1.0.0",
-    "subtitle": "Anti Lag Game Loop",
-    "description": "Modul anti patah-patah untuk game HTML5/Canvas: game loop dengan cap FPS, sub-step saat frame berat supaya tidak slow-mo, dan adaptive resolution. Tanpa dependensi.",
-    "author": "LIGHT Krusher",
-    "size": "6.6 KB",
-    "updated": "2026-12-25",
-    "requires": "Browser modern / Node.js",
-    "tags": ["JavaScript", "Performa", "Game Loop"],
-    "file": "./downloads/light-perf-guard.js",
-    "changelog": [
-      {
-        "version": "v1.0.0",
-        "date": "2026-12-25",
-        "changes": [
-          "Rilis awal 1.0.0: game loop dengan cap FPS",
-          "Sub-step saat frame berat supaya tidak slow-mo",
-          "Adaptive resolution untuk menjaga frame rate tetap stabil"
         ]
       }
     ]
