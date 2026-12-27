@@ -216,6 +216,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.8",
+          "changes": [
+            "Áp dụng & Xác minh + Bảo vệ khôi phục an toàn khi gặp sự cố: Mọi cài đặt/ghi prop đều được đọc lại sau khi áp dụng và reported là \"đã áp dụng & xác minh\" hoặc \"không có hiệu lực\"; các giá trị ban đầu được chụp nhanh trước tiên, với tính năng tự động khôi phục khi gặp sự cố, khôi phục trong thời gian khởi động, khôi phục HỆ THỐNG MẶC ĐỊNH KHÔI PHỤC trong ứng dụng và hành động thông báo KHÔI PHỤC TẤT CẢ liên tục.",
+            "Kiểm tra Ping & Jitter (War Net): Chẩn đoán độ trễ TCP mới trong TOOLS > NETWORK với cài đặt trước Cloudflare/Google/Quad9 hoặc máy chủ: cổng tùy chỉnh, tiến trình trực tiếp, độ trễ tối thiểu/trung bình/tối đa, giật hình, mất gói và đánh giá chất lượng kết nối.",
+            "Ô cài đặt nhanh \"APEX BOOST\": Áp dụng cấu hình Pin, Số dư hoặc Tối đa đã lưu của bạn (khóa Hz, giới hạn FPS, tỷ lệ hiển thị, AA, cấu hình động cơ) ngay từ bảng thông báo, với cấu hình trực tiếp/phụ đề Hz và phản hồi trạng thái Shizuku/root.",
+            "Phím tắt cấu hình màn hình chính: Phím tắt Pin (60Hz), Cân bằng (90Hz) và Tối đa (120Hz + FXAA) được đăng ký động và có thể được ghim vào màn hình chính từ GAME > TARGET; nhấn một cái sẽ khởi chạy LIGHT APEX và áp dụng cấu hình đó ngay lập tức.",
+            "Bộ điều chỉnh APEX — Danh mục 1 (60 chức năng): Tab TUNER mới với 60 chức năng dựa trên đăng ký trong Chế độ trò chơi, Trình điều khiển & Lớp phủ, Nguồn & Chính sách, SF/HWUI/EGL và ROOT GPU Đạo cụ - mỗi chức năng có áp dụng/đặt lại, trạng thái hoạt động cho mỗi trò chơi, Nhóm đặt lại và Đặt lại tất cả bộ điều chỉnh.",
+            "Tự động phát hiện và khóa root: Tự động phát hiện root và khóa 10 đạo cụ root chỉ GPU bằng huy hiệu ROOT trên các thiết bị non-root, trong khi 50 non-root chức năng chạy qua Shizuku/ADB.",
+            "Nhật ký thay đổi trong hộp thoại cập nhật: Thông báo cập nhật và hộp thoại cập nhật trong ứng dụng hiện hiển thị mức phát hành caolight trước khi tải xuống.",
+            "Tự động phát hành FCM tự động: Mỗi bản phát hành mới sẽ tự động gửi thông báo cập nhật đến chủ đề light_apex_updates.",
+            "Kiểm tra cập nhật tự động: Kiểm tra bản phát hành GitHub mới nhất khi khởi chạy và hiển thị hộp thoại cập nhật khi có phiên bản mới hơn.",
+            "Tải xuống trong ứng dụng APK: Tải xuống APK mới ngay bên trong ứng dụng bằng thanh tiến trình trực tiếp, sau đó mở trình cài đặt Android.",
+            "Thông báo cập nhật: Thông báo cục bộ khi tìm thấy bản cập nhật, cùng với thông báo đẩy Nhắn tin qua đám mây của Firebase đến chủ đề light_apex_updates với hỗ trợ nhấn để cập nhật.",
+            "Nhật ký thay đổi trong hộp thoại cập nhật: Hiển thị mức phát hành caolights (\"Có gì mới\") trong hộp thoại cập nhật trước khi tải xuống.",
+            "Đẩy bản phát hành tự động: GitHub Actions xây dựng, ký, xuất bản bản phát hành và tự động gửi thông báo cập nhật FCM.",
+            "Mục tiêu và cấu hình trò chơi: Tự động phát hiện các trò chơi/ứng dụng đã cài đặt, hỗ trợ tên gói tùy chỉnh và áp dụng các cấu hình Pin, Số dư hoặc Tối đa cộng với Hỗ trợ chip yếu (chống frame-drop).",
+            "Light Công cụ APEX: Khóa một chạm FPS, tỷ lệ hiển thị, khử răng cưa, tỷ lệ hoạt ảnh, chuyển đổi làm mờ cửa sổ và khóa War Net, với Hệ thống khôi phục mặc định.",
+            "Trình điều khiển trò chơi và công cụ đồ họa: Chọn Mặc định (có sẵn), Trình điều khiển trò chơi (tăng cường chọn tham gia), Phát hành trước (trình điều khiển nhà phát triển) hoặc Hệ thống GPU (ANGLE / Bản địa).",
+            "Tốc độ làm mới & khóa FPS: Khóa tốc độ làm mới lên tới 144Hz có thể áp dụng ngay lập tức.",
+            "Tỷ lệ kết xuất & khử răng cưa: Tỷ lệ kết xuất có thể điều chỉnh với các chế độ Tắt AA, Vulkan FXAA và 4x MSAA.",
+            "Tất cả các cài đặt trước Sensi Pro: Precision, Balanced và Ultra Flick; tốc độ con trỏ, micro-aim trượt chạm, thời gian chạm/nhiều/nhấn lâu, Aim Hold Micro-Lock, Hiển thị phản hồi khi chạm, áp dụng và đặt lại.",
+            "Bộ điều chỉnh Nhiệt & CPU/GPU: Cấu hình Cool Save, Balanced, Performance và Extreme War (bỏ qua nhiệt)."
+          ]
+        },
+        {
           "version": "v7.7",
           "changes": [
             "Ô cài đặt nhanh \"APEX BOOST\": Áp dụng cấu hình Pin, Số dư hoặc Tối đa đã lưu của bạn (khóa Hz, giới hạn FPS, tỷ lệ hiển thị, AA, cấu hình động cơ) ngay từ bảng thông báo, với cấu hình trực tiếp/phụ đề Hz và phản hồi trạng thái Shizuku/root.",
@@ -292,6 +317,47 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lần tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub phát hành cho APK, ZIP và nội dung HTML",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
+            "Các lượt tải xuống trong ứng dụng APK và plugin ZIP sẽ chuyển trực tiếp đến nội dung GitHub Releases, vì vậy mọi lượt tải xuống từ LIGHT Repo đều được tính vào số liệu thống kê phát hành; tên tập tin địa phương vẫn ổn định",
+            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
+            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
+            "Liên kết xã hội ở chân trang với các biểu tượng thương hiệu: nhóm Telegram, Magisk Hồ sơ mô-đun, GitHub và trang web LIGHT",
+            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề light_repo_updates)",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản",
+            "Bản địa hóa giao diện người dùng đầy đủ bằng 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
+            "Nội dung danh mục (phụ đề, mô tả, yêu cầu, thẻ và nhật ký thay đổi) được dịch tự động bất cứ khi nào plugin APK hoặc AxManager mới vào danh mục, với bộ đệm ngoại tuyến cho ngôn ngữ đang hoạt động"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lần tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub phát hành cho APK, ZIP và nội dung HTML",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
+            "Các lượt tải xuống trong ứng dụng APK và plugin ZIP sẽ chuyển trực tiếp đến nội dung GitHub Releases, vì vậy mọi lượt tải xuống từ LIGHT Repo đều được tính vào số liệu thống kê phát hành; tên tập tin địa phương vẫn ổn định",
+            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
+            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
+            "Liên kết xã hội ở chân trang với các biểu tượng thương hiệu: nhóm Telegram, Magisk Hồ sơ mô-đun, GitHub và trang web LIGHT",
+            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề light_repo_updates)",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản",
+            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
@@ -346,32 +412,6 @@
             "Liên kết xã hội ở chân trang: Nhóm Telegram, hồ sơ mô-đun Magisk, GitHub và trang web LIGHT",
             "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề `light_repo_updates`)",
             "Giao diện màu lục lam/tím neon đậm nguyên bản",
-            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
-          ]
-        },
-        {
-          "version": "v1.0.2",
-          "changes": [
-            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
-            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
-            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên thống kê tài sản GitHub Releases APK",
-            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
-            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
-            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
-            "Trình tải xuống trong ứng dụng APK với thanh tiến trình, tên tệp ổn định và tự động khởi chạy trình cài đặt gói Android",
-            "Giao diện màu lục lam/tím neon đậm nguyên bản với biểu tượng thích ứng tùy chỉnh"
-          ]
-        },
-        {
-          "version": "v1.0.1",
-          "changes": [
-            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
-            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
-            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên thống kê tài sản GitHub Releases APK",
-            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
-            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
-            "Trình tải xuống trong ứng dụng APK với thanh tiến trình, tên tệp ổn định và tự động khởi chạy trình cài đặt gói Android",
-            "Giao diện màu lục lam/tím neon đậm nguyên bản với biểu tượng thích ứng tùy chỉnh",
             "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
           ]
         }

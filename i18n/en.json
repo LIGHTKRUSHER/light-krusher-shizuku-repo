@@ -216,6 +216,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.8",
+          "changes": [
+            "Apply & Verify + Crash-Safe Restore Guard: Every settings/prop write is read back after applying and reported as \"applied & verified\" or \"no effect\"; original values ​​are snapshotted first, with crash auto-recovery, boot-time restore, in-app RESTORE DEFAULT SYSTEM rollback, and a persistent RESTORE ALL notification action.",
+            "Ping & Jitter Test (War Net): New TCP latency diagnostic in TOOLS › NETWORK with Cloudflare/Google/Quad9 presets or custom host:port, live progress, min/avg/max latency, jitter, packet loss, and a connection-quality verdict.",
+            "Quick Settings Tile \"APEX BOOST\": Apply your saved Battery, Balance, or Maximum profile (Hz lock, FPS cap, render scale, AA, engine config) straight from the notification panel, with live profile/Hz subtitle and Shizuku/root status feedback.",
+            "Home screen profile shortcuts: Battery (60Hz), Balance (90Hz), and Maximum (120Hz + FXAA) shortcuts are registered dynamically and can be pinned to the home screen from GAME › TARGET; tapping one launches LIGHT APEX and applies that profile immediately.",
+            "APEX Tuner — Category 1 (60 functions): New TUNER tab with 60 registry-driven functions across Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props — each with apply/reset, per-game active state, Reset Group, and Reset All Tuner.",
+            "Automatic root detection & locking: Detects root automatically and keeps the 10 root-only GPU props locked with a ROOT badge on non-root devices, while the 50 non-root functions run through Shizuku/ADB.",
+            "Changelog in update dialog: Update notifications and the in-app update dialog now show release highlights before downloading.",
+            "Automatic FCM push on release: Every new release automatically sends an update notification to the light_apex_updates topic.",
+            "Automatic update check: Checks the latest GitHub release on launch and shows an update dialog when a newer version is available.",
+            "In-app APK download: Downloads the new APK directly inside the app with a live progress bar, then opens the Android installer.",
+            "Update notifications: Local notifications when an update is found, plus Firebase Cloud Messaging push notifications to the light_apex_updates topic with tap-to-update support.",
+            "Changelog in update dialog: Displays the release highlights (\"What's New\") in the update dialog before downloading.",
+            "Automatic release push: GitHub Actions builds, signs, publishes the release, and sends the FCM update notification automatically.",
+            "Game target & profiles: Auto-detects installed games/apps, supports custom package names, and applies Battery, Balance, or Maximum profiles plus Weak-Chip Assist (anti-frame-drop).",
+            "Light APEX Engine: One-tap FPS lock, render scale, anti-aliasing, animation scale, window blur toggle, and War Net lock, with Restore Default System.",
+            "Game driver & graphics engine: Select Default (stock), Game Driver (opt-in boost), Prerelease (dev driver), or System GPU (ANGLE / Native).",
+            "Refresh rate & FPS lock: Up to 144Hz refresh-rate lock with instant apply.",
+            "Render scale & anti-aliasing: Adjustable render scale with AA Off, Vulkan FXAA, and 4x MSAA modes.",
+            "All Sensi Pro: Precision, Balanced, and Ultra Flick presets; pointer speed, touch slop micro-aim, tap/multi/long-press timing, Aim Hold Micro-Lock, Show Touch Feedback, apply and reset.",
+            "Thermal & CPU/GPU tuner: Cool Save, Balanced, Performance, and Extreme War (thermal bypass) profiles."
+          ]
+        },
+        {
           "version": "v7.7",
           "changes": [
             "Quick Settings Tile \"APEX BOOST\": Apply your saved Battery, Balance, or Maximum profile (Hz lock, FPS cap, render scale, AA, engine config) straight from the notification panel, with live profile/Hz subtitle and Shizuku/root status feedback.",
@@ -292,6 +317,47 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases asset statistics for APK, ZIP, and HTML assets",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+            "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+            "In-app APK and plugin ZIP downloads go directly to GitHub Releases assets, so every download from LIGHT Repo counts in the release statistics; local filenames stay stable",
+            "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+            "New neon lightning app icon and header logo from LIGHT branding",
+            "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+            "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Full UI localization in 9 languages: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, and Malay",
+            "Catalog content (subtitles, descriptions, requirements, tags, and changelogs) is translated automatically whenever a new APK or AxManager plugin enters the catalog, with offline cache for the active language"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases asset statistics for APK, ZIP, and HTML assets",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+            "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+            "In-app APK and plugin ZIP downloads go directly to GitHub Releases assets, so every download from LIGHT Repo counts in the release statistics; local filenames stay stable",
+            "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+            "New neon lightning app icon and header logo from LIGHT branding",
+            "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+            "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
@@ -346,32 +412,6 @@
             "Footer social links: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
             "FCM push notifications for new LIGHT Repo releases (topic `light_repo_updates`)",
             "Native dark neon cyan/violet interface",
-            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
-          ]
-        },
-        {
-          "version": "v1.0.2",
-          "changes": [
-            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
-            "Total download counter displayed at the top of the catalog",
-            "Per-module download counts on each module card and detail sheet, based on GitHub Releases APK asset statistics",
-            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, Performance, Tools, Optional Root, Catalog)",
-            "Search across module names, tags, versions, and descriptions",
-            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
-            "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
-            "Native dark neon cyan/violet interface with a custom adaptive icon"
-          ]
-        },
-        {
-          "version": "v1.0.1",
-          "changes": [
-            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
-            "Total download counter displayed at the top of the catalog",
-            "Per-module download counts on each module card and detail sheet, based on GitHub Releases APK asset statistics",
-            "Search across module names, tags, versions, and descriptions",
-            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
-            "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
-            "Native dark neon cyan/violet interface with a custom adaptive icon",
             "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
           ]
         }

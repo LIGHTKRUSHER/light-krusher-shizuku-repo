@@ -216,6 +216,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.8",
+          "changes": [
+            "Mag-apply at I-verify + Crash-Safe Restore Guard: Ang bawat setting/prop write ay binabasa pagkatapos mag-apply at repona-rate bilang \"inilapat at na-verify\" o \"walang epekto\"; unang na-snapshot ang mga orihinal na value, na may crash auto-recovery, boot-time restore, in-app RESTORE DEFAULT SYSTEM rollback, at patuloy na RESTORE ALL notification action.",
+            "Ping & Jitter Test (War Net): Bagong TCP latency diagnostic sa TOOLS › NETWORK na may Cloudflare/Google/Quad9 preset o custom na host:port, live na progress, min/avg/max latency, jitter, packet loss, at isang hatol na may kalidad ng koneksyon.",
+            "Quick Settings Tile \"APEX BOOST\": Ilapat ang iyong naka-save na Baterya, Balanse, o Maximum na profile (Hz lock, FPS cap, render scale, AA, engine config) mula mismo sa notification panel, na may live na profile/Hz subtitle at Shizuku/root status feedback.",
+            "Mga shortcut sa profile sa home screen: Ang mga shortcut ng Baterya (60Hz), Balanse (90Hz), at Maximum (120Hz + FXAA) ay dynamic na nakarehistro at maaaring i-pin sa home screen mula sa GAME › TARGET; Ang pag-tap sa isa ay naglulunsad ng LIGHT APEX at inilalapat kaagad ang profile na iyon.",
+            "APEX Tuner — Kategorya 1 (60 function): Bagong TUNER tab na may 60 registry-driven na function sa Game Mode, Driver at Overlay, Power & Policy, SF/HWUI/EGL, at ROOT GPU Props — bawat isa ay may apply/reset, per-game active state, Reset Group, at Reset All Tuner.",
+            "Awtomatikong root pag-detect at pag-lock: Awtomatikong nakikita ang root at pinapanatili ang 10 root-lamang GPU na props na naka-lock gamit ang isang ROOT badge sa non-root na device, habang tumatakbo ang 50 non-root function sa Shizuku/ADB.",
+            "Changelog in update dialog: I-update ang mga notification at ang in-app na update dialog ay nagpapakita na ngayon ng release na mataaslights bago mag-download.",
+            "Awtomatikong FCM push on release: Bawat bagong release ay awtomatikong nagpapadala ng notification ng update sa light_apex_updates na paksa.",
+            "Awtomatikong pagsusuri sa pag-update: Sinusuri ang pinakabagong release ng GitHub sa paglulunsad at nagpapakita ng dialog ng pag-update kapag may available na mas bagong bersyon.",
+            "In-app APK na pag-download: Dina-download ang bagong APK nang direkta sa loob ng app gamit ang isang live na progress bar, pagkatapos ay bubuksan ang Android installer.",
+            "Mga notification sa pag-update: Mga lokal na notification kapag may nakitang update, kasama ang mga push notification ng Firebase Cloud Messaging sa light_apex_updates na paksa na may suporta sa pag-tap-to-update.",
+            "Changelog in update dialog: Ipinapakita ang release na mataaslights (\"Ano'ng Bago\") sa update dialog bago mag-download.",
+            "Awtomatikong release push: Ang GitHub Actions ay bumubuo, pumipirma, nagpa-publish ng release, at awtomatikong nagpapadala ng notification ng update sa FCM.",
+            "Target at profile ng laro: Awtomatikong nade-detect ang mga naka-install na laro/app, sinusuportahan ang mga custom na pangalan ng package, at inilalapat ang Baterya, Balanse, o Maximum na profile kasama ang Weak-Chip Assist (anti-frame-drop).",
+            "Light APEX Engine: One-tap FPS lock, render scale, anti-aliasing, animation scale, window blur toggle, at War Net lock, na may Restore Default System.",
+            "Game driver at graphics engine: Piliin ang Default (stock), Game Driver (opt-in boost), Prerelease (dev driver), o System GPU (ANGLE / Native).",
+            "Refresh rate at FPS lock: Hanggang 144Hz refresh-rate lock na may instant na paglalapat.",
+            "Render scale at anti-aliasing: Adjustable render scale na may AA Off, Vulkan FXAA, at 4x MSAA mode.",
+            "Lahat ng Sensi Pro: Precision, Balanced, at Ultra Flick preset; bilis ng pointer, touch slop micro-aim, tap/multi/long-press timing, Aim Hold Micro-Lock, Show Touch Feedback, ilapat at i-reset.",
+            "Thermal at CPU/GPU tuner: Cool Save, Balanced, Performance, at Extreme War (thermal bypass) na mga profile."
+          ]
+        },
+        {
           "version": "v7.7",
           "changes": [
             "Quick Settings Tile \"APEX BOOST\": Ilapat ang iyong naka-save na Baterya, Balanse, o Maximum na profile (Hz lock, FPS cap, render scale, AA, engine config) mula mismo sa notification panel, na may live na profile/Hz subtitle at Shizuku/root status feedback.",
@@ -292,6 +317,47 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases asset statistics para sa APK, ZIP, at HTML asset",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
+            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
+            "Ang mga in-app na APK at plugin ZIP na pag-download ay direktang pumupunta sa mga asset ng GitHub Releases, kaya ang bawat pag-download mula sa LIGHT Repo ay binibilang sa mga istatistika ng release; mananatiling matatag ang mga lokal na filename",
+            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
+            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
+            "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
+            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Buong UI localization sa 9 na wika: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, at Malay",
+            "Ang nilalaman ng catalog (mga subtitle, paglalarawan, kinakailangan, tag, at changelog) ay awtomatikong isinasalin sa tuwing may bagong APK o AxManager na plugin na papasok sa catalog, na may offline na cache para sa aktibong wika"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases asset statistics para sa APK, ZIP, at HTML asset",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
+            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
+            "Ang mga in-app na APK at plugin ZIP na pag-download ay direktang pumupunta sa mga asset ng GitHub Releases, kaya ang bawat pag-download mula sa LIGHT Repo ay binibilang sa mga istatistika ng release; mananatiling matatag ang mga lokal na filename",
+            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
+            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
+            "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
+            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
@@ -346,32 +412,6 @@
             "Mga social link ng footer: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
             "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa `light_repo_updates`)",
             "Native dark neon cyan/violet interface",
-            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
-          ]
-        },
-        {
-          "version": "v1.0.2",
-          "changes": [
-            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
-            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
-            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases APK mga istatistika ng asset",
-            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, Performance, Tools, Opsyonal Root, Catalog)",
-            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
-            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
-            "In-app APK downloader na may progress bar, stable filename, at awtomatikong Android package installer launch",
-            "Native dark neon cyan/violet interface na may custom na adaptive na icon"
-          ]
-        },
-        {
-          "version": "v1.0.1",
-          "changes": [
-            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
-            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
-            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases APK mga istatistika ng asset",
-            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
-            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
-            "In-app APK downloader na may progress bar, stable filename, at awtomatikong Android package installer launch",
-            "Native dark neon cyan/violet interface na may custom na adaptive na icon",
             "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
           ]
         }

@@ -216,6 +216,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.8",
+          "changes": [
+            "Aplicar e verificar + Crash-Safe Restore Guard: Cada gravação de configurações/prop é lida após a aplicação e repo avaliada como \"aplicada e verificada\" ou \"sem efeito\"; os valores originais são capturados primeiro, com recuperação automática de falhas, restauração no momento da inicialização, reversão RESTORE DEFAULT SYSTEM no aplicativo e uma ação de notificação persistente RESTORE ALL.",
+            "Teste de Ping e Jitter (War Net): Novo diagnóstico de latência TCP em TOOLS › NETWORK com predefinições Cloudflare/Google/Quad9 ou host:port personalizado, progresso ao vivo, latência mínima/média/máxima, jitter, perda de pacotes e um veredicto de qualidade de conexão.",
+            "Bloco de configurações rápidas \"APEX BOOST\": aplique seu perfil salvo de bateria, equilíbrio ou máximo (bloqueio de Hz, limite FPS, escala de renderização, AA, configuração do mecanismo) diretamente do painel de notificação, com perfil ao vivo/legenda em Hz e feedback de status Shizuku/root.",
+            "Atalhos de perfil da tela inicial: os atalhos Bateria (60Hz), Balanço (90 Hz) e Máximo (120 Hz + FXAA) são registrados dinamicamente e podem ser fixados na tela inicial em GAME › TARGET; tocar em um inicia o LIGHT APEX e aplica esse perfil imediatamente.",
+            "APEX Tuner — Categoria 1 (60 funções): Nova guia TUNER com 60 funções controladas por registro em Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL e ROOT GPU Props — cada um com aplicação/redefinição, estado ativo por jogo, Reset Group e Reset All Tuner.",
+            "Detecção e bloqueio automático de root: Detecta root automaticamente e mantém os 10 root adereços GPU bloqueados com um emblema ROOT em non-root dispositivos, enquanto as 50 funções non-root são executadas através de Shizuku/ADB.",
+            "Log de alterações na caixa de diálogo de atualização: as notificações de atualização e a caixa de diálogo de atualização no aplicativo agora mostram o máximo de lançamentolights antes do download.",
+            "Push FCM automático no lançamento: cada nova versão envia automaticamente uma notificação de atualização para o tópico light_apex_updates.",
+            "Verificação automática de atualização: verifica a versão mais recente do GitHub na inicialização e mostra uma caixa de diálogo de atualização quando uma versão mais recente está disponível.",
+            "Download no aplicativo APK: baixa o novo APK diretamente dentro do aplicativo com uma barra de progresso ao vivo e, em seguida, abre o instalador Android.",
+            "Notificações de atualização: notificações locais quando uma atualização é encontrada, além de notificações push do Firebase Cloud Messaging para o tópico light_apex_updates com suporte para toque para atualizar.",
+            "Log de alterações na caixa de diálogo de atualização: exibe os valores máximos de lançamentolights (\"Novidades\") na caixa de diálogo de atualização antes do download.",
+            "Push de lançamento automático: GitHub Actions cria, assina, publica o lançamento e envia a notificação de atualização do FCM automaticamente.",
+            "Alvo e perfis de jogo: detecta automaticamente jogos/aplicativos instalados, oferece suporte a nomes de pacotes personalizados e aplica perfis de bateria, equilíbrio ou máximo, além de assistência de chip fraco (anti-frame-drop).",
+            "Light APEX Engine: bloqueio de um toque FPS, escala de renderização, anti-aliasing, escala de animação, alternância de desfoque de janela e bloqueio War Net, com restauração do sistema padrão.",
+            "Driver de jogo e mecanismo gráfico: selecione Padrão (estoque), Driver de jogo (opt-in boost), Pré-lançamento (driver de desenvolvimento) ou Sistema GPU (ANGLE / Nativo).",
+            "Taxa de atualização e bloqueio FPS: Bloqueio de taxa de atualização de até 144 Hz com aplicação instantânea.",
+            "Escala de renderização e anti-aliasing: Escala de renderização ajustável com modos AA desligado, Vulkan FXAA e 4x MSAA.",
+            "Todos os Sensi Pro: predefinições de precisão, balanceadas e Ultra Flick; velocidade do ponteiro, micro-mira de toque, tempo de toque / multi / toque longo, micro-bloqueio de mira, mostrar feedback de toque, aplicar e redefinir.",
+            "Sintonizador térmico e CPU/GPU: Perfis Cool Save, Balanced, Performance e Extreme War (bypass térmico)."
+          ]
+        },
+        {
           "version": "v7.7",
           "changes": [
             "Bloco de configurações rápidas \"APEX BOOST\": aplique seu perfil salvo de bateria, equilíbrio ou máximo (bloqueio de Hz, limite FPS, escala de renderização, AA, configuração do mecanismo) diretamente do painel de notificação, com perfil ao vivo/legenda em Hz e feedback de status Shizuku/root.",
@@ -292,6 +317,47 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
+            "Contador total de downloads exibido no topo do catálogo",
+            "Contagens de download por módulo em cada cartão de módulo e folha de detalhes, com base nas estatísticas de ativos do GitHub Releases para APK, ZIP e ativos HTML",
+            "Barra de guias de categoria estilo Magisk acima do catálogo com contagens de módulos ativos (Shizuku, AxManager, Desempenho, Ferramentas, Opcional Root, Catálogo)",
+            "A categoria AxManager está pronta para plug-ins e módulos zip/html AxManager por meio da categoria axmanager em módulos.json",
+            "Pesquise nomes de módulos, tags, versões e descrições",
+            "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
+            "Downloader no aplicativo com barra de progresso, controles de pausa, retomada e cancelamento; nomes de arquivos estáveis ​​mantêm as atualizações no lugar",
+            "Os downloads do aplicativo APK e do plug-in ZIP vão diretamente para os ativos do GitHub Releases, portanto, cada download de LIGHT Repo conta nas estatísticas de lançamento; nomes de arquivos locais permanecem estáveis",
+            "Os arquivos APK abrem o instalador do pacote Android automaticamente; módulos não APK (zip/html) são salvos e podem ser abertos no aplicativo",
+            "Novo ícone neon do aplicativo lightning e logotipo de cabeçalho da marca LIGHT",
+            "Links sociais de rodapé com ícones de marca: grupo Telegram, perfil do módulo Magisk, GitHub e site LIGHT",
+            "Notificações push do FCM para novos LIGHT Repo lançamentos (tópico light_repo_updates)",
+            "Interface nativa neon escuro ciano/violeta",
+            "Localização completa da UI em 9 idiomas: inglês, indonésio, vietnamita, filipino, chinês simplificado, chinês tradicional, português do Brasil, japonês e malaio",
+            "O conteúdo do catálogo (legendas, descrições, requisitos, tags e changelogs) é traduzido automaticamente sempre que um novo plugin APK ou AxManager entra no catálogo, com cache offline para o idioma ativo"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
+            "Contador total de downloads exibido no topo do catálogo",
+            "Contagens de download por módulo em cada cartão de módulo e folha de detalhes, com base nas estatísticas de ativos do GitHub Releases para APK, ZIP e ativos HTML",
+            "Barra de guias de categoria estilo Magisk acima do catálogo com contagens de módulos ativos (Shizuku, AxManager, Desempenho, Ferramentas, Opcional Root, Catálogo)",
+            "A categoria AxManager está pronta para plug-ins e módulos zip/html AxManager por meio da categoria axmanager em módulos.json",
+            "Pesquise nomes de módulos, tags, versões e descrições",
+            "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
+            "Downloader no aplicativo com barra de progresso, controles de pausa, retomada e cancelamento; nomes de arquivos estáveis ​​mantêm as atualizações no lugar",
+            "Os downloads do aplicativo APK e do plug-in ZIP vão diretamente para os ativos do GitHub Releases, portanto, cada download de LIGHT Repo conta nas estatísticas de lançamento; nomes de arquivos locais permanecem estáveis",
+            "Os arquivos APK abrem o instalador do pacote Android automaticamente; módulos não APK (zip/html) são salvos e podem ser abertos no aplicativo",
+            "Novo ícone neon do aplicativo lightning e logotipo de cabeçalho da marca LIGHT",
+            "Links sociais de rodapé com ícones de marca: grupo Telegram, perfil do módulo Magisk, GitHub e site LIGHT",
+            "Notificações push do FCM para novos LIGHT Repo lançamentos (tópico light_repo_updates)",
+            "Interface nativa neon escuro ciano/violeta",
+            "Segue o idioma do dispositivo: indonésio nas localidades do sistema indonésio, inglês em todas as outras localidades"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
@@ -346,32 +412,6 @@
             "Links sociais de rodapé: grupo Telegram, perfil do módulo Magisk, GitHub e site LIGHT",
             "Notificações push do FCM para novos LIGHT Repo lançamentos (tópico `light_repo_updates`)",
             "Interface nativa neon escuro ciano/violeta",
-            "Segue o idioma do dispositivo: indonésio nas localidades do sistema indonésio, inglês em todas as outras localidades"
-          ]
-        },
-        {
-          "version": "v1.0.2",
-          "changes": [
-            "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
-            "Contador total de downloads exibido no topo do catálogo",
-            "Contagens de download por módulo em cada cartão de módulo e folha de detalhes, com base nas estatísticas de ativos do GitHub Releases APK",
-            "Barra de guias de categoria estilo Magisk acima do catálogo com contagens de módulos ativos (Shizuku, Desempenho, Ferramentas, Opcional Root, Catálogo)",
-            "Pesquise nomes de módulos, tags, versões e descrições",
-            "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
-            "Downloader APK no aplicativo com barra de progresso, nomes de arquivos estáveis ​​e inicialização automática do instalador de pacote Android",
-            "Interface nativa neon escuro ciano/violeta com um ícone adaptável personalizado"
-          ]
-        },
-        {
-          "version": "v1.0.1",
-          "changes": [
-            "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
-            "Contador total de downloads exibido no topo do catálogo",
-            "Contagens de download por módulo em cada cartão de módulo e folha de detalhes, com base nas estatísticas de ativos do GitHub Releases APK",
-            "Pesquise nomes de módulos, tags, versões e descrições",
-            "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
-            "Downloader APK no aplicativo com barra de progresso, nomes de arquivos estáveis ​​e inicialização automática do instalador de pacote Android",
-            "Interface nativa neon escuro ciano/violeta com um ícone adaptável personalizado",
             "Segue o idioma do dispositivo: indonésio nas localidades do sistema indonésio, inglês em todas as outras localidades"
           ]
         }

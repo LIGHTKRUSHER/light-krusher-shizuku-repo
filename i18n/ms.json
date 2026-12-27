@@ -216,6 +216,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.8",
+          "changes": [
+            "Guna & Sahkan + Pengawal Pemulihan Selamat Ranap: Setiap tetapan/tulisan prop dibaca semula selepas memohon dan repoditakrifkan sebagai \"digunakan & disahkan\" atau \"tiada kesan\"; nilai asal diambil gambar dahulu, dengan pemulihan automatik ranap, pemulihan masa but, pengembalian semula SISTEM LALAI dalam apl dan PULIH SEMUA tindakan pemberitahuan yang berterusan.",
+            "Ujian Ping & Jitter (War Net): Diagnostik kependaman TCP baharu dalam TOOLS › NETWORK dengan pratetap Cloudflare/Google/Quad9 atau hos tersuai:port, kemajuan langsung, kependaman min/avg/maks, jitter, kehilangan paket dan keputusan kualiti sambungan.",
+            "Jubin Tetapan Pantas \"APEX BOOST\": Gunakan profil Bateri, Baki atau Maksimum anda yang disimpan (kunci Hz, penutup FPS, skala pemaparan, AA, konfigurasi enjin) terus dari panel pemberitahuan, dengan profil langsung/sari kata Hz dan maklum balas status Shizuku/root.",
+            "Pintasan profil skrin utama: Pintasan Bateri (60Hz), Baki (90Hz) dan Maksimum (120Hz + FXAA) didaftarkan secara dinamik dan boleh disematkan pada skrin utama daripada GAME › TARGET; mengetik satu melancarkan LIGHT APEX dan menggunakan profil itu serta-merta.",
+            "Penala APEX — Kategori 1 (60 fungsi): Tab TUNER baharu dengan 60 fungsi dipacu pendaftaran merentas Mod Permainan, Pemacu & Tindanan, Kuasa & Dasar, SF/HWUI/EGL dan ROOT GPU Prop — masing-masing dengan penggunaan/set semula, keadaan aktif setiap permainan, Tetapkan Semula Kumpulan dan Tetapkan Semula Semua Penala.",
+            "Pengesanan & penguncian root automatik: Mengesan root secara automatik dan memastikan 10 root-sahaja GPU prop dikunci dengan lencana ROOT pada peranti non-root, manakala fungsi 50 non-root dijalankan melalui Shizuku/ADB.",
+            "Changelog dalam dialog kemas kini: Pemberitahuan kemas kini dan dialog kemas kini dalam apl kini menunjukkan keluaran tinggilights sebelum memuat turun.",
+            "Tolak keluaran FCM automatik: Setiap keluaran baharu secara automatik menghantar pemberitahuan kemas kini kepada light_apex_updates topik.",
+            "Semakan kemas kini automatik: Menyemak keluaran GitHub terkini semasa pelancaran dan menunjukkan dialog kemas kini apabila versi yang lebih baharu tersedia.",
+            "Muat turun APK dalam apl: Memuat turun APK baharu terus di dalam apl dengan bar kemajuan langsung, kemudian membuka pemasang Android.",
+            "Pemberitahuan kemas kini: Pemberitahuan setempat apabila kemas kini ditemui, serta pemberitahuan tolak Pemesejan Awan Firebase ke topik light_apex_updates dengan sokongan ketik untuk kemas kini.",
+            "Changelog dalam dialog kemas kini: Memaparkan keluaran tinggilights (\"Apa yang Baharu\") dalam dialog kemas kini sebelum memuat turun.",
+            "Tekan keluaran automatik: Tindakan GitHub membina, menandatangani, menerbitkan keluaran dan menghantar pemberitahuan kemas kini FCM secara automatik.",
+            "Sasaran & profil permainan: Auto mengesan permainan/apl yang dipasang, menyokong nama pakej tersuai dan menggunakan Bateri, Baki atau profil Maksimum serta Bantuan Cip Lemah (anti-frame-drop).",
+            "Light Enjin APEX: Kunci satu ketik FPS, skala pemaparan, anti-aliasing, skala animasi, togol kabur tetingkap dan kunci War Net, dengan Pulihkan Sistem Lalai.",
+            "Pemacu permainan & enjin grafik: Pilih Lalai (stok), Pemacu Permainan (rangsangan ikut serta), Prakeluaran (pemacu pembangun), atau Sistem GPU (SUDUT / Asli).",
+            "Kadar muat semula & kunci FPS: Kunci kadar penyegaran sehingga 144Hz dengan penggunaan segera.",
+            "Skala pemaparan & anti-aliasing: Skala pemaparan boleh laras dengan mod AA Off, Vulkan FXAA dan 4x MSAA.",
+            "Semua Sensi Pro: Pratetap Ketepatan, Seimbang dan Ultra Flick; kelajuan penunjuk, sasaran mikro slop sentuh, pemasaan ketik/berbilang/tekan lama, Kunci Mikro Tujuan, Tunjukkan Maklum Balas Sentuhan, gunakan dan tetapkan semula.",
+            "Penala Terma & CPU/GPU: Profil Cool Save, Balanced, Performance dan Extreme War (pintasan terma)."
+          ]
+        },
+        {
           "version": "v7.7",
           "changes": [
             "Jubin Tetapan Pantas \"APEX BOOST\": Gunakan profil Bateri, Baki atau Maksimum anda yang disimpan (kunci Hz, penutup FPS, skala pemaparan, AA, konfigurasi enjin) terus dari panel pemberitahuan, dengan profil langsung/sari kata Hz dan maklum balas status Shizuku/root.",
@@ -292,6 +317,47 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub untuk APK, ZIP dan aset HTML",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
+            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
+            "Muat turun dalam apl APK dan pemalam ZIP pergi terus ke aset Keluaran GitHub, jadi setiap muat turun daripada LIGHT Repo dikira dalam statistik keluaran; nama fail tempatan kekal stabil",
+            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
+            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
+            "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
+            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
+            "Antara muka neon gelap asli cyan/ungu",
+            "Penyetempatan UI penuh dalam 9 bahasa: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
+            "Kandungan katalog (sari kata, penerangan, keperluan, teg dan log perubahan) diterjemahkan secara automatik apabila pemalam APK atau AxManager baharu memasuki katalog, dengan cache luar talian untuk bahasa aktif"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub untuk APK, ZIP dan aset HTML",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
+            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
+            "Muat turun dalam apl APK dan pemalam ZIP pergi terus ke aset Keluaran GitHub, jadi setiap muat turun daripada LIGHT Repo dikira dalam statistik keluaran; nama fail tempatan kekal stabil",
+            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
+            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
+            "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
+            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
+            "Antara muka neon gelap asli cyan/ungu",
+            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
@@ -346,32 +412,6 @@
             "Pautan sosial pengaki: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
             "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik `light_repo_kemas kini`)",
             "Antara muka neon gelap asli cyan/ungu",
-            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
-          ]
-        },
-        {
-          "version": "v1.0.2",
-          "changes": [
-            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
-            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
-            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset APK Keluaran GitHub",
-            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, Prestasi, Alat, Pilihan Root, Katalog)",
-            "Cari merentasi nama modul, teg, versi dan perihalan",
-            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
-            "Pemuat turun APK dalam apl dengan bar kemajuan, nama fail stabil dan pelancaran pemasang pakej Android automatik",
-            "Antara muka neon gelap asli cyan/ungu dengan ikon penyesuaian tersuai"
-          ]
-        },
-        {
-          "version": "v1.0.1",
-          "changes": [
-            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
-            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
-            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset APK Keluaran GitHub",
-            "Cari merentasi nama modul, teg, versi dan perihalan",
-            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
-            "Pemuat turun APK dalam apl dengan bar kemajuan, nama fail stabil dan pelancaran pemasang pakej Android automatik",
-            "Antara muka neon gelap asli cyan/ungu dengan ikon penyesuaian tersuai",
             "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
           ]
         }
