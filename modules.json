@@ -9,11 +9,11 @@
       "performance",
       "network"
     ],
-    "version": "v1.1.1",
+    "version": "v1.1.2",
     "subtitle": "Hybrid Gaming & Daily AxManager Plugin",
     "description": "Plugin AxManager hybrid Root/Non-Root: profil Gaming & Harian, Auto Profile per-App, Game Library dengan preset per-game (slider downscale, kunci 60Hz), Background Freezer, Latency Lab + Smart DNS, Thermal & Charging Guard dengan slider, riwayat suhu/baterai, Export/Import preset JSON, dan rollback journal. Cocok untuk HP entry-level 2020-an (Android 10/11+, RAM rendah-menengah), jalan via AxManager mode root maupun shell/Shizuku.",
     "author": "LIGHT Krusher",
-    "size": "55 KB",
+    "size": "56 KB",
     "updated": "2026-12-28",
     "requires": "Android 8+ · AxManager (Root/Non-Root)",
     "tags": [
@@ -24,8 +24,16 @@
       "Latency Lab",
       "AxManager"
     ],
-    "file": "./downloads/LIGHT-Pulse-v1.1.1.zip",
+    "file": "./downloads/LIGHT-Pulse-v1.1.2.zip",
     "changelog": [
+      {
+        "version": "v1.1.2",
+        "date": "2026-12-28",
+        "changes": [
+          "Fix error engine di AxManager: moduleDir dari ksu.moduleInfo() berupa objek {path:...}, sekarang diekstrak jadi path absolut string untuk cwd",
+          "Semua aksi WebUI (Gaming/Daily, Thermal Guard, slider, auto profile, history, dll.) jalan normal lagi di AxManager"
+        ]
+      },
       {
         "version": "v1.1.1",
         "date": "2026-12-28",
