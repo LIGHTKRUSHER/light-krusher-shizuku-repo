@@ -1,0 +1,381 @@
+{
+  "lang": "zh-CN",
+  "source": "modules.json",
+  "modules": {
+    "light-pulse": {
+      "subtitle": "混合 Gaming 和 Daily AxManager 插件",
+      "description": "插件 AxManager 混合 Root/Non-Root：配置文件 Gaming 和每日、Auto Profile 每个应用程序、Game Library 以及每个游戏预设（缩小滑块、锁定 60Hz）、Background Freezer、Latency Lab + Smart DNS、热量和 Charging Guard 以及滑块、温度/电池历史记录、导出/导入预设 JSON 和回滚日志。适用于 2020 年代入门级手机（Android 10/11+、RAM 中低），通过 AxManager 模式 root 或 shell/Shizuku 运行。",
+      "requires": "Android 8+ · AxManager (Root/Non-Root)",
+      "tags": [
+        "Gaming",
+        "Daily",
+        "Auto Profile",
+        "Game Library",
+        "Latency Lab",
+        "AxManager"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.2",
+          "changes": [
+            "修复了 AxManager 中的引擎错误：ksu.moduleInfo() 的 moduleDir 是一个 {path:...} 对象，现在提取到 cwd 的字符串绝对路径中",
+            "所有 WebUI 操作（Gaming/Daily、Thermal Guard、滑块、auto profile、历史记录等）在 AxManager 上再次正常运行"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "changes": [
+            "修复标题 WebUI 突破状态栏：加载 insets.css/colors.css AxManager + 安全区域填充（顶部 32px 回退），粘性标题延伸到状态栏的背面",
+            "读取初始状态时添加启动加载叠加（自动淡入淡出 + 回退 2.5 秒）",
+            "修复了手势导航的底部导航和工作表间距"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Auto Profile 每个应用程序：Gaming 当受监控的应用程序打开时自动，退出时返回到上一个配置文件（滑块间隔 4-30 秒）",
+            "Game Library：每个游戏预设（性能/电池/标准模式，缩小滑块 0.5-1.0，键 60Hz）以及应用程序图标",
+            "Background Freezer：启动Gaming时强制停止所选应用程序以保存RAM而不使用root",
+            "Latency Lab：Cloudflare/Google/Quad9/AdGuard ping 测试、样本历史记录、最快最高值light； Gaming请求Wi-Fi低延迟+关闭扫描限制",
+            "温度和电池历史记录（1 分钟图）+ Charging Guard 以及温度和通知滑块",
+            "微调滑块：动画比例 0.25-1.0x、阈值 Thermal Guard、充电温度、间隔 Auto Profile",
+            "导出/导入设置的预设 JSON、Game Library、自动列表和冷冻列表",
+            "WebUI 新霓虹紫翡翠主题 5 个选项卡（主页、Gaming、调整、网络、信息），带有原始矢量图标，不带表情符号",
+            "官方 Telegram、Magisk模块、README、module.prop、安装程序和“信息”选项卡中的 GitHub 链接"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "首次发布 LIGHT Pulse：插件 AxManager 混合 Root/Non-Root",
+            "配置文件 Gaming：0.5x 动画、平视关闭、省电关闭、Fixed Performance Mode、DND、游戏模式 + 目标游戏的缩小比例、清晰背景和自定义内核调整 root（TCP BBR、swappiness、vfs_cache_Pressure）",
+            "每日配置文件：0.5 倍动画、平视打开、省电模式打开、Fixed Performance Mode 关闭、免打扰关闭和清除缓存",
+            "6 种快速调整：动画 0.5x、平视、免打扰、省电模式、Fixed Performance Mode、锁定 60Hz",
+            "Smart DNS：关闭、自动、AdGuard DNS、Cloudflare、自定义 + 连接测试",
+            "实时温度和电池电量监视器、免费 RAM、活动配置文件和访问模式 (Root/Shell)",
+            "Thermal Guard：42°C 警告并自动恢复 44°C 时的所有调整",
+            "回滚日志、恢复默认值、卸载时自动恢复、启动服务和操作按钮",
+            "WebUI 带有原始矢量图标的深色霓虹灯，英语和印尼语，无外部依赖"
+          ]
+        }
+      ]
+    },
+    "light-flow": {
+      "subtitle": "平滑的 60Hz 引擎",
+      "description": "APKnon-root基于Shizuku，使HP和游戏在60Hz/60fps上更加流畅。一键式 SMOOTH 60、刷新率选项、带有操作系统缩减的游戏加速以及微调。针对 OPPO A53 / ColorOS 12.1 进行了优化。",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "光滑的",
+        "60Hz",
+        "游戏加速"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "修复了 ColorOS 上的叠加 FPS：通过 dumpsys 窗口显示进行前景检测（+UsageStats / dumpsys 活动活动回退），修复 SurfaceFlinger 层排名（pkg/activity#0、SurfaceView、BLAST；删除 ActivityRecordInputSink / 十六进制前缀层）、每个包层缓存、gfxinfo 回退。",
+            "覆盖 2.0：仅显示已检查的游戏内部，真实 FPS + temp + CPU（可切换），4 个角落位置，会话 report。",
+            "自动模式 + 每个游戏配置文件、实时 CPU/GPU 监视器、通过 Shizuku 一键式应用内更新以及快速设置图块（平滑 60/恢复默认值/FPS 覆盖）。",
+            "SMOOTH 60（一键点击）：将刷新率锁定为 60Hz、0.5 倍动画、禁用窗口模糊、减少 Wi-Fi/蓝牙背景扫描、关闭省电模式、运行 Surface Pacing 和 Anti-Stutter (setprop debug.sf.latch_unsignaled 1、debug.sf.disable_backPressure 1、debug.sf.enable_hwc_vds 1、 debug.hwui.renderer opengl，cmd Thermalservice override-status 0，cmd content set-master-sync-automatically false，抬头关闭），启用性能游戏模式 + am set-standby-bucket <game> active + doze 白名单，软冻结其他第三方应用程序以限制（无强制停止，无终止所有，无修剪缓存），并启动 Smart Thermal Guard。受限的 debug.sf.* 属性被记录为已跳过，而不是错误。",
+            "智能Thermal Guard：light重量前台服务通过ACTION_BATTERY_CHANGED每10秒读取一次电池温度。第 1 阶段 (>=42°C) 显示 3 秒建议移除外壳/使用风扇；第 2 阶段 (>=44°C) 显示严重警告 + 200ms 振动并自动运行 cmd Thermalservice Reset；低于 40°C 时，它会重新应用 cmd Thermalservice override-status 0。3 分钟冷却时间；在恢复默认值时停止。",
+            "覆盖 2.0 — 真实游戏 FPS · 临时 · CPU（触摸）：仅在已检查的游戏内显示。药丸 [60 FPS | 38°C | CPU 42%]（或紧凑 [60 FPS | 38°C]），4 个角位置，50% 黑色背景，11sp 等宽，动态 FPS 颜色（绿色 >=55，黄色 40–54，红色 <40），标志 FLAG_NOT_FOCUSABLE |标志_不可触摸。已修复 - FPS 错误：前景检测现在使用 dumpsys 窗口显示（使用UsageStats + dumpsys 活动活动回退），并且层排名更喜欢 <pkg>/<activity>#0 / SurfaceView / BLAST 层，同时删除 ActivityRecordInputSink / ActivityRecord{ / 十六进制前缀层，加上 gfxinfo 回退和每个包层缓存。",
+            "会话 Report：离开选中的游戏可在“调整”选项卡中保存平均/分钟 FPS、最高温度、持续时间和电池电量下降。",
+            "自动模式 + 每个游戏配置文件：每个选中的游戏都有自己的配置文件（SMOOTH 60 或 EXTREME 60 + OS Downscale）。打开游戏会自动应用其配置文件；离开运行恢复默认值并将手动切换恢复。前台服务+UsageStats（通过Shizuku授予使用访问权限）；从“游戏”选项卡打开/关闭。",
+            "实时 CPU/GPU 监视器：CPU 来自 /proc/stat 增量的负载、平均/最大 CPU 频率、CPU/GPU 热区域、GPU 模型；在“调整”选项卡中每秒更新一次（某些 GPU sysfs 文件在 ColorOS 上受到 SELinux 限制）。",
+            "一键应用内更新：GitHub 发布 → 下载 + 安装（1 次点击）将 APK 下载到公共下载并通过 Shizuku 安装（cp 到 /data/local/tmp + pm install -r）；当 Shizuku 关闭时，回退到 Android 安装程序。",
+            "快速设置图块：SMOOTH 60、恢复默认值和 FPS 叠加。",
+            "刷新率：根据设备检测到的显示模式选择自动/60/90/120Hz。",
+            "游戏加速：自动检测已安装的游戏（CODM global/Garena/VNG/Warzone/CNd），按包名称添加自定义游戏，每个游戏切换，通过cmd游戏缩减操作系统缩减（Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x），应用游戏模式，编译AOT 和 EXTREME 60 按钮（0.3 倍缩减 + Fixed Performance Mode ON + 游戏模式 + Surface Pacing + 软冻结 + Thermal Guard；Android 12+）。",
+            "底部选项卡栏：4 个选项卡 — 主页、游戏、调整、信息。"
+          ]
+        },
+        {
+          "version": "v1.0.7",
+          "changes": [
+            "SMOOTH 60（一键点击）：将刷新率锁定为 60Hz、0.5 倍动画、禁用窗口模糊、减少 Wi-Fi/蓝牙背景扫描、关闭省电模式、运行 Surface Pacing 和 Anti-Stutter (setprop debug.sf.latch_unsignaled 1、debug.sf.disable_backPressure 1、debug.sf.enable_hwc_vds 1、 debug.hwui.renderer opengl，cmd Thermalservice override-status 0，cmd content set-master-sync-automatically false，抬头关闭），启用性能游戏模式 + am set-standby-bucket <game> active + doze 白名单，软冻结其他第三方应用程序以限制（无强制停止，无终止所有，无修剪缓存），并启动 Smart Thermal Guard。受限的 debug.sf.* 属性被记录为已跳过，而不是错误。",
+            "智能Thermal Guard：light重量前台服务通过ACTION_BATTERY_CHANGED每10秒读取一次电池温度。第 1 阶段 (>=42°C) 显示 3 秒建议移除外壳/使用风扇；第 2 阶段 (>=44°C) 显示严重警告 + 200ms 振动并自动运行 cmd Thermalservice Reset；低于 40°C 时，它会重新应用 cmd Thermalservice override-status 0。3 分钟冷却时间；在恢复默认值时停止。",
+            "真实游戏 FPS 和温度覆盖（触摸式）：在调整中切换（默认关闭，请求 SYSTEM_ALERT_WINDOW）。最少药片 [60 FPS | 38°C] 位于右上角，50% 黑色背景，11sp 等宽，动态 FPS 颜色（绿色 >=55，黄色 40–54，红色 <40），标志 FLAG_NOT_FOCUSABLE |标志_不可触摸。通过前台包检测 + dumpsys SurfaceFlinger --list/--latency（SurfaceView/BLAST 优先）实时 FPS 每 1 秒，回退 dumpsys gfxinfo framestats，超过一个持久 Shizuku shell 流。",
+            "刷新率：根据设备检测到的显示模式选择自动/60/90/120Hz。",
+            "游戏加速：自动检测已安装的游戏（CODM global/Garena/VNG/Warzone/CNd），按包名称添加自定义游戏，每个游戏切换，通过cmd游戏缩减操作系统缩减（Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x），应用游戏模式，编译AOT 和 EXTREME 60 按钮（0.3 倍缩减 + Fixed Performance Mode ON + 游戏模式 + Surface Pacing + 软冻结 + Thermal Guard；Android 12+）。",
+            "底部选项卡栏：4 个选项卡 — 主页、游戏、调整、信息。",
+            "微调：切换快速动画、模糊关闭、Wi-Fi/蓝牙扫描关闭、真实游戏 FPS 和温度监视器（覆盖）（默认情况下关闭）和 Fixed Performance Mode（默认情况下关闭）。",
+            "实时摘要：活动刷新率、电池温度和电量、免费 RAM、活动游戏计数以及 ROM 上的 cmd 游戏支持。",
+            "应用内更新检查器：每次启动时自动检查 GitHub 版本 + 信息选项卡中的手动检查更新按钮；更新对话框，通过 DownloadManager APK 下载，以及应用内安装。",
+            "推送通知 (FCM)：即使应用程序关闭，发布更新通知也会到达，发送到 LIGHT-Flow 自己的 flow_updates 主题（通道 flow_updates，不再与 LIGHT-Zenith 共享）。通知标题/正文自动遵循手机的系统语言； Android 13+ 通知权限。",
+            "自动系统语言：遵循手机的区域设置 — 印度尼西亚语表示 in/id，英语表示其他所有国家/地区/区域（UI、通知、热警报、覆盖标签、活动日志和对话框）。",
+            "CODM 防卡顿技巧 + OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1) 的诚实笔记。",
+            "备份和恢复默认值：恢复表面节奏道具（至0），运行cmd Thermalservice重置，重新启用主同步+平视通知，将其他应用程序的备用存储桶设置回工作集，将游戏模式设置为标准，然后停止Thermal Guard。",
+            "活动日志：每个 Shizuku 命令结果 (✓ / ✗ ​​/ –) 以及可扩展的详细信息（可靠的进程等待，无错误超时）。"
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "SMOOTH 60（一键点击）：将刷新率锁定为 60Hz、0.5 倍动画、禁用窗口模糊、减少 Wi-Fi/蓝牙背景扫描、关闭省电模式、启用性能游戏模式、活动待机存储桶 + 打瞌睡白名单，并释放 RAM。",
+            "刷新率：根据设备检测到的显示模式选择自动/60/90/120Hz。",
+            "游戏加速：自动检测已安装的游戏（CODM global/Garena/VNG/Warzone/CNd），按包名称添加自定义游戏，每个游戏切换，通过cmd游戏缩减操作系统缩减（Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x），应用游戏模式，编译AOT 和 EXTREME 60 按钮（0.3 倍缩减 + Fixed Performance Mode ON + 游戏模式 + 免费 RAM；Android 12+）。",
+            "底部选项卡栏：4 个选项卡 — 主页、游戏、调整、信息。",
+            "微调：切换快速动画、模糊关闭、Wi-Fi/蓝牙扫描关闭和 Fixed Performance Mode（默认情况下关闭）。",
+            "实时摘要：活动刷新率、电池温度和电量、免费 RAM、活动游戏计数以及 ROM 上的 cmd 游戏支持。",
+            "应用内更新检查器：每次启动时自动检查 GitHub 版本 + 信息选项卡中的手动检查更新按钮；更新对话框，通过 DownloadManager APK 下载，以及应用内安装。",
+            "推送通知 (FCM)：即使应用程序关闭，发布更新通知也会到达，发送到 LIGHT-Flow 自己的 flow_updates 主题（通道 flow_updates，不再与 LIGHT-Zenith 共享）。通知标题/正文自动遵循手机的系统语言； Android 13+ 通知权限。",
+            "自动系统语言：遵循手机的区域设置 - in/id 为印度尼西亚语，其他所有国家/区域为英语（UI、活动日志、对话框和推送通知）。",
+            "CODM 防卡顿技巧 + OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1) 的诚实笔记。",
+            "备份和恢复默认值：首先对每个更改的系统设置进行快照并可以恢复。",
+            "活动日志：每个 Shizuku 命令结果 (✓ / ✗ ​​/ –) 以及可扩展的详细信息（可靠的进程等待，无错误超时）。",
+            "不需要 root：所有系统更改都通过 Shizuku 运行（ADB shell，uid 2000）。",
+            "文件：LIGHT-Flow-v1.0.6.apk (3.3M)"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "SMOOTH 60 一键：锁定刷新率60Hz、动画0.5x、关闭模糊和扫描Wi-Fi/后台蓝牙",
+            "Game Boost：自动游戏检测和通过 cmd game downscale 进行 OS Downscale",
+            "微调：快速动画、模糊关闭、Wi-Fi/蓝牙扫描关闭、Fixed Performance Mode",
+            "实时摘要：主动刷新率、温度和电池电量、免费 RAM 和游戏 ROM cmd 支持"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "刷新率根据设备显示模式自动/60/90/120Hz选项",
+            "底部选项卡 4 个菜单：主页、游戏、调整、信息",
+            "OPPO A53 设备支持（CPH2139 / Snapdragon 460 / ColorOS 12.1）"
+          ]
+        }
+      ]
+    },
+    "light-zenith": {
+      "subtitle": "万塔版",
+      "description": "优化仪表板 non-root、HUD 和生态系统 LIGHT 的 24 个工具，具有 VANTA 的深霓虹紫色外观。包含 9 组 194 项功能、设置编辑器、手动调谐，并支持 9 种语言。",
+      "requires": "Android 9+ · Shizuku",
+      "tags": [
+        "仪表板",
+        "平视显示器",
+        "万塔"
+      ],
+      "changelog": [
+        {
+          "version": "v2.6.0",
+          "changes": [
+            "手动调整：设置刷新率/目标 FPS、动画比例、DPI，并通过 Shizuku 编辑设置表",
+            "设置编辑器，具有搜索、每个表的选项卡（系统、安全、全局）和内联值编辑",
+            "其他 Shizuku 命令：触觉反馈、扫描 Wi-Fi/蓝牙、Wi-Fi 唤醒、强制门户探测、空闲瞌睡、存储 fstrim",
+            "每次更改的 VANTA 对话框和通知横幅"
+          ]
+        },
+        {
+          "version": "v2.5.0",
+          "changes": [
+            "VANTA版本发布：9组194个功能和24个工具",
+            "从主页、功能和设置快速访问手动调谐",
+            "诚实的标签：没有自动命令的功能被标记为仅保存，工具信息被标记为仅信息"
+          ]
+        }
+      ]
+    },
+    "light-multitool": {
+      "subtitle": "指挥中心和工作台",
+      "description": "一体化 Android 命令中心、传感器多功能工具、离线隐私库和 Shizuku/Root 工作台。有光学工作室、精密传感器、现场实用程序、系统遥测和带生物识别锁的安全中心。",
+      "requires": "Android 8+ · Shizuku / Root 可选",
+      "tags": [
+        "工具",
+        "审查制度",
+        "隐私库"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "命令中心：实时 SoC 状态栏、即时工具搜索、桥接权限标准/Shizuku/Root、带有 Dry-Run 的预设运行器",
+            "现场和 Daily：Optic Studio、精密传感器 + 环境声音分贝计、现场实用程序、离线隐私库",
+            "系统和实验室：电池遥测/RAM/显示器、OLED 均匀性测试仪、TCP Ping 实验室、应用程序权限审核器、Shizuku/Root 工作台",
+            "安全中心：3 种主题模式、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE、SHA-256 验证 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio：手电筒亮度、频闪、SOS、莫尔斯电码和屏幕填充 light",
+            "精密传感器：照度计、3 轴水平仪、指南针",
+            "现场实用工具：屏幕标尺、音频发生器 20 Hz–18 kHz、单位转换器",
+            "集成 Shizuku API、生物识别和自动警报更新"
+          ]
+        }
+      ]
+    },
+    "light-apex": {
+      "subtitle": "顶点调音器",
+      "description": "性能和游戏调整工具包，具有 60 个 APEX 调谐器功能：游戏模式、驱动程序和覆盖、电源和策略、SF/HWUI/EGL 和 ROOT GPU 道具。 50 个函数 non-root 直通 Shizuku，10 个道具 GPU root 自动锁定在设备 non-root 上。",
+      "requires": "Android 8+ · Shizuku（root 可选）",
+      "tags": [
+        "调音器",
+        "游戏模式",
+        "GPU"
+      ],
+      "changelog": [
+        {
+          "version": "v7.7",
+          "changes": [
+            "快速设置图块“APEX BOOST”：直接从通知面板应用您保存的电池、平衡或最大配置文件（Hz 锁定、FPS 上限、渲染比例、AA、引擎配置），并带有实时配置文件/Hz 字幕和 Shizuku/root 状态反馈。",
+            "主屏幕配置文件快捷方式：电池 (60Hz)、平衡 (90Hz) 和最大 (120Hz + FXAA) 快捷方式是动态注册的，可以从 GAME › TARGET 固定到主屏幕；点击其中之一会启动 LIGHT APEX 并立即应用该配置文件。",
+            "APEX Tuner — 第 1 类（60 个功能）：新的 TUNER 选项卡具有 60 个注册表驱动的功能，涵盖游戏模式、驱动程序和覆盖、电源和策略、SF/HWUI/EGL 和 ROOT GPU 道具 — 每个功能都具有应用/重置、每个游戏的活动状态、重置组和重置所有调谐器。",
+            "自动 root 检测和锁定：自动检测 root，并在 non-root 设备上使用 ROOT 徽章锁定 10 个仅 root 的 GPU 道具，而 50 个 non-root 功能通过 Shizuku/ADB 运行。",
+            "更新对话框中的更改日志：更新通知和应用内更新对话框现在在下载前显示版本高light。",
+            "发布时自动 FCM 推送：每个新版本都会自动向 light_apex_updates 主题发送更新通知。",
+            "自动更新检查：在启动时检查最新的 GitHub 版本，并在有新版本可用时显示更新对话框。",
+            "应用内 APK 下载：直接在应用内下载新的 APK，并带有实时进度条，然后打开 Android 安装程序。",
+            "更新通知：发现更新时的本地通知，以及 Firebase 云消息推送通知到 light_apex_updates 主题并支持点击更新。",
+            "更新对话框中的更改日志：下载前在更新对话框中显示版本高light（“新增内容”）。",
+            "自动发布推送：GitHub Actions 自动构建、签名、发布版本并发送 FCM 更新通知。",
+            "游戏目标和配置文件：自动检测已安装的游戏/应用程序，支持自定义包名称，并应用电池、平衡或最大配置文件以及弱芯片辅助（防frame-drop）。",
+            "Light APEX 引擎：一键 FPS 锁定、渲染缩放、抗锯齿、动画缩放、窗口模糊切换和 War Net 锁定，并具有恢复默认系统功能。",
+            "游戏驱动程序和图形引擎：选择默认（库存）、游戏驱动程序（选择加入增强）、预发行（开发驱动程序）或系统 GPU（角度/本机）。"
+          ]
+        },
+        {
+          "version": "v7.6",
+          "changes": [
+            "APEX 调谐器类别 1：调谐器选项卡中有 60 个功能，每个功能均包含应用/重置",
+            "自动检测 root 并锁定设备 non-root 上的 10 个道具 GPU root",
+            "下载前更新日志会显示在更新对话框中",
+            "自动 FCM 将每个版本推送到主题 light_apex_updates"
+          ]
+        },
+        {
+          "version": "v7.5",
+          "changes": [
+            "打开应用程序时检查 GitHub Releases 的自动更新",
+            "直接在带有进度条和安装程序的应用程序内下载 APK Android",
+            "本地更新通知 + FCM 带点击更新"
+          ]
+        }
+      ]
+    },
+    "light-vanguard": {
+      "subtitle": "Shizuku 控制和更新程序",
+      "description": "Android 应用程序，具有基于 Shizuku 的控件、终端 Shell、游戏实验室和内置更新检查器。支持 Android 8.0+ 和 9 种语言本地化。",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Shizuku",
+        "终端",
+        "更新程序"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "即时 GitHub 版本检查、后台更新通知和 FCM 更新触发器",
+            "应用程序内的下载器 APK 具有实时进度",
+            "通过 Shizuku / Android 软件包安装程序进行安装支持"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "跨屏幕和对话框的 9 种语言的完全本地化",
+            "诊断修复 Wi-Fi 游戏实验室 Android 10–15+",
+            "Shizuku 命令错误反馈 + 终端 Shell 中的实时输出"
+          ]
+        }
+      ]
+    },
+    "light-repo": {
+      "subtitle": "目录 APK 本机",
+      "description": "适用于 LIGHT Krusher Shizuku Repo 的本机 APK 目录应用程序（Kotlin + Jetpack Compose，无 HTML/WebView）。打开应用程序直接查看模块列表，上面的总下载量，每个模块的下载次数，搜索模块，查看详细信息+更新日志，然后直接从应用程序下载并安装APK。",
+      "requires": "Android 8+ · 目录没有 Shizuku",
+      "tags": [
+        "目录",
+        "本国的",
+        "撰写"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "实时模块目录从官方 LIGHT Krusher Shizuku Repo 目录同步，具有离线缓存",
+            "总下载计数器显示在目录顶部",
+            "每个模块卡和详细信息表上的每个模块下载计数，基于 GitHub 发布资产统计",
+            "目录上方的 Magisk 样式类别选项卡栏，包含实时模块计数（Shizuku、AxManager、性能、工具、可选 Root、目录）",
+            "AxManager 类别已准备好通过模块中的 axmanager 类别用于 zip/html AxManager 插件和模块。json",
+            "搜索模块名称、标签、版本和描述",
+            "模块详细信息表，包含描述、版本、大小、更新日期、设备要求、作者、源链接和每个版本的更改日志",
+            "应用内下载器带有进度条、暂停、恢复和取消控件；稳定的文件名使更新保持在适当的位置",
+            "应用内 APK 下载直接进入 GitHub 发布资产，因此来自 LIGHT Repo 的每次下载都会计入发布统计信息；本地文件名保持稳定",
+            "APK 文件自动打开 Android 软件包安装程序；非APK模块（zip/html）被保存并可以从应用程序打开",
+            "来自 LIGHT 品牌的新霓虹灯 lightning 应用程序图标和标题徽标",
+            "带有品牌图标的页脚社交链接：Telegram 组、Magisk 模块配置文件、GitHub 和 LIGHT 站点",
+            "新 LIGHT Repo 版本的 FCM 推送通知（主题 light_repo_updates）",
+            "原生深霓虹青色/紫色界面",
+            "遵循设备语言：印度尼西亚语系统区域设置为印度尼西亚语，所有其他区域设置为英语"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "实时模块目录从官方 LIGHT Krusher Shizuku Repo 目录同步，具有离线缓存",
+            "总下载计数器显示在目录顶部",
+            "每个模块卡和详细信息表上的每个模块下载计数，基于 GitHub 发布资产统计",
+            "目录上方的 Magisk 样式类别选项卡栏，包含实时模块计数（Shizuku、AxManager、性能、工具、可选 Root、目录）",
+            "AxManager 类别已准备好通过模块中的 axmanager 类别用于 zip/html AxManager 插件和模块。json",
+            "搜索模块名称、标签、版本和描述",
+            "模块详细信息表，包含描述、版本、大小、更新日期、设备要求、作者、源链接和每个版本的更改日志",
+            "应用内下载器带有进度条、暂停、恢复和取消控件；稳定的文件名使更新保持在适当的位置",
+            "APK 文件自动打开 Android 软件包安装程序；非APK模块（zip/html）被保存并可以从应用程序打开",
+            "来自 LIGHT 品牌的新霓虹灯 lightning 应用程序图标和标题徽标",
+            "带有品牌图标的页脚社交链接：Telegram 组、Magisk 模块配置文件、GitHub 和 LIGHT 站点",
+            "新 LIGHT Repo 版本的 FCM 推送通知（主题 light_repo_updates）",
+            "原生深霓虹青色/紫色界面",
+            "遵循设备语言：印度尼西亚语系统区域设置为印度尼西亚语，所有其他区域设置为英语"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "实时模块目录从官方 LIGHT Krusher Shizuku Repo 目录同步，具有离线缓存",
+            "总下载计数器显示在目录顶部",
+            "每个模块卡和详细信息表上的每个模块下载计数，基于 GitHub 发布资产统计",
+            "目录上方的 Magisk 样式类别选项卡栏，包含实时模块计数（Shizuku、AxManager、性能、工具、可选 Root、目录）",
+            "AxManager 类别已准备好通过模块中的 axmanager 类别用于 zip/html AxManager 插件和模块。json",
+            "搜索模块名称、标签、版本和描述",
+            "模块详细信息表，包含描述、版本、大小、更新日期、设备要求、作者、源链接和每个版本的更改日志",
+            "应用内下载器带有进度条、暂停、恢复和取消控件；稳定的文件名使更新保持在适当的位置",
+            "APK 文件自动打开 Android 软件包安装程序；非APK模块（zip/html）被保存并可以从应用程序打开",
+            "来自 LIGHT 品牌的新霓虹灯 lightning 应用程序图标和标题徽标",
+            "页脚社交链接：Telegram 组、Magisk 模块配置文件、GitHub 和 LIGHT 站点",
+            "新 LIGHT Repo 版本的 FCM 推送通知（主题“light_repo_updates”）",
+            "原生深霓虹青色/紫色界面",
+            "遵循设备语言：印度尼西亚语系统区域设置为印度尼西亚语，所有其他区域设置为英语"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "changes": [
+            "实时模块目录从官方 LIGHT Krusher Shizuku Repo 目录同步，具有离线缓存",
+            "总下载计数器显示在目录顶部",
+            "每个模块卡和详细信息表上的每个模块下载计数，基于 GitHub 版本 APK 资产统计",
+            "目录上方的 Magisk 样式类别选项卡栏，包含实时模块计数（Shizuku、性能、工具、可选 Root、目录）",
+            "搜索模块名称、标签、版本和描述",
+            "模块详细信息表，包含描述、版本、大小、更新日期、设备要求、作者、源链接和每个版本的更改日志",
+            "应用内 APK 下载器，带有进度条、稳定的文件名和自动 Android 软件包安装程序启动",
+            "带有自定义自适应图标的原生暗霓虹青色/紫色界面"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "changes": [
+            "实时模块目录从官方 LIGHT Krusher Shizuku Repo 目录同步，具有离线缓存",
+            "总下载计数器显示在目录顶部",
+            "每个模块卡和详细信息表上的每个模块下载计数，基于 GitHub 版本 APK 资产统计",
+            "搜索模块名称、标签、版本和描述",
+            "模块详细信息表，包含描述、版本、大小、更新日期、设备要求、作者、源链接和每个版本的更改日志",
+            "应用内 APK 下载器，带有进度条、稳定的文件名和自动 Android 软件包安装程序启动",
+            "带有自定义自适应图标的原生暗霓虹青色/紫色界面",
+            "遵循设备语言：印度尼西亚语系统区域设置为印度尼西亚语，所有其他区域设置为英语"
+          ]
+        }
+      ]
+    }
+  }
+}

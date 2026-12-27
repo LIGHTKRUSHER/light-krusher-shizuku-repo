@@ -31,6 +31,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update-releases.mjs
 
+      - name: Terjemahkan katalog otomatis (8 bahasa)
+        continue-on-error: true
+        run: node scripts/translate-catalog.mjs
+
       - name: Commit & push kalau ada perubahan
         run: |
           if [ -z "$(git status --porcelain)" ]; then

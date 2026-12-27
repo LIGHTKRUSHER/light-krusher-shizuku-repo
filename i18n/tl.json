@@ -1,0 +1,381 @@
+{
+  "lang": "tl",
+  "source": "modules.json",
+  "modules": {
+    "light-pulse": {
+      "subtitle": "Hybrid Gaming at Daily AxManager Plugin",
+      "description": "Plugin AxManager hybrid Root/Non-Root: profile Gaming at Pang-araw-araw, Auto Profile per-App, Game Library na may mga preset sa bawat laro (downscale slider, lock 60Hz), Background Freezer, Latency Lab + Smart DNS, Thermal at Charging Guard, na may slider, temperatura/import na kasaysayan ng [1] na preset, Export ng temperatura/baterya. Angkop para sa 2020s entry-level na mga cellphone (Android 10/11+, RAM low-medium), tumatakbo sa pamamagitan ng AxManager mode root o shell/Shizuku.",
+      "requires": "Android 8+ · AxManager (Root/Non-Root)",
+      "tags": [
+        "Gaming",
+        "Daily",
+        "Auto Profile",
+        "Game Library",
+        "Latency Lab",
+        "AxManager"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.2",
+          "changes": [
+            "Inayos ang error sa engine sa AxManager: moduleDir ng ksu.moduleInfo() ay isang {path:...} object, ngayon ay kinuha sa isang string absolute path para sa cwd",
+            "Lahat ng WebUI aksyon (Gaming/Daily, Thermal Guard, slider, auto profile, history, atbp.) ay tumatakbong normal muli sa AxManager"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "changes": [
+            "Ayusin ang header WebUI na lumalabag sa status bar: load insets.css/colors.css AxManager + safe-area padding (top 32px fallback), ang sticky header ay umaabot sa likod ng status bar",
+            "Magdagdag ng splash loading overlay kapag nagbabasa ng paunang katayuan (auto fade + fallback 2.5 segundo)",
+            "Inayos ang bottom nav at sheet spacing para sa gesture navigation"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Auto Profile per-App: Gaming auto kapag binuksan ang sinusubaybayang app, babalik sa dating profile sa paglabas (slider interval 4-30 segundo)",
+            "Game Library: per-game preset (performance/baterya/standard mode, downscale slider 0.5-1.0, key 60Hz) na may icon ng app",
+            "Background Freezer: pilitin na ihinto ang napiling app kapag sinimulang i-save ng Gaming ang RAM nang walang root",
+            "Latency Lab: Cloudflare/Google/Quad9/AdGuard ping test, sample history, pinakamabilis na mataaslight; Gaming humiling Wi-Fi low-latency + i-off ang scan throttling",
+            "Temperatura at history ng baterya (1 minutong graph) + Charging Guard na may mga slider ng temperatura at notification",
+            "Slider ng Fine Tuning: scale ng animation 0.25-1.0x, threshold Thermal Guard, temperatura ng pag-charge, agwat Auto Profile",
+            "Export/Import preset JSON para sa mga setting, Game Library, Auto list, at Freezer list",
+            "WebUI bagong neon purple-emerald na tema 5 tab (Home, Gaming, Tweaks, Network, Info) na may orihinal na vector icon na walang emojis",
+            "Opisyal na Telegram, MagiskModule, GitHub na mga link sa README, module.prop, installer, at tab na Impormasyon"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Unang release LIGHT Pulse: plugin AxManager hybrid Root/Non-Root",
+            "Profile Gaming: 0.5x animation, heads-up off, battery saver off, Fixed Performance Mode, DND, game mode + downscale para sa target na laro, malinaw na background, at custom na kernel tuning root (TCP BBR, swappiness, vfs_cache_pressure)",
+            "Pang-araw-araw na Profile: 0.5x animation, heads-up on, Battery Saver on, Fixed Performance Mode off, DND off, at i-clear ang cache",
+            "6 na mabilis na pag-tweak: Animation 0.5x, Heads-up, DND, Battery Saver, Fixed Performance Mode, Lock 60Hz",
+            "Smart DNS: Naka-off, Auto, AdGuard DNS, Cloudflare, Custom + na pagsubok sa koneksyon",
+            "Live na monitor ng temperatura at antas ng baterya, libreng RAM, aktibong profile, at access mode (Root/Shell)",
+            "Thermal Guard: 42°C na babala at awtomatikong i-restore ang lahat ng tweak sa 44°C",
+            "Rollback journal, Restore Defaults, auto-restore kapag ina-uninstall, boot service, at Action button",
+            "WebUI dark neon na may orihinal na vector icon, English at Indonesian, na walang mga external na dependency"
+          ]
+        }
+      ]
+    },
+    "light-flow": {
+      "subtitle": "Makinis 60Hz Engine",
+      "description": "APK non-root batay sa Shizuku para gawing mas smooth ang HP at mga laro sa 60Hz/60fps. Mayroong one-button na SMOOTH 60, mga opsyon sa refresh rate, Game Boost na may OS Downscale, at fine tuning. Na-optimize para sa OPPO A53 / ColorOS 12.1.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Makinis",
+        "60Hz",
+        "Pagpapalakas ng Laro"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Inayos ang overlay FPS na na-stuck sa -- sa ColorOS: foreground detection sa pamamagitan ng dumpsys window displays (+ UsageStats / dumpsys activity activities fallback), fixed SurfaceFlinger layer ranking (pkg/activity#0, SurfaceView, BLAST; bumaba ng ActivityRecordInputSink / hex-prefix na layer ng fallback), per-package na layer cache.",
+            "Overlay 2.0: ipinapakita lang sa loob ng mga naka-check na laro, tunay na FPS + temp + CPU (nai-toggle), 4 na posisyon sa sulok, session report.",
+            "Auto Mode + mga profile sa bawat laro, live na CPU/GPU monitor, isang-tap na in-app na update sa pamamagitan ng Shizuku, at mga tile ng Quick Settings (SMOOTH 60 / Restore Defaults / FPS Overlay).",
+            "SMOOTH 60 (isang tap): ni-lock ang refresh rate sa 60Hz, 0.5x na animation, hindi pinapagana ang window blur, binabawasan ang Wi-Fi/Bluetooth na pag-scan sa background, in-off ang battery saver, pinapagana ang Surface Pacing at Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.suref. debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-awtomatikong mali, heads-up), pinapagana ang performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes ang mga app sa iba pang third-party, walang pinipigilan na app. trim-caches), at simulan ang Smart Thermal Guard. Ang mga pinaghihigpitang debug.sf.* props ay naka-log bilang nilaktawan, hindi mga error.",
+            "Smart Thermal Guard: lightnagbabasa ang weight foreground service ng temperatura ng baterya tuwing 10s sa pamamagitan ng ACTION_BATTERY_CHANGED. Ang Stage 1 (>=42°C) ay nagpapakita ng 3s advisory na alisin ang case / gumamit ng fan; Ang Stage 2 (>=44°C) ay nagpapakita ng kritikal na babala + 200ms vibration at awtomatikong nagpapatakbo ng cmd thermalservice reset; sa ibaba 40°C muling inilalapat nito ang cmd thermalservice override-status 0. 3 minutong cooldown; hihinto sa Restore Defaults.",
+            "Overlay 2.0 — Real Game FPS · Temp · CPU (Touch-Through): lumalabas lang sa loob ng mga naka-check na laro. Mga tabletas [60 FPS | 38°C | CPU 42%] (o compact [60 FPS | 38°C]), 4 na posisyong sulok, 50% itim na background, 11sp monospace, dynamic na FPS kulay (berde >=55, dilaw 40–54, pula <40), mga flag FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Fixed -- FPS bug: gumagamit na ngayon ang foreground detection ng mga dumpsys window display (na may UsageStats + dumpsys na aktibidad ng fallback) at mas pinipili ng pagraranggo ng layer ang <pkg>/<activity>#0 / SurfaceView / BLAST na mga layer habang ibinabagsak ang ActivityRecordInputSink / ActivityRecord{ / hex-prefix na layer ng fallback at gfpack-info layer na layer ng cache at gfpack perunding cache.",
+            "Session Report: ang pag-iwan sa isang naka-check na laro ay nakakatipid ng avg/min FPS, max na temp, tagal, at pagbaba ng baterya sa tab na Pag-tune.",
+            "Auto Mode + Mga Profile sa Bawat Laro: ang bawat naka-check na laro ay may sariling profile (SMOOTH 60 o EXTREME 60 + OS Downscale). Ang pagbubukas ng laro ay awtomatikong nalalapat ang profile nito; ang pag-alis ay tumatakbo sa Ibalik ang Mga Default at ibinalik ang iyong mga manu-manong toggle. Serbisyo sa harapan + UsageStats (Ibinigay ang Access sa Paggamit sa pamamagitan ng Shizuku); I-toggle ang on/off mula sa tab na Laro.",
+            "Live CPU/GPU Monitor: CPU load mula sa /proc/stat delta, avg/max CPU frequency, CPU/GPU thermal zone, GPU modelo; mga update bawat segundo sa tab na Pag-tune (ilang GPU sysfs file ay SELinux-restricted sa ColorOS).",
+            "One-tap In-App Update: GitHub Releases → Download + Install (1 tap) dina-download ang APK sa pampublikong I-download at i-install ito sa pamamagitan ng Shizuku (cp sa /data/local/tmp + pm install -r); bumabalik sa Android installer kapag naka-off ang Shizuku.",
+            "Mga Tile ng Mabilis na Setting: SMOOTH 60, Restore Default, at FPS Overlay.",
+            "Refresh Rate: piliin ang Auto / 60 / 90 / 120Hz batay sa mga display mode na nakita sa iyong device.",
+            "Game Boost: awtomatikong nakikita ang mga naka-install na laro (CODM global/Garena/VNG/Warzone/CNd), magdagdag ng mga custom na laro ayon sa pangalan ng package, per-game toggle, OS Downscale sa pamamagitan ng cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x na laro Mode, Compile AOT, at isang EXTREME 60 na button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+            "Bar sa ibabang tab: 4 na tab — Tahanan, Laro, Pag-tune, Impormasyon."
+          ]
+        },
+        {
+          "version": "v1.0.7",
+          "changes": [
+            "SMOOTH 60 (isang tap): ni-lock ang refresh rate sa 60Hz, 0.5x na animation, hindi pinapagana ang window blur, binabawasan ang Wi-Fi/Bluetooth na pag-scan sa background, in-off ang battery saver, pinapagana ang Surface Pacing at Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.suref. debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-awtomatikong mali, heads-up), pinapagana ang performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes ang mga app sa iba pang third-party, walang pinipigilan na app. trim-caches), at simulan ang Smart Thermal Guard. Ang mga pinaghihigpitang debug.sf.* props ay naka-log bilang nilaktawan, hindi mga error.",
+            "Smart Thermal Guard: lightnagbabasa ang weight foreground service ng temperatura ng baterya tuwing 10s sa pamamagitan ng ACTION_BATTERY_CHANGED. Ang Stage 1 (>=42°C) ay nagpapakita ng 3s advisory na alisin ang case / gumamit ng fan; Ang Stage 2 (>=44°C) ay nagpapakita ng kritikal na babala + 200ms vibration at awtomatikong nagpapatakbo ng cmd thermalservice reset; sa ibaba 40°C muling inilalapat nito ang cmd thermalservice override-status 0. 3 minutong cooldown; hihinto sa Restore Defaults.",
+            "Real Game FPS at Temp Overlay (Touch-Through): i-toggle sa Pag-tune (default OFF, humihiling ng SYSTEM_ALERT_WINDOW). Mga minimum na tabletas [60 FPS | 38°C] sa kanang itaas, 50% itim na background, 11sp monospace, dynamic na FPS kulay (berde >=55, dilaw 40–54, pula <40), mga flag FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Real FPS bawat 1s sa pamamagitan ng foreground package detection + dumpsys SurfaceFlinger --list/--latency (SurfaceView/BLAST prioritized), fallback dumpsys gfxinfo framestats, over one persistent Shizuku shell stream.",
+            "Refresh Rate: piliin ang Auto / 60 / 90 / 120Hz batay sa mga display mode na nakita sa iyong device.",
+            "Game Boost: awtomatikong nakikita ang mga naka-install na laro (CODM global/Garena/VNG/Warzone/CNd), magdagdag ng mga custom na laro ayon sa pangalan ng package, per-game toggle, OS Downscale sa pamamagitan ng cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x na laro Mode, Compile AOT, at isang EXTREME 60 na button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+            "Bar sa ibabang tab: 4 na tab — Tahanan, Laro, Pag-tune, Impormasyon.",
+            "Fine Tuning: toggles para sa mabilis na animation, blur off, Wi-Fi/Bluetooth scan off, Real Game FPS & Temp Monitor (Overlay) (off bilang default), at Fixed Performance Mode (off bilang default).",
+            "Live na Buod: aktibong refresh rate, temperatura at antas ng baterya, libreng RAM, aktibong bilang ng laro, at suporta sa laro ng cmd sa ROM.",
+            "In-app Update Checker: awtomatikong sinusuri ang Mga Paglabas ng GitHub sa bawat paglunsad + manual na Check Update button sa tab na Impormasyon; dialog ng pag-update, APK pag-download sa pamamagitan ng DownloadManager, at pag-install ng in-app.",
+            "Push Notifications (FCM): dumarating ang mga notification ng update sa release kahit na sarado na ang app, ipinadala sa LIGHT-sariling paksa ng flow_updates ng Flow (channel flow_updates, hindi na ibinahagi sa LIGHT-Zenith). Ang pamagat/katawan ng notification ay awtomatikong sumusunod sa wika ng system ng telepono; Android 13+ pahintulot sa notification.",
+            "Awtomatikong System Language: sumusunod sa locale ng telepono — Indonesian para sa in/id, English para sa bawat ibang bansa/local (UI, notification, thermal alert, overlay label, activity log at dialog).",
+            "CODM Anti-Stutter Tips + honest notes para sa OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Backup & Restore Defaults: nire-restore ang surface pacing props (sa 0), nagpapatakbo ng cmd thermalservice reset, muling pinapagana ang master sync + mga head-up na notification, ibinabalik ang standby bucket ng ibang app sa working_set, game mode sa standard, at ihihinto ang Thermal Guard.",
+            "Log ng Aktibidad: bawat Shizuku resulta ng utos (✓ / ✗ ​​​​/ –) na may napapalawak na mga detalye (maaasahang paghihintay sa proseso, walang maling timeout)."
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "SMOOTH 60 (isang pag-tap): ni-lock ang refresh rate sa 60Hz, 0.5x na animation, hindi pinapagana ang window blur, binabawasan ang Wi-Fi/Bluetooth na pag-scan sa background, in-off ang battery saver, pinapagana ang Game Mode ng performance, aktibong standby na bucket + doze whitelist, at pinapalaya RAM.",
+            "Refresh Rate: piliin ang Auto / 60 / 90 / 120Hz batay sa mga display mode na nakita sa iyong device.",
+            "Game Boost: awtomatikong nakikita ang mga naka-install na laro (CODM global/Garena/VNG/Warzone/CNd), magdagdag ng mga custom na laro ayon sa pangalan ng package, per-game toggle, OS Downscale sa pamamagitan ng cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x / 0.45x na laro Mode, Compile AOT, at isang EXTREME 60 na button (0.3x downscale + Fixed Performance Mode ON + Game Mode + libre RAM; Android 12+).",
+            "Bar sa ibabang tab: 4 na tab — Tahanan, Laro, Pag-tune, Impormasyon.",
+            "Fine Tuning: toggles para sa mabilis na animation, blur off, Wi-Fi/Bluetooth scan off, at Fixed Performance Mode (off bilang default).",
+            "Live na Buod: aktibong refresh rate, temperatura at antas ng baterya, libreng RAM, aktibong bilang ng laro, at suporta sa laro ng cmd sa ROM.",
+            "In-app Update Checker: awtomatikong sinusuri ang Mga Paglabas ng GitHub sa bawat paglunsad + manual na Check Update button sa tab na Impormasyon; dialog ng pag-update, APK pag-download sa pamamagitan ng DownloadManager, at pag-install ng in-app.",
+            "Push Notifications (FCM): dumarating ang mga notification ng update sa release kahit na sarado na ang app, ipinadala sa LIGHT-sariling paksa ng flow_updates ng Flow (channel flow_updates, hindi na ibinahagi sa LIGHT-Zenith). Ang pamagat/katawan ng notification ay awtomatikong sumusunod sa wika ng system ng telepono; Android 13+ pahintulot sa notification.",
+            "Automatic System Language: sumusunod sa locale ng telepono — Indonesian para sa in/id, English para sa bawat ibang bansa/locale (UI, log ng aktibidad, mga dialog at push notification).",
+            "CODM Anti-Stutter Tips + honest notes para sa OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Mga Default ng Pag-backup at Pag-restore: ang bawat binagong setting ng system ay unang na-snapshot at maaaring ibalik.",
+            "Log ng Aktibidad: bawat Shizuku resulta ng utos (✓ / ✗ ​​​​/ –) na may napapalawak na mga detalye (maaasahang paghihintay sa proseso, walang maling timeout).",
+            "Walang root kinakailangan: lahat ng pagbabago sa system ay tumatakbo sa Shizuku (ADB shell, uid 2000).",
+            "Mga File: LIGHT-Flow-v1.0.6.apk (3.3M)"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "SMOOTH 60 one button: lock refresh rate 60Hz, animation 0.5x, i-off ang blur at i-scan Wi-Fi/Background Bluetooth",
+            "Game Boost: awtomatikong pag-detect ng laro at OS Downscale sa pamamagitan ng cmd game downscale",
+            "Fine Tuning: mabilis na animation, blur off, Wi-Fi/Bluetooth scan off, Fixed Performance Mode",
+            "Live na Buod: aktibong refresh rate, temperatura at antas ng baterya, libreng RAM, at suporta sa cmd ng game ROM"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Mga opsyon sa Refresh Rate Auto / 60 / 90 / 120Hz ayon sa display mode ng device",
+            "Mga menu sa ibabang tab 4: Home, Laro, Pag-tune, Impormasyon",
+            "Suporta sa device ng OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
+          ]
+        }
+      ]
+    },
+    "light-zenith": {
+      "subtitle": "VANTA Edition",
+      "description": "Dashboard ng pag-optimize non-root, HUD, at 24 na mga tool para sa ecosystem LIGHT na may madilim na neon-purple na hitsura ng VANTA. Naglalaman ng 194 na feature sa 9 na grupo, Editor ng Mga Setting, Manu-manong Pag-tune, at suporta para sa 9 na wika.",
+      "requires": "Android 9+ · Shizuku",
+      "tags": [
+        "Mga dashboard",
+        "HUD",
+        "VANTA"
+      ],
+      "changelog": [
+        {
+          "version": "v2.6.0",
+          "changes": [
+            "Manu-manong Pag-tune: itakda ang refresh rate / target FPS, sukat ng animation, DPI, at talahanayan ng mga setting ng pag-edit sa pamamagitan ng Shizuku",
+            "Editor ng Mga Setting na may paghahanap, mga tab sa bawat talahanayan (system, secure, global), at pag-edit ng inline na halaga",
+            "Mga karagdagang Shizuku command: haptic feedback, scan Wi-Fi/Bluetooth, Wi-Fi wakeup, captive portal probe, idle doze, storage fstrim",
+            "dialog ng VANT at banner ng notification para sa bawat pagbabago"
+          ]
+        },
+        {
+          "version": "v2.5.0",
+          "changes": [
+            "Paglabas ng VANTA Edition: 194 na feature sa 9 na grupo at 24 na tool",
+            "Mabilis na i-access ang Manu-manong Pag-tune mula sa Home, Mga Tampok, at Mga Setting",
+            "Mga tapat na label: ang mga feature na walang awtomatikong command ay minarkahan na naka-save lang, ang impormasyon ng mga tool ay minarkahan na Info lang"
+          ]
+        }
+      ]
+    },
+    "light-multitool": {
+      "subtitle": "Command Center at Workbench",
+      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, at Shizuku/Root Workbench. Mayroong Optic Studio, mga precision sensor, Field Utilities, system telemetry, at Security Center na may biometric lock.",
+      "requires": "Android 8+ · Shizuku / Root opsyonal",
+      "tags": [
+        "Mga gamit",
+        "censorship",
+        "Privacy Vault"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Command Center: live na SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner na may Dry-Run",
+            "Field at Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utility, Offline Privacy Vault",
+            "System at Lab: telemetry ng baterya/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+            "Security Center: 3 theme mode, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: torch brightness, strobe, SOS, Morse, at screen fill light",
+            "Mga Precision Sensor: Lux meter, 3-axis spirit level, compass",
+            "Mga Field Utility: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
+            "Pagsasama ng Shizuku API, biometrics, at awtomatikong pag-update ng alerto"
+          ]
+        }
+      ]
+    },
+    "light-apex": {
+      "subtitle": "APEX Tuner",
+      "description": "Performance at game tuning toolkit na may 60 APEX Tuner function: Game Mode, Driver at Overlay, Power & Policy, SF/HWUI/EGL, at ROOT GPU Props. 50 function non-root passthrough Shizuku, 10 props GPU root awtomatikong naka-lock sa device non-root.",
+      "requires": "Android 8+ · Shizuku (root opsyonal)",
+      "tags": [
+        "Mga tuner",
+        "Mode ng Laro",
+        "GPU"
+      ],
+      "changelog": [
+        {
+          "version": "v7.7",
+          "changes": [
+            "Quick Settings Tile \"APEX BOOST\": Ilapat ang iyong naka-save na Baterya, Balanse, o Maximum na profile (Hz lock, FPS cap, render scale, AA, engine config) mula mismo sa notification panel, na may live na profile/Hz subtitle at Shizuku/root status feedback.",
+            "Mga shortcut sa profile sa home screen: Ang mga shortcut ng Baterya (60Hz), Balanse (90Hz), at Maximum (120Hz + FXAA) ay dynamic na nakarehistro at maaaring i-pin sa home screen mula sa GAME › TARGET; Ang pag-tap sa isa ay naglulunsad ng LIGHT APEX at inilalapat kaagad ang profile na iyon.",
+            "APEX Tuner — Kategorya 1 (60 function): Bagong TUNER tab na may 60 registry-driven na function sa Game Mode, Driver at Overlay, Power & Policy, SF/HWUI/EGL, at ROOT GPU Props — bawat isa ay may apply/reset, per-game active state, Reset Group, at Reset All Tuner.",
+            "Awtomatikong root pag-detect at pag-lock: Awtomatikong nakikita ang root at pinapanatili ang 10 root-lamang GPU na props na naka-lock gamit ang isang ROOT badge sa non-root na device, habang tumatakbo ang 50 non-root function sa Shizuku/ADB.",
+            "Changelog in update dialog: I-update ang mga notification at ang in-app na update dialog ay nagpapakita na ngayon ng release na mataaslights bago mag-download.",
+            "Awtomatikong FCM push on release: Bawat bagong release ay awtomatikong nagpapadala ng notification ng update sa light_apex_updates na paksa.",
+            "Awtomatikong pagsusuri sa pag-update: Sinusuri ang pinakabagong release ng GitHub sa paglulunsad at nagpapakita ng dialog ng pag-update kapag may available na mas bagong bersyon.",
+            "In-app APK na pag-download: Dina-download ang bagong APK nang direkta sa loob ng app gamit ang isang live na progress bar, pagkatapos ay bubuksan ang Android installer.",
+            "Mga notification sa pag-update: Mga lokal na notification kapag may nakitang update, kasama ang mga push notification ng Firebase Cloud Messaging sa light_apex_updates na paksa na may suporta sa pag-tap-to-update.",
+            "Changelog in update dialog: Ipinapakita ang release na mataaslights (\"Ano'ng Bago\") sa update dialog bago mag-download.",
+            "Awtomatikong release push: Ang GitHub Actions ay bumubuo, pumipirma, nagpa-publish ng release, at awtomatikong nagpapadala ng notification ng update sa FCM.",
+            "Target at profile ng laro: Awtomatikong nade-detect ang mga naka-install na laro/app, sinusuportahan ang mga custom na pangalan ng package, at inilalapat ang Baterya, Balanse, o Maximum na profile kasama ang Weak-Chip Assist (anti-frame-drop).",
+            "Light APEX Engine: One-tap FPS lock, render scale, anti-aliasing, animation scale, window blur toggle, at War Net lock, na may Restore Default System.",
+            "Game driver at graphics engine: Piliin ang Default (stock), Game Driver (opt-in boost), Prerelease (dev driver), o System GPU (ANGLE / Native)."
+          ]
+        },
+        {
+          "version": "v7.6",
+          "changes": [
+            "APEX Tuner Category 1: 60 function sa TUNER tab na kumpleto sa pag-apply/reset sa bawat function",
+            "Awtomatikong i-detect ang root at i-lock ang 10 props GPU root sa device non-root",
+            "Lumilitaw ang changelog sa dialog ng update bago mag-download",
+            "Itinutulak ng awtomatikong FCM ang bawat release sa paksang light_apex_updates"
+          ]
+        },
+        {
+          "version": "v7.5",
+          "changes": [
+            "Tingnan kung may mga awtomatikong pag-update sa Mga Paglabas ng GitHub kapag binuksan ang application",
+            "I-download ang APK nang direkta sa loob ng app na may progress bar at installer Android",
+            "Notification ng lokal na update + FCM na may tap-to-update"
+          ]
+        }
+      ]
+    },
+    "light-vanguard": {
+      "subtitle": "Shizuku Kontrol at Updater",
+      "description": "Android application na may Shizuku based na mga kontrol, Terminal Shell, Game Lab, at built-in na update checker. Sinusuportahan ang Android 8.0+ na may 9 na lokalisasyon ng wika.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Shizuku",
+        "Terminal",
+        "Updater"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Mga instant na pagsusuri sa release ng GitHub, mga notification sa pag-update sa background, at mga trigger ng update sa FCM",
+            "Downloader APK sa loob ng app na may live na progreso",
+            "Suporta sa pag-install sa pamamagitan ng Shizuku / Android package installer"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Buong lokalisasyon ng 9 na wika sa mga screen at dialog",
+            "Diagnostic fix Wi-Fi Game Lab sa Android 10–15+",
+            "Shizuku command error feedback + live na output sa Terminal Shell"
+          ]
+        }
+      ]
+    },
+    "light-repo": {
+      "subtitle": "Catalog APK Native",
+      "description": "Native APK catalog app (Kotlin + Jetpack Compose, walang HTML/WebView) para sa LIGHT Krusher Shizuku Repo. Buksan ang application nang direkta tingnan ang listahan ng mga module, kabuuang pag-download sa itaas, bilang ng mga pag-download para sa bawat module, hanapin ang module, tingnan ang mga detalye + changelog, pagkatapos ay i-download at i-install ang APK nang direkta mula sa application.",
+      "requires": "Android 8+ · Walang Shizuku para sa catalog",
+      "tags": [
+        "Catalog",
+        "Katutubo",
+        "Mag-compose"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa mga istatistika ng asset ng GitHub Releases",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
+            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
+            "Ang mga in-app na APK na pag-download ay direktang pumupunta sa mga asset ng GitHub Releases, kaya ang bawat pag-download mula sa LIGHT Repo ay binibilang sa mga istatistika ng release; mananatiling matatag ang mga lokal na filename",
+            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
+            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
+            "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
+            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa mga istatistika ng asset ng GitHub Releases",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
+            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
+            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
+            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
+            "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
+            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa mga istatistika ng asset ng GitHub Releases",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
+            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
+            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
+            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
+            "Mga social link ng footer: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
+            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa `light_repo_updates`)",
+            "Native dark neon cyan/violet interface",
+            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases APK mga istatistika ng asset",
+            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, Performance, Tools, Opsyonal Root, Catalog)",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app APK downloader na may progress bar, stable filename, at awtomatikong Android package installer launch",
+            "Native dark neon cyan/violet interface na may custom na adaptive na icon"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "changes": [
+            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
+            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
+            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa GitHub Releases APK mga istatistika ng asset",
+            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
+            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
+            "In-app APK downloader na may progress bar, stable filename, at awtomatikong Android package installer launch",
+            "Native dark neon cyan/violet interface na may custom na adaptive na icon",
+            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        }
+      ]
+    }
+  }
+}

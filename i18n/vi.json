@@ -1,0 +1,381 @@
+{
+  "lang": "vi",
+  "source": "modules.json",
+  "modules": {
+    "light-pulse": {
+      "subtitle": "Plugin kết hợp Gaming & Daily AxManager",
+      "description": "Plugin AxManager hybrid Root/Non-Root: hồ sơ Gaming & Hàng ngày, Auto Profile mỗi ứng dụng, Game Library với các giá trị đặt trước cho mỗi trò chơi (thanh trượt giảm tỷ lệ, khóa 60Hz), Background Freezer, Latency Lab + Smart DNS, Nhiệt & Charging Guard với thanh trượt, lịch sử nhiệt độ/pin, giá trị đặt trước Xuất/Nhập JSON và nhật ký khôi phục. Thích hợp cho điện thoại di động cấp thấp của thập niên 2020 (Android 10/11+, RAM mức trung bình thấp), chạy qua chế độ AxManager root hoặc shell/Shizuku.",
+      "requires": "Android 8+ · AxManager (Root/Non-Root)",
+      "tags": [
+        "Gaming",
+        "Daily",
+        "Auto Profile",
+        "Game Library",
+        "Latency Lab",
+        "AxManager"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.2",
+          "changes": [
+            "Đã sửa lỗi công cụ trong AxManager: moduleDir của ksu.moduleInfo() là một đối tượng {path:...}, hiện được trích xuất thành đường dẫn tuyệt đối chuỗi cho cwd",
+            "Tất cả hành động WebUI (Gaming/Daily, Thermal Guard, thanh trượt, auto profile, lịch sử, v.v.) chạy lại bình thường trên AxManager"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "changes": [
+            "Sửa tiêu đề WebUI xuyên qua thanh trạng thái: tải insets.css/colors.css AxManager + đệm vùng an toàn (dự phòng 32px trên cùng), tiêu đề cố định kéo dài ra phía sau thanh trạng thái",
+            "Thêm lớp phủ tải giật gân khi đọc trạng thái ban đầu (tự động mờ dần + dự phòng 2,5 giây)",
+            "Đã sửa lỗi điều hướng phía dưới và khoảng cách trang tính để điều hướng bằng cử chỉ"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Auto Profile mỗi ứng dụng: Gaming tự động khi mở ứng dụng được giám sát, quay lại cấu hình trước đó khi thoát (khoảng thời gian trượt 4-30 giây)",
+            "Game Library: cài đặt trước cho mỗi trò chơi (chế độ hiệu suất/pin/tiêu chuẩn, thanh trượt giảm tỷ lệ 0,5-1,0, phím 60Hz) với biểu tượng ứng dụng",
+            "Background Freezer: buộc dừng ứng dụng đã chọn khi Gaming bắt đầu lưu RAM mà không có root",
+            "Latency Lab: Kiểm tra ping Cloudflare/Google/Quad9/AdGuard, lịch sử mẫu, mức cao nhanh nhấtlight; Gaming yêu cầu Wi-Fi độ trễ thấp + tắt điều tiết quét",
+            "Lịch sử nhiệt độ và pin (biểu đồ 1 phút) + Charging Guard với thanh trượt nhiệt độ và thông báo",
+            "Thanh trượt Tinh chỉnh: tỷ lệ hoạt ảnh 0,25-1,0x, ngưỡng Thermal Guard, nhiệt độ sạc, khoảng thời gian Auto Profile",
+            "Xuất/Nhập giá trị đặt sẵn JSON cho cài đặt, Game Library, Danh sách tự động và danh sách Ngăn đông",
+            "WebUI 5 tab chủ đề ngọc lục bảo màu tím neon mới (Trang chủ, Gaming, Tinh chỉnh, Mạng, Thông tin) với các biểu tượng vector gốc không có biểu tượng cảm xúc",
+            "Các liên kết Telegram, MagiskModule, GitHub chính thức trong README, module.prop, trình cài đặt và tab Thông tin"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Bản phát hành đầu tiên LIGHT Pulse: plugin AxManager hybrid Root/Non-Root",
+            "Cấu hình Gaming: Hoạt ảnh 0,5 lần, tắt cảnh báo, tắt trình tiết kiệm pin, Fixed Performance Mode, DND, chế độ trò chơi + giảm tỷ lệ cho trò chơi mục tiêu, xóa nền và điều chỉnh kernel tùy chỉnh root (TCP BBR, swappiness, vfs_cache_ Pressure)",
+            "Cấu hình hàng ngày: hoạt ảnh 0,5 lần, bật cảnh báo, bật Trình tiết kiệm pin, tắt Fixed Performance Mode, tắt DND và xóa bộ nhớ đệm",
+            "6 điều chỉnh nhanh: Hoạt ảnh 0,5x, Cảnh báo, DND, Tiết kiệm pin, Fixed Performance Mode, Khóa 60Hz",
+            "Smart DNS: Tắt, Tự động, AdGuard DNS, Cloudflare, Tùy chỉnh + kiểm tra kết nối",
+            "Trình theo dõi nhiệt độ và mức pin trực tiếp, RAM miễn phí, cấu hình hoạt động và chế độ truy cập (Root/Shell)",
+            "Thermal Guard: Cảnh báo 42°C và tự động khôi phục tất cả các chỉnh sửa ở 44°C",
+            "Nhật ký khôi phục, Khôi phục mặc định, tự động khôi phục khi gỡ cài đặt, dịch vụ khởi động và nút Hành động",
+            "WebUI đèn neon tối với các biểu tượng vector gốc, tiếng Anh và tiếng Indonesia, không có phụ thuộc bên ngoài"
+          ]
+        }
+      ]
+    },
+    "light-flow": {
+      "subtitle": "Động cơ 60Hz mượt mà",
+      "description": "APK non-root dựa trên Shizuku để giúp HP và trò chơi mượt mà hơn trên 60Hz/60fps. Có một nút SMOOTH 60, các tùy chọn tốc độ làm mới, Game Boost với OS Downscale và tinh chỉnh. Tối ưu hóa cho OPPO A53 / ColorOS 12.1.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Trơn tru",
+        "60Hz",
+        "Tăng cường trò chơi"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Đã sửa lỗi lớp phủ FPS bị kẹt tại -- trên ColorOS: phát hiện tiền cảnh thông qua hiển thị cửa sổ dumpsys (+ dự phòng hoạt động hoạt động của UsageStats / dumpsys), xếp hạng lớp SurfaceFlinger đã sửa (pkg/activity#0, SurfaceView, BLAST; giảm các lớp ActRecordInputSink / hex-prefix), bộ nhớ đệm lớp trên mỗi gói, dự phòng gfxinfo.",
+            "Lớp phủ 2.0: chỉ hiển thị bên trong các trận đấu đã được kiểm tra, FPS thực + tạm thời + CPU (có thể chuyển đổi), 4 vị trí góc, phiên report.",
+            "Chế độ tự động + cấu hình mỗi trò chơi, màn hình CPU/[1]] trực tiếp, cập nhật trong ứng dụng một lần nhấn qua Shizuku và các ô Cài đặt nhanh (SMOOTH 60 / Khôi phục mặc định / FPS Lớp phủ).",
+            "SMOOTH 60 (một lần nhấn): khóa tốc độ làm mới thành 60Hz, hoạt ảnh 0,5 lần, vô hiệu hóa làm mờ cửa sổ, giảm Wi-Fi/quét nền Bluetooth, tắt trình tiết kiệm pin, chạy Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_back Pressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd Thermalservice ghi đè-trạng thái 0, nội dung cmd set-master-sync-tự động sai, cảnh báo tắt), bật hiệu suất Chế độ trò chơi + am set-standby-bucket <game> hoạt động + danh sách trắng ngủ gật, đóng băng mềm các ứng dụng bên thứ ba khác ở mức hạn chế (không buộc dừng, không tắt tất cả, không cắt bộ đệm) và khởi động Thông minh Thermal Guard. Các đạo cụ debug.sf.* bị hạn chế được ghi lại là bị bỏ qua chứ không phải lỗi.",
+            "Thông minh Thermal Guard: lightdịch vụ trọng lượng ở nền trước đọc nhiệt độ pin cứ sau 10 giây thông qua ACTION_BATTERY_CHANGED. Giai đoạn 1 (>=42°C) hiển thị lời khuyên 3 giây nên tháo vỏ máy/sử dụng quạt; Giai đoạn 2 (>=44°C) hiển thị cảnh báo nghiêm trọng + rung 200ms và tự động chạy thiết lập lại dịch vụ nhiệt cmd; dưới 40°C, nó áp dụng lại trạng thái ghi đè dịch vụ nhiệt cmd 0. Thời gian hồi chiêu 3 phút; dừng ở Khôi phục mặc định.",
+            "Lớp phủ 2.0 — Trò chơi thực FPS · Nhiệt độ · CPU (Chạm qua): chỉ hiển thị bên trong các trò chơi đã được kiểm tra. Thuốc [60 FPS | 38°C | CPU 42%] (hoặc thu gọn [60 FPS | 38°C]), 4 vị trí góc, 50% nền đen, 11sp đơn cách, màu FPS động (xanh lục >=55, vàng 40–54, đỏ <40), cờ FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Đã sửa lỗi -- FPS: tính năng phát hiện tiền cảnh hiện sử dụng hiển thị cửa sổ dumpsys (với dự phòng hoạt động hoạt động UsageStats + dumpsys) và xếp hạng lớp ưu tiên <pkg>/<activity>#0 / SurfaceView / BLAST trong khi loại bỏ các lớp ActRecordInputSink / Hoạt độngRecord{ / hex-prefix, cùng với dự phòng gfxinfo và bộ nhớ đệm lớp trên mỗi gói.",
+            "Phiên Report: rời khỏi trò chơi đã chọn sẽ tiết kiệm trung bình/phút FPS, nhiệt độ tối đa, thời lượng và mức giảm pin trong tab Điều chỉnh.",
+            "Chế độ tự động + Cấu hình mỗi trò chơi: mỗi trò chơi được kiểm tra có cấu hình riêng (SMOOTH 60 hoặc EXTREME 60 + OS Downscale). Việc mở trò chơi sẽ tự động áp dụng hồ sơ của nó; việc rời khỏi sẽ chạy Khôi phục mặc định và đặt lại các nút chuyển đổi thủ công của bạn. Dịch vụ tiền cảnh + UsageStats (Quyền truy cập sử dụng được cấp qua Shizuku); bật/tắt từ tab Trò chơi.",
+            "Giám sát trực tiếp CPU/GPU: CPU tải từ /proc/stat delta, tần số avg/max CPU, CPU/GPU vùng nhiệt, mô hình GPU; cập nhật mỗi giây trong tab Điều chỉnh (một số tệp sysfs GPU bị giới hạn SELinux trên ColorOS).",
+            "Cập nhật trong ứng dụng một chạm: GitHub phát hành → Tải xuống + Cài đặt (1 chạm) tải APK xuống công khai Tải xuống và cài đặt nó qua Shizuku (cp to /data/local/tmp + pm install -r); quay lại trình cài đặt Android khi Shizuku tắt.",
+            "Ô cài đặt nhanh: SMOOTH 60, Khôi phục mặc định và Lớp phủ FPS.",
+            "Tốc độ làm mới: chọn Tự động / 60/90/120Hz dựa trên các chế độ hiển thị được phát hiện trên thiết bị của bạn.",
+            "Game Boost: tự động phát hiện các trò chơi đã cài đặt (CODM toàn cầu/Garena/VNG/Warzone/CNd), thêm trò chơi tùy chỉnh theo tên gói, chuyển đổi cho mỗi trò chơi, Giảm hệ điều hành thông qua giảm tỷ lệ trò chơi cmd (Tắt / 0,9x / 0,8x / 0,7x / 0,6x / 0,5x / 0,45x / 0,4x / 0,35x / 0,3x), Áp dụng Chế độ trò chơi, Biên dịch AOT, và một nút EXTREME 60 (thu nhỏ 0,3x + Fixed Performance Mode BẬT + Chế độ trò chơi + Nhịp độ bề mặt + đóng băng nhẹ + Thermal Guard; Android 12+).",
+            "Thanh tab dưới cùng: 4 tab - Trang chủ, Trò chơi, Điều chỉnh, Thông tin."
+          ]
+        },
+        {
+          "version": "v1.0.7",
+          "changes": [
+            "SMOOTH 60 (một lần nhấn): khóa tốc độ làm mới thành 60Hz, hoạt ảnh 0,5 lần, vô hiệu hóa làm mờ cửa sổ, giảm Wi-Fi/quét nền Bluetooth, tắt trình tiết kiệm pin, chạy Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_back Pressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd Thermalservice ghi đè-trạng thái 0, nội dung cmd set-master-sync-tự động sai, cảnh báo tắt), bật hiệu suất Chế độ trò chơi + am set-standby-bucket <game> hoạt động + danh sách trắng ngủ gật, đóng băng mềm các ứng dụng bên thứ ba khác ở mức hạn chế (không buộc dừng, không tắt tất cả, không cắt bộ đệm) và khởi động Thông minh Thermal Guard. Các đạo cụ debug.sf.* bị hạn chế được ghi lại là bị bỏ qua chứ không phải lỗi.",
+            "Thông minh Thermal Guard: lightdịch vụ trọng lượng ở nền trước đọc nhiệt độ pin cứ sau 10 giây thông qua ACTION_BATTERY_CHANGED. Giai đoạn 1 (>=42°C) hiển thị lời khuyên 3 giây nên tháo vỏ máy/sử dụng quạt; Giai đoạn 2 (>=44°C) hiển thị cảnh báo nghiêm trọng + rung 200ms và tự động chạy thiết lập lại dịch vụ nhiệt cmd; dưới 40°C, nó áp dụng lại trạng thái ghi đè dịch vụ nhiệt cmd 0. Thời gian hồi chiêu 3 phút; dừng ở Khôi phục mặc định.",
+            "Trò chơi thực FPS & Lớp phủ tạm thời (Chạm qua): chuyển đổi trong Điều chỉnh (TẮT mặc định, yêu cầu SYSTEM_ALERT_WINDOW). Thuốc tối thiểu [60 FPS | 38°C] ở trên cùng bên phải, 50% nền đen, 11sp đơn cách, màu động FPS (xanh lá cây >=55, vàng 40–54, đỏ <40), cờ FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Real FPS cứ sau 1 giây thông qua phát hiện gói tiền cảnh + dumpsys SurfaceFlinger --list/--latency (ưu tiên SurfaceView/BLAST), dumpsys gfxinfo framestats dự phòng, trên một luồng shell Shizuku liên tục.",
+            "Tốc độ làm mới: chọn Tự động / 60/90/120Hz dựa trên các chế độ hiển thị được phát hiện trên thiết bị của bạn.",
+            "Game Boost: tự động phát hiện các trò chơi đã cài đặt (CODM toàn cầu/Garena/VNG/Warzone/CNd), thêm trò chơi tùy chỉnh theo tên gói, chuyển đổi cho mỗi trò chơi, Giảm hệ điều hành thông qua giảm tỷ lệ trò chơi cmd (Tắt / 0,9x / 0,8x / 0,7x / 0,6x / 0,5x / 0,45x / 0,4x / 0,35x / 0,3x), Áp dụng Chế độ trò chơi, Biên dịch AOT, và một nút EXTREME 60 (thu nhỏ 0,3x + Fixed Performance Mode BẬT + Chế độ trò chơi + Nhịp độ bề mặt + đóng băng nhẹ + Thermal Guard; Android 12+).",
+            "Thanh tab dưới cùng: 4 tab - Trang chủ, Trò chơi, Điều chỉnh, Thông tin.",
+            "Tinh chỉnh: chuyển đổi để tạo hình động nhanh, tắt mờ, tắt Wi-Fi/quét Bluetooth, Real Game FPS & Temp Monitor (Lớp phủ) (tắt theo mặc định) và Fixed Performance Mode (tắt theo mặc định).",
+            "Tóm tắt trực tiếp: tốc độ làm mới đang hoạt động, nhiệt độ và mức pin, RAM miễn phí, số lượng trò chơi đang hoạt động và hỗ trợ trò chơi cmd trên ROM.",
+            "Trình kiểm tra cập nhật trong ứng dụng: tự động kiểm tra Bản phát hành GitHub mỗi lần khởi chạy + nút Kiểm tra cập nhật thủ công trong tab Thông tin; hộp thoại cập nhật, tải xuống APK qua DownloadManager và cài đặt trong ứng dụng.",
+            "Thông báo đẩy (FCM): thông báo cập nhật bản phát hành đến ngay cả khi ứng dụng bị đóng, được gửi đến chủ đề flow_updates của chính LIGHT-Flow (kênh flow_updates, không còn được chia sẻ với LIGHT-Zenith). Tiêu đề/nội dung thông báo tự động tuân theo ngôn ngữ hệ thống của điện thoại; Android Hơn 13 quyền thông báo.",
+            "Ngôn ngữ hệ thống tự động: tuân theo ngôn ngữ của điện thoại — tiếng Indonesia cho in/id, tiếng Anh cho mọi quốc gia/ngôn ngữ khác (Giao diện người dùng, thông báo, cảnh báo nhiệt, nhãn lớp phủ, nhật ký hoạt động và hộp thoại).",
+            "Mẹo chống giật hình CODM + ghi chú trung thực cho OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Mặc định sao lưu & khôi phục: khôi phục đạo cụ nhịp độ bề mặt (về 0), chạy thiết lập lại dịch vụ nhiệt cmd, bật lại đồng bộ hóa chính + thông báo cảnh báo, đặt nhóm chờ của ứng dụng khác về Working_set, chế độ trò chơi về tiêu chuẩn và dừng Thermal Guard.",
+            "Nhật ký hoạt động: mọi kết quả lệnh Shizuku ( ✓ / ✗ ​​​​/ –) với các chi tiết có thể mở rộng (chờ quá trình đáng tin cậy, không hết thời gian chờ sai)."
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "SMOOTH 60 (một lần nhấn): khóa tốc độ làm mới thành 60Hz, hình động 0,5 lần, tắt tính năng làm mờ cửa sổ, giảm Wi-Fi/quét nền Bluetooth, tắt trình tiết kiệm pin, bật Chế độ trò chơi hiệu suất, nhóm chờ hoạt động + danh sách cho phép ngủ gật và giải phóng RAM.",
+            "Tốc độ làm mới: chọn Tự động / 60/90/120Hz dựa trên các chế độ hiển thị được phát hiện trên thiết bị của bạn.",
+            "Game Boost: tự động phát hiện các trò chơi đã cài đặt (CODM toàn cầu/Garena/VNG/Warzone/CNd), thêm trò chơi tùy chỉnh theo tên gói, chuyển đổi cho mỗi trò chơi, Giảm hệ điều hành thông qua giảm tỷ lệ trò chơi cmd (Tắt / 0,9x / 0,8x / 0,7x / 0,6x / 0,5x / 0,45x / 0,4x / 0,35x / 0,3x), Áp dụng Chế độ trò chơi, Biên dịch AOT, và một nút EXTREME 60 (thu nhỏ 0,3 lần + Fixed Performance Mode BẬT + Chế độ trò chơi + miễn phí RAM; Android 12+).",
+            "Thanh tab dưới cùng: 4 tab - Trang chủ, Trò chơi, Điều chỉnh, Thông tin.",
+            "Tinh chỉnh: chuyển đổi để tạo hình động nhanh, tắt mờ, tắt Wi-Fi/quét Bluetooth và Fixed Performance Mode (tắt theo mặc định).",
+            "Tóm tắt trực tiếp: tốc độ làm mới đang hoạt động, nhiệt độ và mức pin, RAM miễn phí, số lượng trò chơi đang hoạt động và hỗ trợ trò chơi cmd trên ROM.",
+            "Trình kiểm tra cập nhật trong ứng dụng: tự động kiểm tra Bản phát hành GitHub mỗi lần khởi chạy + nút Kiểm tra cập nhật thủ công trong tab Thông tin; hộp thoại cập nhật, tải xuống APK qua DownloadManager và cài đặt trong ứng dụng.",
+            "Thông báo đẩy (FCM): thông báo cập nhật bản phát hành đến ngay cả khi ứng dụng bị đóng, được gửi đến chủ đề flow_updates của chính LIGHT-Flow (kênh flow_updates, không còn được chia sẻ với LIGHT-Zenith). Tiêu đề/nội dung thông báo tự động tuân theo ngôn ngữ hệ thống của điện thoại; Android Hơn 13 quyền thông báo.",
+            "Ngôn ngữ hệ thống tự động: tuân theo ngôn ngữ của điện thoại — tiếng Indonesia cho in/id, tiếng Anh cho mọi quốc gia/ngôn ngữ khác (Giao diện người dùng, nhật ký hoạt động, hộp thoại và thông báo đẩy).",
+            "Mẹo chống giật hình CODM + ghi chú trung thực cho OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Mặc định sao lưu & khôi phục: mọi cài đặt hệ thống đã thay đổi đều được chụp nhanh trước và có thể được khôi phục.",
+            "Nhật ký hoạt động: mọi kết quả lệnh Shizuku ( ✓ / ✗ ​​​​/ –) với các chi tiết có thể mở rộng (chờ quá trình đáng tin cậy, không hết thời gian chờ sai).",
+            "Không yêu cầu root: tất cả các thay đổi hệ thống đều diễn ra thông qua Shizuku (ADB shell, uid 2000).",
+            "Tệp: LIGHT-Flow-v1.0.6.apk (3.3M)"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "SMOOTH 60 một nút: khóa tốc độ làm mới 60Hz, hoạt ảnh 0,5x, tắt làm mờ và quét Wi-Fi/Bluetooth nền",
+            "Game Boost: tự động phát hiện trò chơi và giảm quy mô hệ điều hành thông qua việc thu nhỏ trò chơi cmd",
+            "Tinh chỉnh: hoạt ảnh nhanh, tắt mờ, Wi-Fi/tắt quét Bluetooth, Fixed Performance Mode",
+            "Tóm tắt trực tiếp: tốc độ làm mới đang hoạt động, nhiệt độ và mức pin, RAM miễn phí và hỗ trợ cmd ROM trò chơi"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Tùy chọn Refresh Rate Auto/60/90/120Hz theo chế độ hiển thị của thiết bị",
+            "Tab dưới cùng 4 menu: Trang chủ, Trò chơi, Điều chỉnh, Thông tin",
+            "Hỗ trợ thiết bị OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
+          ]
+        }
+      ]
+    },
+    "light-zenith": {
+      "subtitle": "Phiên bản VANTA",
+      "description": "Bảng điều khiển tối ưu hóa non-root, HUD và 24 công cụ cho hệ sinh thái LIGHT với giao diện màu tím neon đậm của VANTA. Chứa 194 tính năng trong 9 nhóm, Trình chỉnh sửa cài đặt, Điều chỉnh thủ công và hỗ trợ 9 ngôn ngữ.",
+      "requires": "Android 9+ · Shizuku",
+      "tags": [
+        "Trang tổng quan",
+        "HUD",
+        "VANTA"
+      ],
+      "changelog": [
+        {
+          "version": "v2.6.0",
+          "changes": [
+            "Điều chỉnh thủ công: đặt tốc độ làm mới / mục tiêu FPS, tỷ lệ hoạt ảnh, DPI và chỉnh sửa bảng cài đặt thông qua Shizuku",
+            "Trình chỉnh sửa cài đặt với tính năng tìm kiếm, tab trên mỗi bảng (hệ thống, bảo mật, toàn cầu) và chỉnh sửa giá trị nội tuyến",
+            "Các lệnh Shizuku bổ sung: phản hồi xúc giác, quét Wi-Fi/Bluetooth, đánh thức Wi-Fi, thăm dò cổng bị khóa, ngủ gật khi không hoạt động, fstrim lưu trữ",
+            "Hộp thoại VANTA và biểu ngữ thông báo cho mỗi thay đổi"
+          ]
+        },
+        {
+          "version": "v2.5.0",
+          "changes": [
+            "Phiên bản VANTA Edition: 194 tính năng trong 9 nhóm và 24 công cụ",
+            "Truy cập nhanh Điều chỉnh thủ công từ Trang chủ, Tính năng và Cài đặt",
+            "Nhãn trung thực: các tính năng không có lệnh tự động được đánh dấu chỉ lưu, thông tin công cụ được đánh dấu chỉ Thông tin"
+          ]
+        }
+      ]
+    },
+    "light-multitool": {
+      "subtitle": "Trung tâm chỉ huy & bàn làm việc",
+      "description": "Trung tâm chỉ huy Android tất cả trong một, công cụ đa năng cảm biến, Kho bảo mật ngoại tuyến và Shizuku/Root Workbench. Có Optic Studio, cảm biến chính xác, Tiện ích hiện trường, hệ thống đo từ xa và Trung tâm bảo mật có khóa sinh trắc học.",
+      "requires": "Android 8+ · Shizuku / Root tùy chọn",
+      "tags": [
+        "Công cụ",
+        "Kiểm duyệt",
+        "Kho bảo mật"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Trung tâm chỉ huy: thanh trạng thái SoC trực tiếp, tìm kiếm công cụ tức thì, đặc quyền cầu nối Tiêu chuẩn/Shizuku/Root, trình chạy cài sẵn với Dry-Run",
+            "Trường & Daily: Studio quang học, Cảm biến chính xác + Máy đo dB âm thanh xung quanh, Tiện ích hiện trường, Kho bảo mật ngoại tuyến",
+            "Hệ thống & Phòng thí nghiệm: đo từ xa pin/RAM/màn hình, Bộ kiểm tra tính đồng nhất OLED, Phòng thí nghiệm Ping TCP, Trình kiểm tra quyền ứng dụng, Shizuku/Root Bàn làm việc",
+            "Trung tâm bảo mật: 3 chế độ chủ đề, khóa sinh trắc học/PIN, Mặt nạ bảo mật demo, FLAG_SECURE, xác minh SHA-256 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: độ sáng của đèn pin, nhấp nháy, SOS, Morse và lấp đầy màn hình light",
+            "Cảm biến chính xác: Máy đo Lux, thước đo 3 trục, la bàn",
+            "Tiện ích hiện trường: thước màn hình, bộ tạo âm 20 Hz–18 kHz, bộ chuyển đổi đơn vị",
+            "Tích hợp Shizuku API, sinh trắc học và cập nhật cảnh báo tự động"
+          ]
+        }
+      ]
+    },
+    "light-apex": {
+      "subtitle": "Bộ điều chỉnh APEX",
+      "description": "Bộ công cụ điều chỉnh trò chơi và hiệu suất với 60 chức năng APEX Tuner: Chế độ trò chơi, Trình điều khiển & Lớp phủ, Sức mạnh & Chính sách, SF/HWUI/EGL và ROOT GPU Đạo cụ. 50 chức năng non-root passthrough Shizuku, 10 đạo cụ GPU root tự động khóa trên thiết bị non-root.",
+      "requires": "Android 8+ · Shizuku (root tùy chọn)",
+      "tags": [
+        "Bộ chỉnh",
+        "Chế độ trò chơi",
+        "GPU"
+      ],
+      "changelog": [
+        {
+          "version": "v7.7",
+          "changes": [
+            "Ô cài đặt nhanh \"APEX BOOST\": Áp dụng cấu hình Pin, Số dư hoặc Tối đa đã lưu của bạn (khóa Hz, giới hạn FPS, tỷ lệ hiển thị, AA, cấu hình động cơ) ngay từ bảng thông báo, với cấu hình trực tiếp/phụ đề Hz và phản hồi trạng thái Shizuku/root.",
+            "Phím tắt cấu hình màn hình chính: Phím tắt Pin (60Hz), Cân bằng (90Hz) và Tối đa (120Hz + FXAA) được đăng ký động và có thể được ghim vào màn hình chính từ GAME > TARGET; nhấn một cái sẽ khởi chạy LIGHT APEX và áp dụng cấu hình đó ngay lập tức.",
+            "Bộ điều chỉnh APEX — Danh mục 1 (60 chức năng): Tab TUNER mới với 60 chức năng dựa trên đăng ký trong Chế độ trò chơi, Trình điều khiển & Lớp phủ, Nguồn & Chính sách, SF/HWUI/EGL và ROOT GPU Đạo cụ - mỗi chức năng có áp dụng/đặt lại, trạng thái hoạt động cho mỗi trò chơi, Nhóm đặt lại và Đặt lại tất cả bộ điều chỉnh.",
+            "Tự động phát hiện và khóa root: Tự động phát hiện root và khóa 10 đạo cụ root chỉ GPU bằng huy hiệu ROOT trên các thiết bị non-root, trong khi 50 non-root chức năng chạy qua Shizuku/ADB.",
+            "Nhật ký thay đổi trong hộp thoại cập nhật: Thông báo cập nhật và hộp thoại cập nhật trong ứng dụng hiện hiển thị mức phát hành caolight trước khi tải xuống.",
+            "Tự động phát hành FCM tự động: Mỗi bản phát hành mới sẽ tự động gửi thông báo cập nhật đến chủ đề light_apex_updates.",
+            "Kiểm tra cập nhật tự động: Kiểm tra bản phát hành GitHub mới nhất khi khởi chạy và hiển thị hộp thoại cập nhật khi có phiên bản mới hơn.",
+            "Tải xuống trong ứng dụng APK: Tải xuống APK mới ngay bên trong ứng dụng bằng thanh tiến trình trực tiếp, sau đó mở trình cài đặt Android.",
+            "Thông báo cập nhật: Thông báo cục bộ khi tìm thấy bản cập nhật, cùng với thông báo đẩy Nhắn tin qua đám mây của Firebase đến chủ đề light_apex_updates với hỗ trợ nhấn để cập nhật.",
+            "Nhật ký thay đổi trong hộp thoại cập nhật: Hiển thị mức phát hành caolights (\"Có gì mới\") trong hộp thoại cập nhật trước khi tải xuống.",
+            "Đẩy bản phát hành tự động: GitHub Actions xây dựng, ký, xuất bản bản phát hành và tự động gửi thông báo cập nhật FCM.",
+            "Mục tiêu và cấu hình trò chơi: Tự động phát hiện các trò chơi/ứng dụng đã cài đặt, hỗ trợ tên gói tùy chỉnh và áp dụng các cấu hình Pin, Số dư hoặc Tối đa cộng với Hỗ trợ chip yếu (chống frame-drop).",
+            "Light Công cụ APEX: Khóa một chạm FPS, tỷ lệ hiển thị, khử răng cưa, tỷ lệ hoạt ảnh, chuyển đổi làm mờ cửa sổ và khóa War Net, với Hệ thống khôi phục mặc định.",
+            "Trình điều khiển trò chơi và công cụ đồ họa: Chọn Mặc định (có sẵn), Trình điều khiển trò chơi (tăng cường chọn tham gia), Phát hành trước (trình điều khiển nhà phát triển) hoặc Hệ thống GPU (ANGLE / Bản địa)."
+          ]
+        },
+        {
+          "version": "v7.6",
+          "changes": [
+            "APEX Tuner Category 1: 60 chức năng trong tab TUNER hoàn chỉnh với việc áp dụng/đặt lại cho mỗi chức năng",
+            "Tự động phát hiện root và khóa 10 đạo cụ GPU root trên thiết bị non-root",
+            "Nhật ký thay đổi xuất hiện trong hộp thoại cập nhật trước khi tải xuống",
+            "FCM tự động đẩy mọi bản phát hành vào chủ đề light_apex_updates"
+          ]
+        },
+        {
+          "version": "v7.5",
+          "changes": [
+            "Kiểm tra các bản cập nhật tự động cho Bản phát hành GitHub khi ứng dụng được mở",
+            "Tải xuống APK trực tiếp bên trong ứng dụng với thanh tiến trình và trình cài đặt Android",
+            "Thông báo cập nhật cục bộ + FCM với tính năng nhấn để cập nhật"
+          ]
+        }
+      ]
+    },
+    "light-vanguard": {
+      "subtitle": "Shizuku Kiểm soát & Cập nhật",
+      "description": "Ứng dụng Android với các điều khiển dựa trên Shizuku, Terminal Shell, Game Lab và trình kiểm tra cập nhật tích hợp. Hỗ trợ Android 8.0+ với 9 bản địa hóa ngôn ngữ.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Shizuku",
+        "Phần cuối",
+        "Trình cập nhật"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Kiểm tra bản phát hành GitHub tức thì, thông báo cập nhật nền và trình kích hoạt cập nhật FCM",
+            "Trình tải xuống APK bên trong ứng dụng với tiến trình trực tiếp",
+            "Hỗ trợ cài đặt thông qua trình cài đặt gói Shizuku / Android"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Bản địa hóa đầy đủ 9 ngôn ngữ trên màn hình và hộp thoại",
+            "Sửa lỗi chẩn đoán Wi-Fi Game Lab trong Android 10–15+",
+            "Shizuku phản hồi lỗi lệnh + đầu ra trực tiếp trong Terminal Shell"
+          ]
+        }
+      ]
+    },
+    "light-repo": {
+      "subtitle": "Danh mục APK Bản địa",
+      "description": "Ứng dụng danh mục gốc APK (Kotlin + Jetpack Compose, không có HTML/WebView) cho LIGHT Krusher Shizuku Repo. Mở ứng dụng trực tiếp xem danh sách các mô-đun, tổng số lượt tải xuống ở trên, số lượt tải xuống cho từng mô-đun, tìm kiếm mô-đun, xem chi tiết + nhật ký thay đổi, sau đó tải xuống và cài đặt APK trực tiếp từ ứng dụng.",
+      "requires": "Android 8+ · Không Shizuku cho danh mục",
+      "tags": [
+        "Danh mục",
+        "Tự nhiên",
+        "Soạn"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub Releases",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
+            "Các lượt tải xuống trong ứng dụng APK sẽ chuyển trực tiếp đến nội dung GitHub Releases, vì vậy mọi lượt tải xuống từ LIGHT Repo đều được tính vào số liệu thống kê về bản phát hành; tên tập tin địa phương vẫn ổn định",
+            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
+            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
+            "Liên kết xã hội ở chân trang với các biểu tượng thương hiệu: nhóm Telegram, Magisk Hồ sơ mô-đun, GitHub và trang web LIGHT",
+            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề light_repo_updates)",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản",
+            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub Releases",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
+            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
+            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
+            "Liên kết xã hội ở chân trang với các biểu tượng thương hiệu: nhóm Telegram, Magisk Hồ sơ mô-đun, GitHub và trang web LIGHT",
+            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề light_repo_updates)",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản",
+            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub Releases",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
+            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
+            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
+            "Liên kết xã hội ở chân trang: Nhóm Telegram, hồ sơ mô-đun Magisk, GitHub và trang web LIGHT",
+            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề `light_repo_updates`)",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản",
+            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên thống kê tài sản GitHub Releases APK",
+            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng APK với thanh tiến trình, tên tệp ổn định và tự động khởi chạy trình cài đặt gói Android",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản với biểu tượng thích ứng tùy chỉnh"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
+            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
+            "Số lượt tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên thống kê tài sản GitHub Releases APK",
+            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
+            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
+            "Trình tải xuống trong ứng dụng APK với thanh tiến trình, tên tệp ổn định và tự động khởi chạy trình cài đặt gói Android",
+            "Giao diện màu lục lam/tím neon đậm nguyên bản với biểu tượng thích ứng tùy chỉnh",
+            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
+          ]
+        }
+      ]
+    }
+  }
+}

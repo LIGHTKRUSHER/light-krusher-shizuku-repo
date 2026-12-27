@@ -1,0 +1,381 @@
+{
+  "lang": "ms",
+  "source": "modules.json",
+  "modules": {
+    "light-pulse": {
+      "subtitle": "Hibrid Gaming & Daily AxManager Pemalam",
+      "description": "Pemalam AxManager hibrid Root/Non-Root: profil Gaming & Harian, Auto Profile setiap Apl, Game Library dengan pratetap setiap permainan (gelangsar bawah skala, kunci 60Hz), Background Freezer, Latency Lab + Smart DNS, Terma & Charging Guard dengan peluncur, jurnal suhu/gelek balik [0], sejarah praset/batar semula] Sesuai untuk telefon bimbit peringkat permulaan 2020 (Android 10/11+, RAM rendah-sederhana), berjalan melalui mod AxManager root atau shell/Shizuku.",
+      "requires": "Android 8+ · AxManager (Root/Non-Root)",
+      "tags": [
+        "Gaming",
+        "Daily",
+        "Auto Profile",
+        "Game Library",
+        "Latency Lab",
+        "AxManager"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.2",
+          "changes": [
+            "Memperbaiki ralat enjin dalam AxManager: moduleDir ksu.moduleInfo() ialah objek {path:...}, kini diekstrak ke dalam laluan mutlak rentetan untuk cwd",
+            "Semua tindakan WebUI (Gaming/Daily, Thermal Guard, peluncur, auto profile, sejarah, dsb.) berjalan seperti biasa semula pada AxManager"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "changes": [
+            "Betulkan pengepala WebUI menembusi bar status: muatkan insets.css/colors.css AxManager + padding kawasan selamat (saling belakang 32px teratas), pengepala melekit meluas ke belakang bar status",
+            "Tambahkan tindanan pemuatan percikan apabila membaca status awal (auto pudar + sandaran 2.5 saat)",
+            "Nav bawah dan jarak helaian tetap untuk navigasi gerak isyarat"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Auto Profile setiap Apl: Gaming automatik apabila apl yang dipantau dibuka, kembali ke profil sebelumnya semasa keluar (selang peluncur 4-30 saat)",
+            "Game Library: pratetap setiap permainan (mod prestasi/bateri/standard, peluncur skala bawah 0.5-1.0, kekunci 60Hz) dengan ikon apl",
+            "Background Freezer: hentikan paksa apl yang dipilih apabila Gaming dimulakan untuk menyimpan RAM tanpa root",
+            "Latency Lab: Ujian ping Cloudflare/Google/Quad9/AdGuard, sejarah sampel, tinggi terpantaslight; Gaming minta Wi-Fi kependaman rendah + matikan pendikit imbasan",
+            "Sejarah suhu & bateri (graf 1 minit) + Charging Guard dengan peluncur suhu dan pemberitahuan",
+            "Peluncur Penalaan Halus: skala animasi 0.25-1.0x, ambang Thermal Guard, suhu pengecasan, selang Auto Profile",
+            "Eksport/Import pratetap JSON untuk tetapan, Game Library, Senarai Auto dan senarai Pembeku",
+            "WebUI tema neon ungu-zamrud baharu 5 tab (Laman Utama, Gaming, Tweak, Rangkaian, Maklumat) dengan ikon vektor asal tanpa emoji",
+            "Teleg Rasmiram, MagiskModul, pautan GitHub dalam README, module.prop, pemasang dan tab Maklumat"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Keluaran pertama LIGHT Pulse: pemalam AxManager hibrid Root/Non-Root",
+            "Profil Gaming: Animasi 0.5x, pendahuluan, penjimat bateri dimatikan, Fixed Performance Mode, DND, mod permainan + skala bawah untuk permainan sasaran, latar belakang yang jelas dan penalaan kernel tersuai root (TCP BBR, swappiness, vfs_cache_pressure)",
+            "Profil Harian: Animasi 0.5x, pendahuluan dihidupkan, Penjimat Bateri dihidupkan, Fixed Performance Mode dimatikan, DND dimatikan dan kosongkan cache",
+            "6 tweak pantas: Animasi 0.5x, Heads-up, DND, Penjimat Bateri, Fixed Performance Mode, Kunci 60Hz",
+            "Smart DNS: Mati, Auto, AdGuard DNS, Cloudflare, Ujian sambungan + Tersuai",
+            "Pemantau suhu & paras bateri langsung, RAM percuma, profil aktif dan mod akses (Root/Shell)",
+            "Thermal Guard: Amaran 42°C dan pulihkan automatik semua tweak pada 44°C",
+            "Jurnal gulung balik, Pulihkan Lalai, pulihkan automatik apabila menyahpasang, perkhidmatan but dan butang Tindakan",
+            "WebUI neon gelap dengan ikon vektor asal, bahasa Inggeris & Indonesia, tanpa kebergantungan luar"
+          ]
+        }
+      ]
+    },
+    "light-flow": {
+      "subtitle": "Enjin 60Hz licin",
+      "description": "APK non-root berdasarkan Shizuku untuk menjadikan HP dan permainan lebih lancar pada 60Hz/60fps. Terdapat satu butang SMOOTH 60, pilihan kadar muat semula, Game Boost dengan OS Downscale dan penalaan halus. Dioptimumkan untuk OPPO A53 / ColorOS 12.1.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "lancar",
+        "60Hz",
+        "Boost Permainan"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Tindanan tetap FPS tersekat pada -- pada ColorOS: pengesanan latar depan melalui paparan tetingkap dumpsys (+ UsageStats / aktiviti aktiviti dumpsys sandaran), kedudukan lapisan SurfaceFlinger tetap (pkg/aktiviti#0, SurfaceView, BLAST; menjatuhkan lapisan ActivityRecordInputSink / hex-prefix layer, cache lapisan belakang pakej. gfx.",
+            "Tindanan 2.0: hanya menunjukkan dalam permainan yang ditandai, FPS sebenar + temp + CPU (boleh togol), 4 kedudukan penjuru, sesi report.",
+            "Mod Auto + profil setiap permainan, monitor CPU/GPU langsung, kemas kini dalam apl sekali ketik melalui Shizuku dan jubin Tetapan Pantas (SMOOTH 60 / Restore Defaults / FPS Tindanan).",
+            "SMOOTH 60 (satu ketikan): mengunci kadar segar semula kepada 60Hz, animasi 0.5x, melumpuhkan kabur tetingkap, mengurangkan Wi-Fi/imbasan latar belakang Bluetooth, mematikan penjimat bateri, menjalankan Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf. debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, kandungan cmd set-master-sync-automatically false, heads-up off), mendayakan prestasi Mod Permainan + am set-standby-bucket <permainan> aktif + lelapkan senarai putih, soft-freezes kepada pihak ketiga yang terhad, tiada aplikasi lain yang dihadkan. trim-cache), dan mulakan Pintar Thermal Guard. Prop debug.sf.* terhad direkodkan sebagai dilangkau, bukan ralat.",
+            "Pintar Thermal Guard: lightperkhidmatan latar depan berat membaca suhu bateri setiap 10s melalui ACTION_BATTERY_CHANGED. Peringkat 1 (>=42°C) menunjukkan nasihat 3s untuk mengeluarkan sarung / menggunakan kipas; Peringkat 2 (>=44°C) menunjukkan amaran kritikal + getaran 200ms dan secara automatik menjalankan tetapan semula perkhidmatan termal cmd; di bawah 40°C ia menggunakan semula cmd thermalservice override-status 0. 3 minit bertenang; berhenti pada Pulihkan Lalai.",
+            "Tindanan 2.0 — Permainan Sebenar FPS · Suhu · CPU (Sentuh-Melalui): hanya menunjukkan dalam permainan yang ditandakan. Pil [60 FPS | 38°C | CPU 42%] (atau padat [60 FPS | 38°C]), 4 kedudukan sudut, 50% latar belakang hitam, 11sp monospace, warna dinamik FPS (hijau >=55, kuning 40–54, merah <40), bendera FLAG_NOT_FOKUSABLE | FLAG_NOT_TOUCHABLE. Diperbaiki -- FPS pepijat: pengesanan latar depan kini menggunakan paparan tetingkap dumpsys (dengan sandaran aktiviti UsageStats + aktiviti dumpsys) dan kedudukan lapisan mengutamakan lapisan <pkg>/<activity>#0 / SurfaceView / BLAST sambil menjatuhkan ActivityRecordInputSink / ActivityRecord{ / lapisan sandaran hex-prefix perpack-info, ditambah dengan lapisan pergantian hex-prefix perpack.",
+            "Sesi Report: meninggalkan permainan yang ditandai menjimatkan purata/min FPS, suhu maks, tempoh dan kejatuhan bateri dalam tab Penalaan.",
+            "Mod Auto + Profil Setiap Permainan: setiap permainan yang disemak mempunyai profilnya sendiri (SMOOTH 60 atau EXTREME 60 + OS Downscale). Membuka permainan menggunakan profilnya secara automatik; meninggalkan menjalankan Pulihkan Lalai dan meletakkan togol manual anda kembali. Perkhidmatan latar depan + UsageStats (Akses Penggunaan diberikan melalui Shizuku); togol hidup/mati daripada tab Permainan.",
+            "CPU/GPU Langsung: CPU memuatkan daripada /proc/stat delta, purata/maks CPU kekerapan, CPU/GPU zon terma, model GPU; kemas kini setiap saat dalam tab Penalaan (sesetengah fail sysfs GPU dihadkan SELinux pada ColorOS).",
+            "Kemas Kini Dalam Apl Sekali Ketik: Keluaran GitHub → Muat Turun + Pasang (1 ketik) memuat turun APK kepada Muat Turun awam dan memasangnya melalui Shizuku (cp ke /data/local/tmp + pm install -r); jatuh kembali ke pemasang Android apabila Shizuku dimatikan.",
+            "Jubin Tetapan Pantas: SMOOTH 60, Pulihkan Lalai dan Tindanan FPS.",
+            "Kadar Segar Semula: pilih Auto / 60 / 90 / 120Hz berdasarkan mod paparan yang dikesan pada peranti anda.",
+            "Game Boost: auto-mengesan permainan yang dipasang (CODM global/Garena/VNG/Warzone/CNd), tambahkan permainan tersuai mengikut nama pakej, togol setiap permainan, OS Downscale melalui permainan cmd downscale (Mati / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x), Apply Gamex Mod, Compile AOT dan butang EXTREME 60 (0.3x skala bawah + Fixed Performance Mode HIDUP + Mod Permainan + Surface Pacing + soft-free + Thermal Guard; Android 12+).",
+            "Bar tab bawah: 4 tab — Laman Utama, Permainan, Penalaan, Maklumat."
+          ]
+        },
+        {
+          "version": "v1.0.7",
+          "changes": [
+            "SMOOTH 60 (satu ketikan): mengunci kadar segar semula kepada 60Hz, animasi 0.5x, melumpuhkan kabur tetingkap, mengurangkan Wi-Fi/imbasan latar belakang Bluetooth, mematikan penjimat bateri, menjalankan Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf. debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, kandungan cmd set-master-sync-automatically false, heads-up off), mendayakan prestasi Mod Permainan + am set-standby-bucket <permainan> aktif + lelapkan senarai putih, soft-freezes kepada pihak ketiga yang terhad, tiada aplikasi lain yang dihadkan. trim-cache), dan mulakan Pintar Thermal Guard. Prop debug.sf.* terhad direkodkan sebagai dilangkau, bukan ralat.",
+            "Pintar Thermal Guard: lightperkhidmatan latar depan berat membaca suhu bateri setiap 10s melalui ACTION_BATTERY_CHANGED. Peringkat 1 (>=42°C) menunjukkan nasihat 3s untuk mengeluarkan sarung / menggunakan kipas; Peringkat 2 (>=44°C) menunjukkan amaran kritikal + getaran 200ms dan secara automatik menjalankan tetapan semula perkhidmatan termal cmd; di bawah 40°C ia menggunakan semula cmd thermalservice override-status 0. 3 minit bertenang; berhenti pada Pulihkan Lalai.",
+            "Permainan Sebenar FPS & Tindanan Suhu (Sentuh-Melalui): togol dalam Penalaan (lalai MATI, meminta SYSTEM_ALERT_WINDOW). Pil minimum [60 FPS | 38°C] di bahagian atas kanan, latar belakang hitam 50%, monoruang 11sp, warna dinamik FPS (hijau >=55, kuning 40–54, merah <40), bendera FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Real FPS setiap 1s melalui pengesanan pakej latar depan + dumpsys SurfaceFlinger --list/--latency (SurfaceView/BLAST diutamakan), fallback dumpsys gfxinfo framestats, lebih satu strim shell Shizuku berterusan.",
+            "Kadar Segar Semula: pilih Auto / 60 / 90 / 120Hz berdasarkan mod paparan yang dikesan pada peranti anda.",
+            "Game Boost: auto-mengesan permainan yang dipasang (CODM global/Garena/VNG/Warzone/CNd), tambahkan permainan tersuai mengikut nama pakej, togol setiap permainan, OS Downscale melalui permainan cmd downscale (Mati / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x), Apply Gamex Mod, Compile AOT dan butang EXTREME 60 (0.3x skala bawah + Fixed Performance Mode HIDUP + Mod Permainan + Surface Pacing + soft-free + Thermal Guard; Android 12+).",
+            "Bar tab bawah: 4 tab — Laman Utama, Permainan, Penalaan, Maklumat.",
+            "Penalaan Halus: togol untuk animasi pantas, kabur mati, Wi-Fi/imbasan Bluetooth dimatikan, Permainan Sebenar FPS & Temp Monitor (Tindan) (dimatikan secara lalai) dan Fixed Performance Mode (dimatikan secara lalai).",
+            "Ringkasan Langsung: kadar segar semula aktif, suhu & tahap bateri, percuma RAM, kiraan permainan aktif dan sokongan permainan cmd pada ROM.",
+            "Penyemak Kemas Kini Dalam Apl: semak automatik Keluaran GitHub pada setiap pelancaran + butang Semak Kemas Kini manual dalam tab Maklumat; dialog kemas kini, APK muat turun melalui DownloadManager dan pemasangan dalam apl.",
+            "Pemberitahuan Tolak (FCM): pemberitahuan kemas kini keluaran tiba walaupun semasa apl ditutup, dihantar ke LIGHT-topik flow_updates sendiri (channel flow_updates, tidak lagi dikongsi dengan LIGHT-Zenith). Tajuk/badan pemberitahuan secara automatik mengikut bahasa sistem telefon; Android 13+ kebenaran pemberitahuan.",
+            "Bahasa Sistem Automatik: mengikut tempat telefon — Bahasa Indonesia untuk dalam/id, Bahasa Inggeris untuk setiap negara/tempat lain (UI, pemberitahuan, amaran haba, label tindanan, log aktiviti dan dialog).",
+            "Petua Anti Gagap CODM + nota jujur ​​untuk OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Sandaran & Pulihkan Lalai: memulihkan prop pacing permukaan (kepada 0), menjalankan tetapan semula perkhidmatan termal cmd, mendayakan semula penyegerakan induk + pemberitahuan kepala, menetapkan baldi siap sedia apl lain kembali ke working_set, mod permainan kepada standard dan menghentikan Thermal Guard.",
+            "Log Aktiviti: setiap Shizuku hasil arahan (✓ / ✗ ​​​​/ –) dengan butiran boleh dikembangkan (menunggu proses yang boleh dipercayai, tiada tamat masa palsu)."
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "SMOOTH 60 (satu ketikan): mengunci kadar muat semula kepada 60Hz, animasi 0.5x, melumpuhkan kabur tetingkap, mengurangkan Wi-Fi/imbasan latar belakang Bluetooth, mematikan penjimat bateri, mendayakan Mod Permainan prestasi, baldi siap sedia aktif + senarai putih lelap dan membebaskan RAM.",
+            "Kadar Segar Semula: pilih Auto / 60 / 90 / 120Hz berdasarkan mod paparan yang dikesan pada peranti anda.",
+            "Game Boost: auto-mengesan permainan yang dipasang (CODM global/Garena/VNG/Warzone/CNd), tambahkan permainan tersuai mengikut nama pakej, togol setiap permainan, OS Downscale melalui permainan cmd downscale (Mati / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.3x / 0.45x), Apply Gamex Mod, Compile AOT dan butang EXTREME 60 (0.3x skala bawah + Fixed Performance Mode HIDUP + Mod Permainan + percuma RAM; Android 12+).",
+            "Bar tab bawah: 4 tab — Laman Utama, Permainan, Penalaan, Maklumat.",
+            "Penalaan Halus: togol untuk animasi pantas, kabur mati, Wi-Fi/imbasan Bluetooth dimatikan dan Fixed Performance Mode (dimatikan secara lalai).",
+            "Ringkasan Langsung: kadar segar semula aktif, suhu & tahap bateri, percuma RAM, kiraan permainan aktif dan sokongan permainan cmd pada ROM.",
+            "Penyemak Kemas Kini Dalam Apl: semak automatik Keluaran GitHub pada setiap pelancaran + butang Semak Kemas Kini manual dalam tab Maklumat; dialog kemas kini, APK muat turun melalui DownloadManager dan pemasangan dalam apl.",
+            "Pemberitahuan Tolak (FCM): pemberitahuan kemas kini keluaran tiba walaupun semasa apl ditutup, dihantar ke LIGHT-topik flow_updates sendiri (channel flow_updates, tidak lagi dikongsi dengan LIGHT-Zenith). Tajuk/badan pemberitahuan secara automatik mengikut bahasa sistem telefon; Android 13+ kebenaran pemberitahuan.",
+            "Bahasa Sistem Automatik: mengikut tempat telefon — Bahasa Indonesia untuk dalam/id, Bahasa Inggeris untuk setiap negara/tempat lain (UI, log aktiviti, dialog dan pemberitahuan tolak).",
+            "Petua Anti Gagap CODM + nota jujur ​​untuk OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Sandaran & Pulihkan Lalai: setiap tetapan sistem yang diubah diambil gambar dahulu dan boleh dipulihkan.",
+            "Log Aktiviti: setiap Shizuku hasil arahan (✓ / ✗ ​​​​/ –) dengan butiran boleh dikembangkan (menunggu proses yang boleh dipercayai, tiada tamat masa palsu).",
+            "Tiada root diperlukan: semua perubahan sistem dijalankan melalui Shizuku (cangkang ADB, uid 2000).",
+            "Fail: LIGHT-Flow-v1.0.6.apk (3.3M)"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "SMOOTH 60 satu butang: kunci kadar muat semula 60Hz, animasi 0.5x, matikan kabur & imbas Wi-Fi/Bluetooth Latar Belakang",
+            "Game Boost: pengesanan permainan automatik dan OS Downscale melalui permainan cmd downscale",
+            "Penalaan Halus: animasi pantas, kabur dimatikan, Wi-Fi/Imbasan Bluetooth dimatikan, Fixed Performance Mode",
+            "Ringkasan Langsung: kadar segar semula aktif, paras suhu & bateri, RAM percuma dan sokongan cmd ROM permainan"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Pilihan Kadar Segar Semula Auto / 60 / 90 / 120Hz mengikut mod paparan peranti",
+            "Menu tab 4 bawah: Laman Utama, Permainan, Penalaan, Maklumat",
+            "Sokongan peranti OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
+          ]
+        }
+      ]
+    },
+    "light-zenith": {
+      "subtitle": "Edisi VANTA",
+      "description": "Papan pemuka pengoptimuman non-root, HUD dan 24 alatan untuk ekosistem LIGHT dengan penampilan neon-ungu gelap VANTA. Mengandungi 194 ciri dalam 9 kumpulan, Editor Tetapan, Penalaan Manual dan sokongan untuk 9 bahasa.",
+      "requires": "Android 9+ · Shizuku",
+      "tags": [
+        "Papan pemuka",
+        "HUD",
+        "VANTA"
+      ],
+      "changelog": [
+        {
+          "version": "v2.6.0",
+          "changes": [
+            "Penalaan Manual: tetapkan kadar segar semula / sasaran FPS, skala animasi, DPI dan jadual tetapan edit melalui Shizuku",
+            "Editor Tetapan dengan carian, tab setiap jadual (sistem, selamat, global) dan pengeditan nilai sebaris",
+            "Perintah Shizuku tambahan: maklum balas haptik, imbasan Wi-Fi/Bluetooth, Wi-Fi bangun, probe portal tawanan, lelap melahu, fstrim penyimpanan",
+            "Dialog Vanta dan sepanduk pemberitahuan untuk setiap perubahan"
+          ]
+        },
+        {
+          "version": "v2.5.0",
+          "changes": [
+            "Keluaran Edisi VANTA: 194 ciri dalam 9 kumpulan dan 24 alatan",
+            "Akses Penalaan Manual dari Rumah, Ciri dan Tetapan dengan pantas",
+            "Label jujur: ciri tanpa arahan automatik ditanda disimpan sahaja, maklumat alat ditandakan Maklumat sahaja"
+          ]
+        }
+      ]
+    },
+    "light-multitool": {
+      "subtitle": "Pusat Perintah & Meja Kerja",
+      "description": "Semua-dalam-satu Android Pusat Perintah, alat berbilang penderia, Bilik Kebal Privasi Luar Talian dan Meja Kerja Shizuku/Root. Terdapat Studio Optik, penderia ketepatan, Utiliti Medan, telemetri sistem dan Pusat Keselamatan dengan kunci biometrik.",
+      "requires": "Android 8+ · Shizuku / Root pilihan",
+      "tags": [
+        "Alatan",
+        "Penapisan",
+        "Bilik Kebal Privasi"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Pusat Perintah: bar status SoC langsung, carian alat segera, keistimewaan jambatan Standard/Shizuku/Root, pelari pratetap dengan Dry-Run",
+            "Medan & Daily: Studio Optik, Penderia Ketepatan + Meter dB Bunyi Ambien, Utiliti Medan, Bilik Kebal Privasi Luar Talian",
+            "Sistem & Makmal: telemetri bateri/RAM/paparan, Penguji Keseragaman OLED, Makmal Ping TCP, Juruaudit Kebenaran Apl, Shizuku/Root Meja Kerja",
+            "Pusat Keselamatan: 3 mod tema, kunci biometrik/PIN, Topeng Privasi Demo, FLAG_SECURE, pengesahan SHA-256 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: kecerahan obor, strob, SOS, Morse dan pengisian skrin light",
+            "Penderia Ketepatan: Meter lux, aras semangat 3 paksi, kompas",
+            "Utiliti Medan: pembaris skrin, penjana nada 20 Hz–18 kHz, penukar unit",
+            "Penyepaduan Shizuku API, biometrik dan kemas kini makluman automatik"
+          ]
+        }
+      ]
+    },
+    "light-apex": {
+      "subtitle": "Penala APEX",
+      "description": "Kit alat penalaan prestasi dan permainan dengan 60 fungsi Penala APEX: Mod Permainan, Pemacu & Tindanan, Kuasa & Dasar, SF/HWUI/EGL dan ROOT GPU Props. 50 fungsi non-root lalui Shizuku, 10 prop GPU root dikunci secara automatik pada peranti non-root.",
+      "requires": "Android 8+ · Shizuku (root pilihan)",
+      "tags": [
+        "Penala",
+        "Mod Permainan",
+        "GPU"
+      ],
+      "changelog": [
+        {
+          "version": "v7.7",
+          "changes": [
+            "Jubin Tetapan Pantas \"APEX BOOST\": Gunakan profil Bateri, Baki atau Maksimum anda yang disimpan (kunci Hz, penutup FPS, skala pemaparan, AA, konfigurasi enjin) terus dari panel pemberitahuan, dengan profil langsung/sari kata Hz dan maklum balas status Shizuku/root.",
+            "Pintasan profil skrin utama: Pintasan Bateri (60Hz), Baki (90Hz) dan Maksimum (120Hz + FXAA) didaftarkan secara dinamik dan boleh disematkan pada skrin utama daripada GAME › TARGET; mengetik satu melancarkan LIGHT APEX dan menggunakan profil itu serta-merta.",
+            "Penala APEX — Kategori 1 (60 fungsi): Tab TUNER baharu dengan 60 fungsi dipacu pendaftaran merentas Mod Permainan, Pemacu & Tindanan, Kuasa & Dasar, SF/HWUI/EGL dan ROOT GPU Prop — masing-masing dengan penggunaan/set semula, keadaan aktif setiap permainan, Tetapkan Semula Kumpulan dan Tetapkan Semula Semua Penala.",
+            "Pengesanan & penguncian root automatik: Mengesan root secara automatik dan memastikan 10 root-sahaja GPU prop dikunci dengan lencana ROOT pada peranti non-root, manakala fungsi 50 non-root dijalankan melalui Shizuku/ADB.",
+            "Changelog dalam dialog kemas kini: Pemberitahuan kemas kini dan dialog kemas kini dalam apl kini menunjukkan keluaran tinggilights sebelum memuat turun.",
+            "Tolak keluaran FCM automatik: Setiap keluaran baharu secara automatik menghantar pemberitahuan kemas kini kepada light_apex_updates topik.",
+            "Semakan kemas kini automatik: Menyemak keluaran GitHub terkini semasa pelancaran dan menunjukkan dialog kemas kini apabila versi yang lebih baharu tersedia.",
+            "Muat turun APK dalam apl: Memuat turun APK baharu terus di dalam apl dengan bar kemajuan langsung, kemudian membuka pemasang Android.",
+            "Pemberitahuan kemas kini: Pemberitahuan setempat apabila kemas kini ditemui, serta pemberitahuan tolak Pemesejan Awan Firebase ke topik light_apex_updates dengan sokongan ketik untuk kemas kini.",
+            "Changelog dalam dialog kemas kini: Memaparkan keluaran tinggilights (\"Apa yang Baharu\") dalam dialog kemas kini sebelum memuat turun.",
+            "Tekan keluaran automatik: Tindakan GitHub membina, menandatangani, menerbitkan keluaran dan menghantar pemberitahuan kemas kini FCM secara automatik.",
+            "Sasaran & profil permainan: Auto mengesan permainan/apl yang dipasang, menyokong nama pakej tersuai dan menggunakan Bateri, Baki atau profil Maksimum serta Bantuan Cip Lemah (anti-frame-drop).",
+            "Light Enjin APEX: Kunci satu ketik FPS, skala pemaparan, anti-aliasing, skala animasi, togol kabur tetingkap dan kunci War Net, dengan Pulihkan Sistem Lalai.",
+            "Pemacu permainan & enjin grafik: Pilih Lalai (stok), Pemacu Permainan (rangsangan ikut serta), Prakeluaran (pemacu pembangun), atau Sistem GPU (SUDUT / Asli)."
+          ]
+        },
+        {
+          "version": "v7.6",
+          "changes": [
+            "APEX Penala Kategori 1: 60 fungsi dalam tab PENALA lengkap dengan penggunaan/set semula setiap fungsi",
+            "Auto mengesan root dan kunci 10 prop GPU root pada peranti non-root",
+            "Log perubahan muncul dalam dialog kemas kini sebelum memuat turun",
+            "FCM automatik menolak setiap keluaran ke topik light_apex_updates"
+          ]
+        },
+        {
+          "version": "v7.5",
+          "changes": [
+            "Semak kemas kini automatik pada Keluaran GitHub apabila aplikasi dibuka",
+            "Muat turun APK terus di dalam apl dengan bar kemajuan dan pemasang Android",
+            "Pemberitahuan kemas kini setempat + FCM dengan ketik untuk kemas kini"
+          ]
+        }
+      ]
+    },
+    "light-vanguard": {
+      "subtitle": "Shizuku Kawalan & Kemas Kini",
+      "description": "Aplikasi Android dengan kawalan berasaskan Shizuku, Shell Terminal, Makmal Permainan dan penyemak kemas kini terbina dalam. Menyokong Android 8.0+ dengan 9 penyetempatan bahasa.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Shizuku",
+        "Terminal",
+        "Pengemaskini"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Semakan keluaran GitHub segera, pemberitahuan kemas kini latar belakang dan pencetus kemas kini FCM",
+            "Pemuat turun APK di dalam apl dengan kemajuan langsung",
+            "Sokongan pemasangan melalui pemasang pakej Shizuku / Android."
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Penyetempatan penuh 9 bahasa merentas skrin dan dialog",
+            "Pembetulan diagnostik Wi-Fi Makmal Permainan dalam Android 10–15+",
+            "Shizuku maklum balas ralat arahan + output langsung dalam Shell Terminal"
+          ]
+        }
+      ]
+    },
+    "light-repo": {
+      "subtitle": "Katalog APK Asli",
+      "description": "Apl katalog APK asli (Kotlin + Jetpack Compose, tiada HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi terus lihat senarai modul, jumlah muat turun di atas, bilangan muat turun untuk setiap modul, cari modul, lihat butiran + log perubahan, kemudian muat turun dan pasang APK terus daripada aplikasi.",
+      "requires": "Android 8+ · Tiada Shizuku untuk katalog",
+      "tags": [
+        "Katalog",
+        "Orang asli",
+        "Karang"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
+            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
+            "Muat turun APK dalam apl pergi terus ke aset GitHub Releases, jadi setiap muat turun daripada LIGHT Repo dikira dalam statistik keluaran; nama fail tempatan kekal stabil",
+            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
+            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
+            "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
+            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
+            "Antara muka neon gelap asli cyan/ungu",
+            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
+            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
+            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
+            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
+            "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
+            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
+            "Antara muka neon gelap asli cyan/ungu",
+            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
+            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
+            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
+            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
+            "Pautan sosial pengaki: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
+            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik `light_repo_kemas kini`)",
+            "Antara muka neon gelap asli cyan/ungu",
+            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset APK Keluaran GitHub",
+            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, Prestasi, Alat, Pilihan Root, Katalog)",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun APK dalam apl dengan bar kemajuan, nama fail stabil dan pelancaran pemasang pakej Android automatik",
+            "Antara muka neon gelap asli cyan/ungu dengan ikon penyesuaian tersuai"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
+            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
+            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset APK Keluaran GitHub",
+            "Cari merentasi nama modul, teg, versi dan perihalan",
+            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
+            "Pemuat turun APK dalam apl dengan bar kemajuan, nama fail stabil dan pelancaran pemasang pakej Android automatik",
+            "Antara muka neon gelap asli cyan/ungu dengan ikon penyesuaian tersuai",
+            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        }
+      ]
+    }
+  }
+}

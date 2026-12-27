@@ -1,0 +1,381 @@
+{
+  "lang": "en",
+  "source": "modules.json",
+  "modules": {
+    "light-pulse": {
+      "subtitle": "Hybrid Gaming & Daily AxManager Plugin",
+      "description": "Plugin AxManager hybrid Root/Non-Root: profile Gaming & Daily, Auto Profile per-App, Game Library with per-game presets (downscale slider, lock 60Hz), Background Freezer, Latency Lab + Smart DNS, Thermal & Charging Guard with slider, temperature/battery history, Export/Import presets JSON, and rollback journal. Suitable for 2020s entry-level cellphones (Android 10/11+, RAM low-medium), running via AxManager mode root or shell/Shizuku.",
+      "requires": "Android 8+ · AxManager (Root/Non-Root)",
+      "tags": [
+        "Gaming",
+        "Daily",
+        "Auto Profile",
+        "Game Library",
+        "Latency Lab",
+        "AxManager"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.2",
+          "changes": [
+            "Fixed engine error in AxManager: moduleDir of ksu.moduleInfo() is a {path:...} object, now extracted into a string absolute path for cwd",
+            "All WebUI actions (Gaming/Daily, Thermal Guard, slider, auto profile, history, etc.) run normally again on AxManager"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "changes": [
+            "Fix header WebUI breaking through the status bar: load insets.css/colors.css AxManager + safe-area padding (top 32px fallback), sticky header extends to the back of the status bar",
+            "Add splash loading overlay when reading initial status (auto fade + fallback 2.5 seconds)",
+            "Fixed bottom nav and sheet spacing for gesture navigation"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Auto Profile per-App: Gaming auto when monitored app is opened, returns to previous profile on exit (slider interval 4-30 seconds)",
+            "Game Library: per-game preset (performance/battery/standard mode, downscale slider 0.5-1.0, key 60Hz) with app icon",
+            "Background Freezer: force-stop selected app when Gaming is started to save RAM without root",
+            "Latency Lab: Cloudflare/Google/Quad9/AdGuard ping test, sample history, fastest highlight; Gaming request Wi-Fi low-latency + turn off scan throttling",
+            "Temperature & battery history (1 minute graph) + Charging Guard with temperature and notification sliders",
+            "Fine Tuning slider: animation scale 0.25-1.0x, threshold Thermal Guard, charging temperature, interval Auto Profile",
+            "Export/Import preset JSON for settings, Game Library, Auto list, and Freezer list",
+            "WebUI new neon purple-emerald theme 5 tabs (Home, Gaming, Tweaks, Network, Info) with original vector icons without emojis",
+            "Official Telegram, MagiskModule, GitHub links in README, module.prop, installer, and Info tab"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "First release LIGHT Pulse: plugin AxManager hybrid Root/Non-Root",
+            "Profile Gaming: 0.5x animation, heads-up off, battery saver off, Fixed Performance Mode, DND, game mode + downscale for target game, clear background, and custom kernel tuning root (TCP BBR, swappiness, vfs_cache_pressure)",
+            "Daily Profile: 0.5x animation, heads-up on, Battery Saver on, Fixed Performance Mode off, DND off, and clear cache",
+            "6 quick tweaks: Animation 0.5x, Heads-up, DND, Battery Saver, Fixed Performance Mode, Lock 60Hz",
+            "Smart DNS: Off, Auto, AdGuard DNS, Cloudflare, Custom + connection test",
+            "Live temperature & battery level monitor, free RAM, active profile, and access mode (Root/Shell)",
+            "Thermal Guard: 42°C warning and auto-restore all tweaks at 44°C",
+            "Rollback journal, Restore Defaults, auto-restore when uninstalling, boot service, and Action button",
+            "WebUI dark neon with original vector icons, English & Indonesian, without external dependencies"
+          ]
+        }
+      ]
+    },
+    "light-flow": {
+      "subtitle": "Smooth 60Hz Engine",
+      "description": "APK non-root based on Shizuku to make HP and games smoother on 60Hz/60fps. There's one-button SMOOTH 60, refresh rate options, Game Boost with OS Downscale, and fine tuning. Optimized for OPPO A53 / ColorOS 12.1.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Smooth",
+        "60Hz",
+        "Game Boost"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Fixed overlay FPS stuck at -- on ColorOS: foreground detection via dumpsys window displays (+ UsageStats / dumpsys activity activities fallback), fixed SurfaceFlinger layer ranking (pkg/activity#0, SurfaceView, BLAST; drops ActivityRecordInputSink / hex-prefix layers), per-package layer cache, gfxinfo fallback.",
+            "Overlay 2.0: only shows inside checked games, real FPS + temp + CPU (toggleable), 4 corner positions, session report.",
+            "Auto Mode + per-game profiles, live CPU/GPU monitor, one-tap in-app update via Shizuku, and Quick Settings tiles (SMOOTH 60 / Restore Defaults / FPS Overlay).",
+            "SMOOTH 60 (one tap): locks refresh rate to 60Hz, 0.5x animations, disables window blur, reduces Wi-Fi/Bluetooth background scans, turns off battery saver, runs Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_backpressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-automatically false, heads-up off), enables performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes other third-party apps to restricted (no force-stop, no kill-all, no trim-caches), and starts Smart Thermal Guard. Restricted debug.sf.* props are logged as skipped, not errors.",
+            "Smart Thermal Guard: lightweight foreground service reads battery temperature every 10s via ACTION_BATTERY_CHANGED. Stage 1 (>=42°C) shows a 3s advisory to remove the case / use a fan; Stage 2 (>=44°C) shows a critical warning + 200ms vibration and automatically runs cmd thermalservice reset; below 40°C it re-applies cmd thermalservice override-status 0. 3-minute cooldown; stops on Restore Defaults.",
+            "Overlay 2.0 — Real Game FPS · Temp · CPU (Touch-Through): only shows inside checked games. Pills [60 FPS | 38°C | CPU 42%] (or compact [60 FPS | 38°C]), 4 corner positions, 50% black background, 11sp monospace, dynamic FPS color (green >=55, yellow 40–54, red <40), flags FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Fixed -- FPS bug: foreground detection now uses dumpsys window displays (with UsageStats + dumpsys activity activities fallback) and layer ranking prefers <pkg>/<activity>#0 / SurfaceView / BLAST layers while dropping ActivityRecordInputSink / ActivityRecord{ / hex-prefix layers, plus gfxinfo fallback and per-package layer cache.",
+            "Session Report: leaving a checked game saves avg/min FPS, max temp, duration, and battery drop in the Tuning tab.",
+            "Auto Mode + Per-Game Profiles: each checked game has its own profile (SMOOTH 60 or EXTREME 60 + OS Downscale). Opening the game applies its profile automatically; leaving runs Restore Defaults and puts your manual toggles back. Foreground service + UsageStats (Usage Access granted via Shizuku); toggle on/off from the Game tab.",
+            "Live CPU/GPU Monitor: CPU load from /proc/stat delta, avg/max CPU frequency, CPU/GPU thermal zones, GPU model; updates every second in the Tuning tab (some GPU sysfs files are SELinux-restricted on ColorOS).",
+            "One-tap In-App Update: GitHub Releases → Download + Install (1 tap) downloads the APK to public Download and installs it via Shizuku (cp to /data/local/tmp + pm install -r); falls back to the Android installer when Shizuku is off.",
+            "Quick Settings Tiles: SMOOTH 60, Restore Defaults, and FPS Overlay.",
+            "Refresh Rate: choose Auto / 60 / 90 / 120Hz based on the display modes detected on your device.",
+            "Game Boost: auto-detects installed games (CODM global/Garena/VNG/Warzone/CNd), add custom games by package name, per-game toggles, OS Downscale via cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x), Apply Game Mode, Compile AOT, and an EXTREME 60 button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+            "Bottom tab bar: 4 tabs — Home, Game, Tuning, Info."
+          ]
+        },
+        {
+          "version": "v1.0.7",
+          "changes": [
+            "SMOOTH 60 (one tap): locks refresh rate to 60Hz, 0.5x animations, disables window blur, reduces Wi-Fi/Bluetooth background scans, turns off battery saver, runs Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_backpressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-automatically false, heads-up off), enables performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes other third-party apps to restricted (no force-stop, no kill-all, no trim-caches), and starts Smart Thermal Guard. Restricted debug.sf.* props are logged as skipped, not errors.",
+            "Smart Thermal Guard: lightweight foreground service reads battery temperature every 10s via ACTION_BATTERY_CHANGED. Stage 1 (>=42°C) shows a 3s advisory to remove the case / use a fan; Stage 2 (>=44°C) shows a critical warning + 200ms vibration and automatically runs cmd thermalservice reset; below 40°C it re-applies cmd thermalservice override-status 0. 3-minute cooldown; stops on Restore Defaults.",
+            "Real Game FPS & Temp Overlay (Touch-Through): toggle in Tuning (default OFF, requests SYSTEM_ALERT_WINDOW). Minimum pills [60 FPS | 38°C] at top-right, 50% black background, 11sp monospace, dynamic FPS color (green >=55, yellow 40–54, red <40), flags FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Real FPS every 1s via foreground package detection + dumpsys SurfaceFlinger --list/--latency (SurfaceView/BLAST prioritized), fallback dumpsys gfxinfo framestats, over one persistent Shizuku shell stream.",
+            "Refresh Rate: choose Auto / 60 / 90 / 120Hz based on the display modes detected on your device.",
+            "Game Boost: auto-detects installed games (CODM global/Garena/VNG/Warzone/CNd), add custom games by package name, per-game toggles, OS Downscale via cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x), Apply Game Mode, Compile AOT, and an EXTREME 60 button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+            "Bottom tab bar: 4 tabs — Home, Game, Tuning, Info.",
+            "Fine Tuning: toggles for fast animations, blur off, Wi-Fi/Bluetooth scan off, Real Game FPS & Temp Monitor (Overlay) (off by default), and Fixed Performance Mode (off by default).",
+            "Live Summary: active refresh rate, battery temperature & level, free RAM, active game count, and cmd game support on the ROM.",
+            "In-app Update Checker: auto-checks GitHub Releases on every launch + manual Check Update button in the Info tab; update dialog, APK download via DownloadManager, and in-app install.",
+            "Push Notifications (FCM): release update notifications arrive even when the app is closed, sent to LIGHT-Flow's own flow_updates topic (channel flow_updates, no longer shared with LIGHT-Zenith). Notification title/body automatically follows the phone's system language; Android 13+ notification permissions.",
+            "Automatic System Language: follows the phone's locale — Indonesian for in/id, English for every other country/locale (UI, notifications, thermal alerts, overlay labels, activity log and dialogs).",
+            "CODM Anti-Stutter Tips + honest notes for OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Backup & Restore Defaults: restores surface pacing props (to 0), runs cmd thermalservice reset, re-enables master sync + heads-up notifications, sets other apps' standby bucket back to working_set, game mode to standard, and stops Thermal Guard.",
+            "Activity Log: every Shizuku command result (✓ / ✗ ​​/ –) with expandable details (reliable process wait, no false timeout)."
+          ]
+        },
+        {
+          "version": "v1.0.6",
+          "changes": [
+            "SMOOTH 60 (one tap): locks refresh rate to 60Hz, 0.5x animations, disables window blur, reduces Wi-Fi/Bluetooth background scans, turns off battery saver, enables performance Game Mode, active standby bucket + doze whitelist, and frees RAM.",
+            "Refresh Rate: choose Auto / 60 / 90 / 120Hz based on the display modes detected on your device.",
+            "Game Boost: auto-detects installed games (CODM global/Garena/VNG/Warzone/CNd), add custom games by package name, per-game toggles, OS Downscale via cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x), Apply Game Mode, Compile AOT, and an EXTREME 60 button (0.3x downscale + Fixed Performance Mode ON + Game Mode + free RAM; Android 12+).",
+            "Bottom tab bar: 4 tabs — Home, Game, Tuning, Info.",
+            "Fine Tuning: toggles for fast animations, blur off, Wi-Fi/Bluetooth scan off, and Fixed Performance Mode (off by default).",
+            "Live Summary: active refresh rate, battery temperature & level, free RAM, active game count, and cmd game support on the ROM.",
+            "In-app Update Checker: auto-checks GitHub Releases on every launch + manual Check Update button in the Info tab; update dialog, APK download via DownloadManager, and in-app install.",
+            "Push Notifications (FCM): release update notifications arrive even when the app is closed, sent to LIGHT-Flow's own flow_updates topic (channel flow_updates, no longer shared with LIGHT-Zenith). Notification title/body automatically follows the phone's system language; Android 13+ notification permissions.",
+            "Automatic System Language: follows the phone's locale — Indonesian for in/id, English for every other country/locale (UI, activity log, dialogs and push notifications).",
+            "CODM Anti-Stutter Tips + honest notes for OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1).",
+            "Backup & Restore Defaults: every changed system setting is snapshotted first and can be restored.",
+            "Activity Log: every Shizuku command result (✓ / ✗ ​​/ –) with expandable details (reliable process wait, no false timeout).",
+            "No root required: all system changes run through Shizuku (ADB shell, uid 2000).",
+            "Files: LIGHT-Flow-v1.0.6.apk (3.3M)"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "SMOOTH 60 one button: lock refresh rate 60Hz, animation 0.5x, turn off blur & scan Wi-Fi/Background Bluetooth",
+            "Game Boost: automatic game detection and OS Downscale via cmd game downscale",
+            "Fine Tuning: fast animation, blur off, Wi-Fi/Bluetooth scan off, Fixed Performance Mode",
+            "Live Summary: active refresh rate, temperature & battery level, free RAM, and game ROM cmd support"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Refresh Rate Auto / 60 / 90 / 120Hz options according to device display mode",
+            "Bottom tab 4 menus: Home, Game, Tuning, Info",
+            "OPPO A53 device support (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
+          ]
+        }
+      ]
+    },
+    "light-zenith": {
+      "subtitle": "VANTA Edition",
+      "description": "Optimization dashboard non-root, HUD, and 24 tools for the ecosystem LIGHT with VANTA's dark neon-purple appearance. Contains 194 features in 9 groups, Settings Editor, Manual Tuning, and support for 9 languages.",
+      "requires": "Android 9+ · Shizuku",
+      "tags": [
+        "Dashboards",
+        "HUD",
+        "VANTA"
+      ],
+      "changelog": [
+        {
+          "version": "v2.6.0",
+          "changes": [
+            "Manual Tuning: set refresh rate / target FPS, animation scale, DPI, and edit settings table via Shizuku",
+            "Settings Editor with search, tabs per table (system, secure, global), and inline value editing",
+            "Additional Shizuku commands: haptic feedback, scan Wi-Fi/Bluetooth, Wi-Fi wakeup, captive portal probe, idle doze, storage fstrim",
+            "VANTA dialog and notification banner for every change"
+          ]
+        },
+        {
+          "version": "v2.5.0",
+          "changes": [
+            "VANTA Edition release: 194 features in 9 groups and 24 tools",
+            "Quickly access Manual Tuning from Home, Features, and Settings",
+            "Honest labels: features without automatic commands are marked saved-only, tools info is marked Info only"
+          ]
+        }
+      ]
+    },
+    "light-multitool": {
+      "subtitle": "Command Center & Workbench",
+      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, and Shizuku/Root Workbench. There is Optic Studio, precision sensors, Field Utilities, system telemetry, and Security Center with biometric lock.",
+      "requires": "Android 8+ · Shizuku / Root optional",
+      "tags": [
+        "Tools",
+        "Censorship",
+        "Privacy Vault"
+      ],
+      "changelog": [
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Command Center: live SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner with Dry-Run",
+            "Field & Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utilities, Offline Privacy Vault",
+            "System & Lab: battery telemetry/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+            "Security Center: 3 theme modes, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: torch brightness, strobe, SOS, Morse, and screen fill light",
+            "Precision Sensors: Lux meter, 3-axis spirit level, compass",
+            "Field Utilities: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
+            "Integration of Shizuku API, biometrics, and automatic alert updates"
+          ]
+        }
+      ]
+    },
+    "light-apex": {
+      "subtitle": "APEX Tuner",
+      "description": "Performance and game tuning toolkit with 60 APEX Tuner functions: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props. 50 functions non-root passthrough Shizuku, 10 props GPU root auto-locked on the device non-root.",
+      "requires": "Android 8+ · Shizuku (root optional)",
+      "tags": [
+        "Tuners",
+        "Game Mode",
+        "GPU"
+      ],
+      "changelog": [
+        {
+          "version": "v7.7",
+          "changes": [
+            "Quick Settings Tile \"APEX BOOST\": Apply your saved Battery, Balance, or Maximum profile (Hz lock, FPS cap, render scale, AA, engine config) straight from the notification panel, with live profile/Hz subtitle and Shizuku/root status feedback.",
+            "Home screen profile shortcuts: Battery (60Hz), Balance (90Hz), and Maximum (120Hz + FXAA) shortcuts are registered dynamically and can be pinned to the home screen from GAME › TARGET; tapping one launches LIGHT APEX and applies that profile immediately.",
+            "APEX Tuner — Category 1 (60 functions): New TUNER tab with 60 registry-driven functions across Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props — each with apply/reset, per-game active state, Reset Group, and Reset All Tuner.",
+            "Automatic root detection & locking: Detects root automatically and keeps the 10 root-only GPU props locked with a ROOT badge on non-root devices, while the 50 non-root functions run through Shizuku/ADB.",
+            "Changelog in update dialog: Update notifications and the in-app update dialog now show release highlights before downloading.",
+            "Automatic FCM push on release: Every new release automatically sends an update notification to the light_apex_updates topic.",
+            "Automatic update check: Checks the latest GitHub release on launch and shows an update dialog when a newer version is available.",
+            "In-app APK download: Downloads the new APK directly inside the app with a live progress bar, then opens the Android installer.",
+            "Update notifications: Local notifications when an update is found, plus Firebase Cloud Messaging push notifications to the light_apex_updates topic with tap-to-update support.",
+            "Changelog in update dialog: Displays the release highlights (\"What's New\") in the update dialog before downloading.",
+            "Automatic release push: GitHub Actions builds, signs, publishes the release, and sends the FCM update notification automatically.",
+            "Game target & profiles: Auto-detects installed games/apps, supports custom package names, and applies Battery, Balance, or Maximum profiles plus Weak-Chip Assist (anti-frame-drop).",
+            "Light APEX Engine: One-tap FPS lock, render scale, anti-aliasing, animation scale, window blur toggle, and War Net lock, with Restore Default System.",
+            "Game driver & graphics engine: Select Default (stock), Game Driver (opt-in boost), Prerelease (dev driver), or System GPU (ANGLE / Native)."
+          ]
+        },
+        {
+          "version": "v7.6",
+          "changes": [
+            "APEX Tuner Category 1: 60 functions in the TUNER tab complete with apply/reset per function",
+            "Auto detect root and lock 10 props GPU root on device non-root",
+            "The changelog appears in the update dialog before downloading",
+            "Automatic FCM push every release to topic light_apex_updates"
+          ]
+        },
+        {
+          "version": "v7.5",
+          "changes": [
+            "Check for automatic updates to GitHub Releases when the application is opened",
+            "Download APK directly inside the app with progress bar and installer Android",
+            "Local update notification + FCM with tap-to-update"
+          ]
+        }
+      ]
+    },
+    "light-vanguard": {
+      "subtitle": "Shizuku Control & Updater",
+      "description": "Android application with Shizuku based controls, Terminal Shell, Game Lab, and built-in update checker. Supports Android 8.0+ with 9 language localization.",
+      "requires": "Android 8+ · Shizuku",
+      "tags": [
+        "Shizuku",
+        "Terminal",
+        "Updater"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Instant GitHub release checks, background update notifications, and FCM update triggers",
+            "Downloader APK inside the app with live progress",
+            "Installation support via Shizuku / Android package installer"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Full localization of 9 languages ​​across screens and dialogs",
+            "Diagnostic fix Wi-Fi Game Lab in Android 10–15+",
+            "Shizuku command error feedback + live output in Terminal Shell"
+          ]
+        }
+      ]
+    },
+    "light-repo": {
+      "subtitle": "Catalog APK Native",
+      "description": "Native APK catalog app (Kotlin + Jetpack Compose, no HTML/WebView) for LIGHT Krusher Shizuku Repo. Open the application directly see the list of modules, total downloads above, number of downloads for each module, search for the module, view details + changelog, then download and install APK directly from the application.",
+      "requires": "Android 8+ · No Shizuku for catalog",
+      "tags": [
+        "Catalog",
+        "Native",
+        "Compose"
+      ],
+      "changelog": [
+        {
+          "version": "v1.0.5",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases asset statistics",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+            "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+            "In-app APK downloads go directly to GitHub Releases assets, so every download from LIGHT Repo counts in the release statistics; local filenames stay stable",
+            "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+            "New neon lightning app icon and header logo from LIGHT branding",
+            "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+            "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases asset statistics",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+            "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+            "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+            "New neon lightning app icon and header logo from LIGHT branding",
+            "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+            "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
+            "Native dark neon cyan/violet interface",
+            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases asset statistics",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+            "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+            "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+            "New neon lightning app icon and header logo from LIGHT branding",
+            "Footer social links: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+            "FCM push notifications for new LIGHT Repo releases (topic `light_repo_updates`)",
+            "Native dark neon cyan/violet interface",
+            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases APK asset statistics",
+            "Magisk-style category tab bar above the catalog with live module counts (Shizuku, Performance, Tools, Optional Root, Catalog)",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
+            "Native dark neon cyan/violet interface with a custom adaptive icon"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+            "Total download counter displayed at the top of the catalog",
+            "Per-module download counts on each module card and detail sheet, based on GitHub Releases APK asset statistics",
+            "Search across module names, tags, versions, and descriptions",
+            "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+            "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
+            "Native dark neon cyan/violet interface with a custom adaptive icon",
+            "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        }
+      ]
+    }
+  }
+}
