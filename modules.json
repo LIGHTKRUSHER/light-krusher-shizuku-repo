@@ -309,12 +309,12 @@
     "categories": [
       "catalog"
     ],
-    "version": "v1.0.4",
+    "version": "v1.0.5",
     "subtitle": "Katalog APK Native",
     "description": "Aplikasi katalog APK native (Kotlin + Jetpack Compose, tanpa HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi langsung lihat daftar modul, total unduhan di atas, jumlah unduhan tiap modul, cari modul, lihat detail + changelog, lalu unduh dan pasang APK langsung dari aplikasi.",
     "author": "LIGHT Krusher",
     "size": "8.0 MB",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "requires": "Android 8+ · Tanpa Shizuku untuk katalog",
     "tags": [
       "Katalog",
@@ -323,6 +323,27 @@
     ],
     "file": "./downloads/LIGHT-REPO.apk",
     "changelog": [
+      {
+        "version": "v1.0.5",
+        "date": "2026-12-27",
+        "changes": [
+          "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
+          "Total download counter displayed at the top of the catalog",
+          "Per-module download counts on every module card and detail sheet, based on GitHub Releases asset statistics",
+          "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
+          "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
+          "Search across module names, tags, versions, and descriptions",
+          "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
+          "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
+          "In-app APK downloads go directly to GitHub Releases assets, so every download from LIGHT Repo counts in the release statistics; local filenames stay stable",
+          "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
+          "New neon lightning app icon and header logo from LIGHT branding",
+          "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
+          "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
+          "Native dark neon cyan/violet interface",
+          "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+        ]
+      },
       {
         "version": "v1.0.4",
         "date": "2026-12-26",
@@ -389,17 +410,6 @@
           "In-app APK downloader with progress bar, stable filenames, and automatic Android package installer launch",
           "Native dark neon cyan/violet interface with a custom adaptive icon",
           "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
-        ]
-      },
-      {
-        "version": "v1.0.0",
-        "date": "2026-12-26",
-        "changes": [
-          "Daftar modul/APK langsung dari modules.json situs + cache offline",
-          "Total unduhan di bagian atas dan jumlah unduhan tiap modul (statistik GitHub Releases)",
-          "Pencarian modul, detail, kebutuhan perangkat, dan changelog tiap versi",
-          "Unduh APK dengan progress bar, nama file tetap, lalu installer Android terbuka otomatis",
-          "Tema gelap neon cyan/violet khas LIGHT Repo"
         ]
       }
     ]
