@@ -9,7 +9,7 @@
       "performance",
       "network"
     ],
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "subtitle": "Hybrid Gaming & Daily AxManager Plugin",
     "description": "Plugin AxManager hybrid Root/Non-Root: profil Gaming & Harian, Auto Profile per-App, Game Library dengan preset per-game (slider downscale, kunci 60Hz), Background Freezer, Latency Lab + Smart DNS, Thermal & Charging Guard dengan slider, riwayat suhu/baterai, Export/Import preset JSON, dan rollback journal. Cocok untuk HP entry-level 2020-an (Android 10/11+, RAM rendah-menengah), jalan via AxManager mode root maupun shell/Shizuku.",
     "author": "LIGHT Krusher",
@@ -24,8 +24,17 @@
       "Latency Lab",
       "AxManager"
     ],
-    "file": "./downloads/LIGHT-Pulse-v1.1.0.zip",
+    "file": "./downloads/LIGHT-Pulse-v1.1.1.zip",
     "changelog": [
+      {
+        "version": "v1.1.1",
+        "date": "2026-12-28",
+        "changes": [
+          "Fix header WebUI nembus status bar: load insets.css/colors.css AxManager + safe-area padding (fallback 32px atas), header sticky meluas ke belakang status bar",
+          "Tambah splash loading overlay saat baca status awal (auto fade + fallback 2.5 detik)",
+          "Perbaiki jarak bottom nav dan sheet untuk gesture navigation"
+        ]
+      },
       {
         "version": "v1.1.0",
         "date": "2026-12-28",
