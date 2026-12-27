@@ -1,5 +1,47 @@
 [
   {
+    "id": "light-pulse",
+    "source": "LIGHTKRUSHER/LIGHT-Pulse",
+    "name": "LIGHT Pulse",
+    "category": "plugin",
+    "categories": [
+      "axmanager",
+      "performance"
+    ],
+    "version": "v1.0.0",
+    "subtitle": "Hybrid Gaming & Daily AxManager Plugin",
+    "description": "Plugin AxManager hybrid Root/Non-Root: profil Gaming dan Harian satu tombol, 6 tweak cepat, Smart DNS, live monitor, Thermal Guard dengan auto-restore, dan rollback journal. Cocok untuk HP entry-level 60Hz kelas Snapdragon 460 / 4GB RAM (Android 8+), jalan via AxManager mode root maupun shell/Shizuku.",
+    "author": "LIGHT Krusher",
+    "size": "29 KB",
+    "updated": "2026-12-28",
+    "requires": "Android 8+ · AxManager (Root/Non-Root)",
+    "tags": [
+      "Gaming",
+      "Daily",
+      "AxManager",
+      "Thermal Guard",
+      "Smart DNS"
+    ],
+    "file": "./downloads/LIGHT-Pulse-v1.0.0.zip",
+    "changelog": [
+      {
+        "version": "v1.0.0",
+        "date": "2026-12-28",
+        "changes": [
+          "Rilis pertama LIGHT Pulse: plugin AxManager hybrid Root/Non-Root",
+          "Profil Gaming: animasi 0.5x, heads-up off, battery saver off, Fixed Performance Mode, DND, game mode + downscale untuk game target, bersihkan background, dan tuning kernel khusus root (TCP BBR, swappiness, vfs_cache_pressure)",
+          "Profil Harian: animasi 0.5x, heads-up on, Battery Saver on, Fixed Performance Mode off, DND off, dan bersih-bersih cache",
+          "6 tweak cepat: Animasi 0.5x, Heads-up, DND, Battery Saver, Fixed Performance Mode, Kunci 60Hz",
+          "Smart DNS: Off, Otomatis, AdGuard DNS, Cloudflare, Custom + tes koneksi",
+          "Live monitor suhu & level baterai, RAM bebas, profil aktif, dan mode akses (Root/Shell)",
+          "Thermal Guard: peringatan 42°C dan auto-restore semua tweak di 44°C",
+          "Rollback journal, Kembalikan Default, auto-restore saat uninstall, boot service, dan Action button",
+          "WebUI dark neon dengan ikon vektor asli, bahasa Inggris & Indonesia, tanpa dependensi eksternal"
+        ]
+      }
+    ]
+  },
+  {
     "id": "light-flow",
     "source": "LIGHTKRUSHER/LIGHT-Flow",
     "name": "LIGHT-Flow",
