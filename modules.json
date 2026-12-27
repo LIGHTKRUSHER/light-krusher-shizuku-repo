@@ -73,7 +73,8 @@
           "WebUI dark neon dengan ikon vektor asli, bahasa Inggris & Indonesia, tanpa dependensi eksternal"
         ]
       }
-    ]
+    ],
+    "downloads": 7
   },
   {
     "id": "light-flow",
@@ -177,7 +178,8 @@
           "Dukungan perangkat OPPO A53 (CPH2139 / Snapdragon 460 / ColorOS 12.1)"
         ]
       }
-    ]
+    ],
+    "downloads": 16
   },
   {
     "id": "light-zenith",
@@ -221,7 +223,8 @@
           "Label jujur: fitur tanpa perintah otomatis ditandai saved-only, tools info ditandai Info only"
         ]
       }
-    ]
+    ],
+    "downloads": 20
   },
   {
     "id": "light-multitool",
@@ -267,7 +270,8 @@
           "Integrasi Shizuku API, biometrics, dan update alerts otomatis"
         ]
       }
-    ]
+    ],
+    "downloads": 4
   },
   {
     "id": "light-apex",
@@ -332,7 +336,8 @@
           "Notifikasi update lokal + FCM dengan tap-to-update"
         ]
       }
-    ]
+    ],
+    "downloads": 23
   },
   {
     "id": "light-vanguard",
@@ -375,7 +380,8 @@
           "Umpan balik error perintah Shizuku + output live di Shell Terminal"
         ]
       }
-    ]
+    ],
+    "downloads": 5
   },
   {
     "id": "light-repo",
@@ -488,6 +494,7 @@
           "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
         ]
       }
-    ]
+    ],
+    "downloads": 16
   }
 ]
