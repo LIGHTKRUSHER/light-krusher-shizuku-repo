@@ -8,12 +8,12 @@
       "shizuku",
       "performance"
     ],
-    "version": "v1.0.7",
+    "version": "v1.1.0",
     "subtitle": "Smooth 60Hz Engine",
     "description": "APK non-root berbasis Shizuku buat bikin HP dan game lebih mulus di 60Hz/60fps. Ada SMOOTH 60 satu tombol, pilihan refresh rate, Game Boost dengan OS Downscale, dan fine tuning. Dioptimalkan untuk OPPO A53 / ColorOS 12.1.",
     "author": "LIGHT Krusher",
     "size": "3.2 MB",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "requires": "Android 8+ · Shizuku",
     "tags": [
       "Smooth",
@@ -22,6 +22,26 @@
     ],
     "file": "./downloads/LIGHT-Flow.apk",
     "changelog": [
+      {
+        "version": "v1.1.0",
+        "date": "2026-12-27",
+        "changes": [
+          "Fixed overlay FPS stuck at -- on ColorOS: foreground detection via dumpsys window displays (+ UsageStats / dumpsys activity activities fallback), fixed SurfaceFlinger layer ranking (pkg/activity#0, SurfaceView, BLAST; drops ActivityRecordInputSink / hex-prefix layers), per-package layer cache, gfxinfo fallback.",
+          "Overlay 2.0: only shows inside checked games, real FPS + temp + CPU (toggleable), 4 corner positions, session report.",
+          "Auto Mode + per-game profiles, live CPU/GPU monitor, one-tap in-app update via Shizuku, and Quick Settings tiles (SMOOTH 60 / Restore Defaults / FPS Overlay).",
+          "SMOOTH 60 (one tap): locks refresh rate to 60Hz, 0.5x animations, disables window blur, reduces Wi-Fi/Bluetooth background scans, turns off battery saver, runs Surface Pacing & Anti-Stutter (setprop debug.sf.latch_unsignaled 1, debug.sf.disable_backpressure 1, debug.sf.enable_hwc_vds 1, debug.hwui.renderer opengl, cmd thermalservice override-status 0, cmd content set-master-sync-automatically false, heads-up off), enables performance Game Mode + am set-standby-bucket <game> active + doze whitelist, soft-freezes other third-party apps to restricted (no force-stop, no kill-all, no trim-caches), and starts Smart Thermal Guard. Restricted debug.sf.* props are logged as skipped, not errors.",
+          "Smart Thermal Guard: lightweight foreground service reads battery temperature every 10s via ACTION_BATTERY_CHANGED. Stage 1 (>=42°C) shows a 3s advisory to remove the case / use a fan; Stage 2 (>=44°C) shows a critical warning + 200ms vibration and automatically runs cmd thermalservice reset; below 40°C it re-applies cmd thermalservice override-status 0. 3-minute cooldown; stops on Restore Defaults.",
+          "Overlay 2.0 — Real Game FPS · Temp · CPU (Touch-Through): only shows inside checked games. Pill [60 FPS | 38°C | CPU 42%] (or compact [60 FPS | 38°C]), 4 corner positions, 50% black background, 11sp monospace, dynamic FPS color (green >=55, yellow 40–54, red <40), flags FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCHABLE. Fixed -- FPS bug: foreground detection now uses dumpsys window displays (with UsageStats + dumpsys activity activities fallback) and layer ranking prefers <pkg>/<activity>#0 / SurfaceView / BLAST layers while dropping ActivityRecordInputSink / ActivityRecord{ / hex-prefix layers, plus gfxinfo fallback and per-package layer cache.",
+          "Session Report: leaving a checked game saves avg/min FPS, max temp, duration, and battery drop in the Tuning tab.",
+          "Auto Mode + Per-Game Profiles: each checked game has its own profile (SMOOTH 60 or EXTREME 60 + OS Downscale). Opening the game applies its profile automatically; leaving runs Restore Defaults and puts your manual toggles back. Foreground service + UsageStats (Usage Access granted via Shizuku); toggle on/off from the Game tab.",
+          "Live CPU/GPU Monitor: CPU load from /proc/stat delta, avg/max CPU frequency, CPU/GPU thermal zones, GPU model; updates every second in the Tuning tab (some GPU sysfs files are SELinux-restricted on ColorOS).",
+          "One-tap In-App Update: GitHub Releases → Download + Install (1 tap) downloads the APK to public Download and installs it via Shizuku (cp to /data/local/tmp + pm install -r); falls back to the Android installer when Shizuku is off.",
+          "Quick Settings Tiles: SMOOTH 60, Restore Defaults, and FPS Overlay.",
+          "Refresh Rate: choose Auto / 60 / 90 / 120Hz based on the display modes detected on your device.",
+          "Game Boost: auto-detects installed games (CODM global/Garena/VNG/Warzone/CN prioritized), add custom games by package name, per-game toggles, OS Downscale via cmd game downscale (Off / 0.9x / 0.8x / 0.7x / 0.6x / 0.5x / 0.45x / 0.4x / 0.35x / 0.3x), Apply Game Mode, Compile AOT, and an EXTREME 60 button (0.3x downscale + Fixed Performance Mode ON + Game Mode + Surface Pacing + soft-freeze + Thermal Guard; Android 12+).",
+          "Bottom tab bar: 4 tabs — Home, Game, Tuning, Info."
+        ]
+      },
       {
         "version": "v1.0.7",
         "date": "2026-12-26",
