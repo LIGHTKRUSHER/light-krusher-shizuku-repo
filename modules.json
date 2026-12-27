@@ -6,24 +6,41 @@
     "category": "plugin",
     "categories": [
       "axmanager",
-      "performance"
+      "performance",
+      "network"
     ],
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "subtitle": "Hybrid Gaming & Daily AxManager Plugin",
-    "description": "Plugin AxManager hybrid Root/Non-Root: profil Gaming dan Harian satu tombol, 6 tweak cepat, Smart DNS, live monitor, Thermal Guard dengan auto-restore, dan rollback journal. Cocok untuk HP entry-level 60Hz kelas Snapdragon 460 / 4GB RAM (Android 8+), jalan via AxManager mode root maupun shell/Shizuku.",
+    "description": "Plugin AxManager hybrid Root/Non-Root: profil Gaming & Harian, Auto Profile per-App, Game Library dengan preset per-game (slider downscale, kunci 60Hz), Background Freezer, Latency Lab + Smart DNS, Thermal & Charging Guard dengan slider, riwayat suhu/baterai, Export/Import preset JSON, dan rollback journal. Cocok untuk HP entry-level 2020-an (Android 10/11+, RAM rendah-menengah), jalan via AxManager mode root maupun shell/Shizuku.",
     "author": "LIGHT Krusher",
-    "size": "29 KB",
+    "size": "55 KB",
     "updated": "2026-12-28",
     "requires": "Android 8+ · AxManager (Root/Non-Root)",
     "tags": [
       "Gaming",
       "Daily",
-      "AxManager",
-      "Thermal Guard",
-      "Smart DNS"
+      "Auto Profile",
+      "Game Library",
+      "Latency Lab",
+      "AxManager"
     ],
-    "file": "./downloads/LIGHT-Pulse-v1.0.0.zip",
+    "file": "./downloads/LIGHT-Pulse-v1.1.0.zip",
     "changelog": [
+      {
+        "version": "v1.1.0",
+        "date": "2026-12-28",
+        "changes": [
+          "Auto Profile per-App: Gaming otomatis saat app dipantau dibuka, kembali ke profil sebelumnya saat keluar (interval slider 4-30 detik)",
+          "Game Library: preset per-game (mode performance/battery/standard, slider downscale 0.5-1.0, kunci 60Hz) dengan ikon aplikasi",
+          "Background Freezer: force-stop app terpilih saat Gaming dimulai untuk hemat RAM tanpa root",
+          "Latency Lab: tes ping Cloudflare/Google/Quad9/AdGuard, riwayat sampel, highlight tercepat; Gaming minta Wi-Fi low-latency + matikan scan throttling",
+          "Riwayat suhu & baterai (grafik 1 menit) + Charging Guard dengan slider suhu dan notifikasi",
+          "Fine Tuning slider: skala animasi 0.25-1.0x, ambang Thermal Guard, suhu charging, interval Auto Profile",
+          "Export/Import preset JSON untuk pengaturan, Game Library, Auto list, dan Freezer list",
+          "WebUI baru tema neon purple-emerald 5 tab (Home, Gaming, Tweaks, Network, Info) dengan ikon vektor asli tanpa emoji",
+          "Link resmi Telegram, MagiskModule, GitHub di README, module.prop, installer, dan tab Info"
+        ]
+      },
       {
         "version": "v1.0.0",
         "date": "2026-12-28",
