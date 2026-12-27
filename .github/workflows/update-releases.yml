@@ -1,6 +1,10 @@
 name: Update APK dari GitHub Releases
 
 on:
+  # Trigger instan dari repo modul tiap rilis baru (branch catalog-trigger)
+  push:
+    branches:
+      - catalog-trigger
   schedule:
     # Tiap hari 03:00 UTC (10:00 WIB)
     - cron: '0 3 * * *'
@@ -19,6 +23,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Cek rilis terbaru & perbarui katalog
         env:
@@ -35,4 +41,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "chore: auto-update APK & katalog dari rilis GitHub"
-          git push
+          git push origin HEAD:main
