@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - catalog-trigger
+      - main
   schedule:
     # Tiap hari 03:00 UTC (10:00 WIB)
     - cron: '0 3 * * *'

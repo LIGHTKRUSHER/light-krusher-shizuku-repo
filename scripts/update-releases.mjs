@@ -80,10 +80,17 @@ function parseChangelog(body) {
   return changes;
 }
 
-function pickApkAsset(assets) {
-  const apks = (assets || []).filter((asset) => /\.apk$/i.test(asset.name || ''));
-  if (apks.length === 0) return null;
-  return apks.find((asset) => !/debug|unsigned/i.test(asset.name)) || apks[0];
+function pickReleaseAsset(assets, mod) {
+  const list = assets || [];
+  const pick = (pattern) => {
+    const matches = list.filter((asset) => pattern.test(asset.name || ''));
+    if (matches.length === 0) return null;
+    return matches.find((asset) => !/debug|unsigned/i.test(asset.name)) || matches[0];
+  };
+  const preferZip = /\.zip$/i.test(mod.file || '');
+  return preferZip
+    ? pick(/\.zip$/i) || pick(/\.apk$/i)
+    : pick(/\.apk$/i) || pick(/\.zip$/i);
 }
 
 function relativeFile(mod) {
@@ -105,14 +112,18 @@ async function updateModule(mod) {
     return false;
   }
 
-  const asset = pickApkAsset(release.assets);
+  const asset = pickReleaseAsset(release.assets, mod);
   if (!asset) {
-    console.log(`  ! rilis ${version} tidak punya asset .apk, dilewati`);
+    console.log(`  ! rilis ${version} tidak punya asset .apk/.zip, dilewati`);
     return false;
   }
 
   const currentRel = relativeFile(mod);
-  const targetRel = currentRel || `downloads/${asset.name}`;
+  const isZip = /\.zip$/i.test(asset.name || '');
+  const zipRel = `downloads/${asset.name}`;
+  const targetRel = isZip
+    ? (currentRel.toLowerCase() === zipRel.toLowerCase() ? currentRel : zipRel)
+    : (currentRel || `downloads/${asset.name}`);
   const updated = String(release.published_at || release.created_at || new Date().toISOString()).slice(0, 10);
   const changes = parseChangelog(release.body);
 
