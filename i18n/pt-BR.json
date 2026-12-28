@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "Corrigido o controle deslizante da escala de animação e a alternância de animação que não entram em vigor: a escala da animação agora é gravada no namespace de configurações globais (não no sistema) e a restauração funciona corretamente",
+            "A versão na guia Info WebUI e a saída do instalador agora são lidas dinamicamente em module.prop",
+            "O teste de conexão e Latency Lab são mais confiáveis: nova tentativa de ping ICMP e, em seguida, fallback para investigação TCP/HTTPS se o ICMP for bloqueado pelo operador",
+            "A saída do instalador agora exibe a versão do plugin instalado em module.prop"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "Erro de mecanismo corrigido em AxManager: moduleDir de ksu.moduleInfo() é um objeto {path:...}, agora extraído em um caminho absoluto de string para cwd",

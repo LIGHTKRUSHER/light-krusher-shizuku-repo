@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "Fix animation scale slider and animation toggle not taking effect: animation scale is now written to the global settings namespace (not system) and restore works correctly",
+            "The version in the Info WebUI tab and the installer output are now read dynamically from module.prop",
+            "Connection test and Latency Lab are more reliable: ICMP ping retry then fallback to TCP/HTTPS probe if ICMP is blocked by operator",
+            "The installer output now displays the installed plugin version from module.prop"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "Fixed engine error in AxManager: moduleDir of ksu.moduleInfo() is a {path:...} object, now extracted into a string absolute path for cwd",

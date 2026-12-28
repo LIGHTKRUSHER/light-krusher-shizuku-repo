@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "修復動畫比例滑桿和動畫切換不生效的問題：動畫比例現在寫入全域設定命名空間（而不是系統）並且恢復正常工作",
+            "資訊 WebUI 選項卡中的版本和安裝程式輸出現在從 module.prop 動態讀取",
+            "連線測試和 Latency Lab 更可靠：如果 ICMP 被操作員阻止，ICMP ping 重試然後回退到 TCP/HTTPS 探測",
+            "安裝程式輸出現在顯示 module.prop 中已安裝的插件版本"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "修正了 AxManager 中的引擎錯誤：ksu.moduleInfo() 的 moduleDir 是 {path:...} 對象，現在提取到 cwd 的字串絕對路徑中",

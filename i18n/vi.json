@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "Sửa lỗi thanh trượt tỷ lệ hoạt ảnh và chuyển đổi hoạt ảnh không có hiệu lực: tỷ lệ hoạt ảnh hiện được ghi vào không gian tên cài đặt chung (không phải hệ thống) và khôi phục hoạt động chính xác",
+            "Phiên bản trong tab Thông tin WebUI và đầu ra của trình cài đặt hiện được đọc động từ module.prop",
+            "Kiểm tra kết nối và Latency Lab đáng tin cậy hơn: thử lại ping ICMP sau đó dự phòng cho đầu dò TCP/HTTPS nếu ICMP bị nhà điều hành chặn",
+            "Đầu ra của trình cài đặt hiện hiển thị phiên bản plugin đã cài đặt từ module.prop"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "Đã sửa lỗi công cụ trong AxManager: moduleDir của ksu.moduleInfo() là một đối tượng {path:...}, hiện được trích xuất thành đường dẫn tuyệt đối chuỗi cho cwd",

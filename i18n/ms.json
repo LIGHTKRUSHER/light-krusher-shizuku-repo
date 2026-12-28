@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "Betulkan peluncur skala animasi dan togol animasi tidak berkuat kuasa: skala animasi kini ditulis ke ruang nama tetapan global (bukan sistem) dan pemulihan berfungsi dengan betul",
+            "Versi dalam tab Maklumat WebUI dan output pemasang kini dibaca secara dinamik daripada module.prop",
+            "Ujian sambungan dan Latency Lab lebih dipercayai: ICMP ping cuba semula kemudian sandarkan kepada TCP/HTTPS probe jika ICMP disekat oleh operator",
+            "Output pemasang kini memaparkan versi pemalam yang dipasang daripada module.prop"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "Memperbaiki ralat enjin dalam AxManager: moduleDir ksu.moduleInfo() ialah objek {path:...}, kini diekstrak ke dalam laluan mutlak rentetan untuk cwd",

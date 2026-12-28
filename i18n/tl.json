@@ -16,6 +16,15 @@
       ],
       "changelog": [
         {
+          "version": "v1.1.3",
+          "changes": [
+            "Ayusin ang animation scale slider at animation toggle na hindi nagkakabisa: ang animation scale ay nakasulat na ngayon sa mga pandaigdigang setting namespace (hindi system) at gumagana nang tama ang pag-restore",
+            "Ang bersyon sa tab na Info WebUI at ang output ng installer ay dynamic na binabasa mula sa module.prop",
+            "Ang pagsubok sa koneksyon at Latency Lab ay mas maaasahan: ICMP ping retry pagkatapos ay fallback sa TCP/HTTPS probe kung ang ICMP ay hinarangan ng operator",
+            "Ipinapakita na ngayon ng output ng installer ang naka-install na bersyon ng plugin mula sa module.prop"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "changes": [
             "Inayos ang error sa engine sa AxManager: moduleDir ng ksu.moduleInfo() ay isang {path:...} object, ngayon ay kinuha sa isang string absolute path para sa cwd",
