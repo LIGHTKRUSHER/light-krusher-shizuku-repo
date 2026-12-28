@@ -88,7 +88,8 @@
     "screenshots": [
       "./screenshots/light-pulse-1.png",
       "./screenshots/light-pulse-2.png"
-    ]
+    ],
+    "icon": "./icons/light-pulse.png"
   },
   {
     "id": "light-flow",
@@ -198,7 +199,8 @@
     "screenshots": [
       "./screenshots/light-flow-1.png",
       "./screenshots/light-flow-2.png"
-    ]
+    ],
+    "icon": "./icons/light-flow.png"
   },
   {
     "id": "light-zenith",
@@ -248,7 +250,8 @@
     "screenshots": [
       "./screenshots/light-zenith-1.png",
       "./screenshots/light-zenith-2.png"
-    ]
+    ],
+    "icon": "./icons/light-zenith.png"
   },
   {
     "id": "light-multitool",
@@ -299,7 +302,8 @@
     "screenshots": [
       "./screenshots/light-multitool-1.png",
       "./screenshots/light-multitool-2.png"
-    ]
+    ],
+    "icon": "./icons/light-multitool.png"
   },
   {
     "id": "light-apex",
@@ -396,7 +400,8 @@
     "screenshots": [
       "./screenshots/light-apex-1.png",
       "./screenshots/light-apex-2.png"
-    ]
+    ],
+    "icon": "./icons/light-apex.png"
   },
   {
     "id": "light-vanguard",
@@ -445,7 +450,8 @@
     "screenshots": [
       "./screenshots/light-vanguard-1.png",
       "./screenshots/light-vanguard-2.png"
-    ]
+    ],
+    "icon": "./icons/light-vanguard.png"
   },
   {
     "id": "light-repo",
@@ -576,6 +582,7 @@
     "screenshots": [
       "./screenshots/light-repo-1.png",
       "./screenshots/light-repo-2.png"
-    ]
+    ],
+    "icon": "./icons/light-repo.png"
   }
 ]
