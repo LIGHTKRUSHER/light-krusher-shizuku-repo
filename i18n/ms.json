@@ -326,6 +326,22 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.8",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
+            "Jumlah dan setiap modul GitHub Keluaran statistik muat turun, termasuk APK, ZIP dan aset HTML",
+            "Helaian butiran modul dengan log perubahan, galeri tangkapan skrin dengan pratonton skrin penuh, maklumat peranti dan lencana keserasian",
+            "Pemuat turun dengan jeda/sambung semula/batal, muat turun baris gilir dan penstriman pengesahan semak SHA-256",
+            "Pengesanan modul terpasang dengan lencana kemas kini serta semakan keserasian peranti (Android, RAM, Shizuku, root)",
+            "Kegemaran, pek pratetap (Gaming Pemula, Daily & Bateri) dan pengisihan (terbaru, paling banyak dimuat turun, nama, saiz)",
+            "Suapan Apa yang Baharu, muat turun sejarah dan kongsi melalui pautan dalam lightrepo://module/<id> dan URL tapak",
+            "Sepanduk kemas kini sendiri ditambah semakan kemas kini latar belakang 12 jam dengan WorkManager (pilihan Wi-Fi sahaja) dan pemberitahuan FCM",
+            "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
+            "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
+            "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
+          ]
+        },
+        {
           "version": "v1.0.7",
           "changes": [
             "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
@@ -401,25 +417,6 @@
             "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
             "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
             "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
-            "Antara muka neon gelap asli cyan/ungu",
-            "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
-          ]
-        },
-        {
-          "version": "v1.0.3",
-          "changes": [
-            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
-            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
-            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub",
-            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
-            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
-            "Cari merentasi nama modul, teg, versi dan perihalan",
-            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
-            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
-            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
-            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
-            "Pautan sosial pengaki: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
-            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik `light_repo_kemas kini`)",
             "Antara muka neon gelap asli cyan/ungu",
             "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
           ]
