@@ -298,6 +298,29 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.5",
+          "changes": [
+            "升级到 Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 和 Compose BOM 2026.12.00。",
+            "更新了 AndroidX Core 1.20.0、Activity Compose 1.13.1 和compileSdk 37.1/targetSdk 37 以实现最新的 Android 兼容性。",
+            "升级到 Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 和 Compose BOM 2026.12.00。",
+            "更新了 AndroidX Core 1.20.0、Activity Compose 1.13.1 以及compileSdk 37.1/targetSdk 37以获得最新的Android兼容性。",
+            "Nag-upgrade sa Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0，位于 Compose BOM 2026.12.00。",
+            "Na-update ang AndroidX Core 1.20.0，Activity Compose 1.13.1，compileSdk 37.1/targetSdk 37 与 pinakabagong Android 兼容性。",
+            "Nâng cấp lên Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 và Compose BOM 2026.12.00。",
+            "Cập nhật AndroidX Core 1.20.0，Activity Compose 1.13.1 vàcompileSdk 37.1/targetSdk 37 Android mới nhất。",
+            "Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 にappugureードしました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応を改善しました。",
+            "升级至 Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 与 Compose BOM 2026.12.00。",
+            "AndroidX核心1.20.0、活动撰写1.13.1",
+            "更新 Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 和 Compose BOM 2026.12.00。",
+            "目前AndroidX Core 1.20.0、Activity Compose 1.13.1 和compileSdk 37.1/targetSdk 37 与Android兼容。",
+            "Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 e Compose BOM 2026.12.00 更新。",
+            "Atualizado AndroidX Core 1.20.0、Activity Compose 1.13.1 和 compatibilidade com o Android 可能是最新的。",
+            "更新 Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 和 Compose BOM 2026.12.00。",
+            "下载 AndroidX Core 1.20.0、Activity Compose 1.13.1 和compileSdk 37.1/targetSdk 37 для совместимости с новейшей версией Android。"
+          ]
+        },
+        {
           "version": "v1.0.4",
           "changes": [
             "即时 GitHub 版本检查、后台更新通知和 FCM 更新触发器",

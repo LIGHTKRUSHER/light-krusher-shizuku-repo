@@ -298,6 +298,29 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.5",
+          "changes": [
+            "Na-upgrade sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, at Compose BOM 2026.12.00.",
+            "Na-update ang AndroidX Core 1.20.0, Activity Compose 1.13.1, at compileSdk 37.1/targetSdk 37 para sa pinakabagong Android compatibility.",
+            "Mag-upgrade sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, at Compose BOM 2026.12.00.",
+            "Na-update ang AndroidX Core 1.20.0, Activity Compose 1.13.1, pati na rin ang compileSdk 37.1/targetSdk 37 para sa pinakabagong Android compatibility.",
+            "Nag-upgrade sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, at Compose BOM 2026.12.00.",
+            "Na-update ang AndroidX Core 1.20.0, Activity Compose 1.13.1, at compileSdk 37.1/targetSdk 37 para sa pinakabagong Android compatibility.",
+            "Nâng cấp lên Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 at Compose BOM 2026.12.00.",
+            "Cập nhật AndroidX Core 1.20.0, Activity Compose 1.13.1 at compileSdk 37.1/targetSdk 37 để tương thích Android mới nhất.",
+            "Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, Compose BOM 2026.12.00 at Gradle 9.6.1.",
+            "AndroidX Core 1.20.0, Activity Compose 1.13.1, compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応をしま埄。",
+            "升级至 Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 与 Gumawa ng BOM 2026.12.00.",
+            "AndroidX Core 1.20.0, Activity Compose 1.13.1",
+            "Actualizado a Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 y Compose BOM 2026.12.00.",
+            "Se actualizó AndroidX Core 1.20.0, Activity Compose 1.13.1 y compileSdk 37.1/targetSdk 37 para compatibilidad con el Android más reciente.",
+            "Update para sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 at Compose BOM 2026.12.00.",
+            "Atualizado AndroidX Core 1.20.0, Activity Compose 1.13.1 at compileSdk 37.1/targetSdk 37 para compatibilidade com o Android mais recente.",
+            "Обновлено до Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 at Compose BOM 2026.12.00.",
+            "I-download ang AndroidX Core 1.20.0, Activity Compose 1.13.1 at compileSdk 37.1/targetSdk 37 для совместимости с новейшей версией Android."
+          ]
+        },
+        {
           "version": "v1.0.4",
           "changes": [
             "Mga instant na pagsusuri sa release ng GitHub, mga notification sa pag-update sa background, at mga trigger ng update sa FCM",

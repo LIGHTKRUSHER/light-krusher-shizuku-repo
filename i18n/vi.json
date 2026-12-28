@@ -298,6 +298,29 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.5",
+          "changes": [
+            "Đã nâng cấp lên Android Plugin cho Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+            "Đã cập nhật AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1 và biên dịchSdk 37.1/targetSdk 37 để có khả năng tương thích Android mới nhất.",
+            "Nâng cấp lên Android Plugin cho Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+            "Đã cập nhật AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1 cũng như biên dịchSdk 37.1/targetSdk 37 để có khả năng tương thích Android mới nhất.",
+            "Nâng cấp lên Android Plugin Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, tại Compose BOM 2026.12.00.",
+            "Na-update ang AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1, tại biên dịchSdk 37.1/targetSdk 37 cho khả năng tương thích pinakabagong Android.",
+            "Nâng cấp lên Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+            "Cập nhật AndroidX Core 1.20.0, Hoạt động Compose 1.13.1 và biên dịchSdk 37.1/targetSdk 37 để tương thích Android mới nhất.",
+            "Android Plugin Gradle 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Soạn BOM 2026.12.00 にアップグレードしました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応を改善しました。",
+            "升级至 Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 与 Compose BOM 2026.12.00。",
+            "AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1",
+            "Cập nhật Android Plugin Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+            "Se hiện thực hóa AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1 và biên dịchSdk 37.1/targetSdk 37 để tương thích với Android mới nhất.",
+            "Cập nhật cho Android Plugin Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 e Compose BOM 2026.12.00.",
+            "Atualizado AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1 và biên dịchSdk 37.1/targetSdk 37 để tương thích với Android mới nhất.",
+            "Hãy tham khảo Android Plugin Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+            "Tải xuống AndroidX Core 1.20.0, Hoạt động soạn thảo 1.13.1 và biên dịchSdk 37.1/targetSdk 37 tại đây để bạn có thể tải xuống Android."
+          ]
+        },
+        {
           "version": "v1.0.4",
           "changes": [
             "Kiểm tra bản phát hành GitHub tức thì, thông báo cập nhật nền và trình kích hoạt cập nhật FCM",

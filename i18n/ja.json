@@ -298,6 +298,29 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.5",
+          "changes": [
+            "Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、および Compose BOM 2026.12.00 にアップグレードされました。",
+            "最新の Android 互換性のために AndroidX Core 1.20.0、Activity Compose 1.13.1、およびcompileSdk 37.1/targetSdk 37を更新しました。",
+            "Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、および Compose BOM 2026.12.00 にアップグレードします。",
+            "最新の Android との互換性のために、AndroidX Core 1.20.0、Activity Compose 1.13.1、およびcompileSdk 37.1/targetSdk 37を更新しました。",
+            "Nag-upgrade sa Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 と pinakabagong Android の互換性を更新します。",
+            "Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 を更新しました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1 は、compileSdk 37.1/targetSdk 37 を参照し、Android を参照してください。",
+            "Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 にアップグレードしました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応を改善しました。",
+            "Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 および Compose BOM 2026.12.00 に上昇しました。",
+            "AndroidX コア 1.20.0、アクティビティ構成 1.13.1",
+            "実際には、Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 y Compose BOM 2026.12.00 を使用します。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1 と、compileSdk 37.1/targetSdk 37 の Android 互換性を確認してください。",
+            "Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 の更新。",
+            "Atualizado AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 と Android の互換性は最近のものです。",
+            "Android Gradle プラグイン 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 を更新しました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 日をダウンロードしてください Android。"
+          ]
+        },
+        {
           "version": "v1.0.4",
           "changes": [
             "インスタント GitHub リリース チェック、バックグラウンド更新通知、FCM 更新トリガー",

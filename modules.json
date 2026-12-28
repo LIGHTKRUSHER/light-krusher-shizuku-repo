@@ -412,12 +412,12 @@
       "shizuku",
       "tools"
     ],
-    "version": "v1.0.4",
+    "version": "v1.0.5",
     "subtitle": "Shizuku Control & Updater",
     "description": "Aplikasi Android dengan kontrol berbasis Shizuku, Shell Terminal, Game Lab, dan update checker bawaan. Mendukung Android 8.0+ dengan lokalisasi 9 bahasa.",
     "author": "LIGHT Krusher",
-    "size": "12.0 MB",
-    "updated": "2026-12-16",
+    "size": "16.2 MB",
+    "updated": "2026-12-28",
     "requires": "Android 8+ · Shizuku",
     "tags": [
       "Shizuku",
@@ -426,6 +426,30 @@
     ],
     "file": "./downloads/LIGHT-Vanguard.apk",
     "changelog": [
+      {
+        "version": "v1.0.5",
+        "date": "2026-12-28",
+        "changes": [
+          "Upgraded to Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, and Compose BOM 2026.12.00.",
+          "Updated AndroidX Core 1.20.0, Activity Compose 1.13.1, and compileSdk 37.1/targetSdk 37 for latest Android compatibility.",
+          "Upgrade ke Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, dan Compose BOM 2026.12.00.",
+          "Memperbarui AndroidX Core 1.20.0, Activity Compose 1.13.1, serta compileSdk 37.1/targetSdk 37 untuk kompatibilitas Android terbaru.",
+          "Nag-upgrade sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, at Compose BOM 2026.12.00.",
+          "Na-update ang AndroidX Core 1.20.0, Activity Compose 1.13.1, at compileSdk 37.1/targetSdk 37 para sa pinakabagong Android compatibility.",
+          "Nâng cấp lên Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",
+          "Cập nhật AndroidX Core 1.20.0, Activity Compose 1.13.1 và compileSdk 37.1/targetSdk 37 để tương thích Android mới nhất.",
+          "Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 にアップグレードしました。",
+          "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応を改善しました。",
+          "升级至 Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 与 Compose BOM 2026.12.00。",
+          "更新 AndroidX Core 1.20.0、Activity Compose 1.13.1 及 compileSdk 37.1/targetSdk 37，适配最新 Android 版本。",
+          "Actualizado a Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 y Compose BOM 2026.12.00.",
+          "Se actualizó AndroidX Core 1.20.0, Activity Compose 1.13.1 y compileSdk 37.1/targetSdk 37 para compatibilidad con el Android más reciente.",
+          "Atualizado para Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 e Compose BOM 2026.12.00.",
+          "Atualizado AndroidX Core 1.20.0, Activity Compose 1.13.1 e compileSdk 37.1/targetSdk 37 para compatibilidade com o Android mais recente.",
+          "Обновлено до Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 и Compose BOM 2026.12.00.",
+          "Обновлены AndroidX Core 1.20.0, Activity Compose 1.13.1 и compileSdk 37.1/targetSdk 37 для совместимости с новейшей версией Android."
+        ]
+      },
       {
         "version": "v1.0.4",
         "date": "2026-12-16",

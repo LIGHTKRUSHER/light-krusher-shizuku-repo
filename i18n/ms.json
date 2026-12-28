@@ -298,6 +298,29 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.5",
+          "changes": [
+            "Dinaik taraf kepada Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",
+            "Mengemas kini AndroidX Core 1.20.0, Activity Compose 1.13.1 dan compileSdk 37.1/targetSdk 37 untuk keserasian Android terkini.",
+            "Naik taraf kepada Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",
+            "Mengemas kini AndroidX Core 1.20.0, Activity Compose 1.13.1, serta compileSdk 37.1/targetSdk 37 untuk keserasian Android terkini.",
+            "Naik taraf kepada Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, di Compose BOM 2026.12.00.",
+            "Kemas kini AndroidX Core 1.20.0, Activity Compose 1.13.1, dan compileSdk 37.1/targetSdk 37 untuk keserasian terkini Android.",
+            "Nâng cấp lên Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",
+            "Cập nhật AndroidX Core 1.20.0, Activity Compose 1.13.1 dan compileSdk 37.1/targetSdk 37 để tương thích Android mới nhất.",
+            "Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0、Compose BOM 2026.12.00 にアップグレードしました。",
+            "AndroidX Core 1.20.0、Activity Compose 1.13.1、compileSdk 37.1/targetSdk 37 を更新し、最新 Android への対応を改ま。",
+            "升级至 Android Gradle Plugin 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 与 Karang BOM 2026.12.00。",
+            "AndroidX Teras 1.20.0、Karang Aktiviti 1.13.1",
+            "Actualizado a Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 y Compose BOM 2026.12.00.",
+            "Sebenarkan AndroidX Teras 1.20.0, Karang Aktiviti 1.13.1 y compileSdk 37.1/targetSdk 37 untuk keserasian con el Android más reciente.",
+            "Kemas kini untuk Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",
+            "Atualizado AndroidX Teras 1.20.0, Karang Aktiviti 1.13.1 dan menyusunSdk 37.1/targetSdk 37 untuk keserasian seperti Android terkini.",
+            "Обновлено до Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",
+            "Muat turun AndroidX Core 1.20.0, Activity Compose 1.13.1 dan compileSdk 37.1/targetSdk 37 для совместимости с новейшей версией Android."
+          ]
+        },
+        {
           "version": "v1.0.4",
           "changes": [
             "Semakan keluaran GitHub segera, pemberitahuan kemas kini latar belakang dan pencetus kemas kini FCM",
