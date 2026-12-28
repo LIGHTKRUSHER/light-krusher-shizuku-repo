@@ -18,4 +18,4 @@ Cara update: cukup rilis versi baru di repo GitHub masing-masing dengan
 asset .apk. Workflow harian akan mengganti isi file di atas dengan APK
 terbaru dan memperbarui version / size / updated / changelog di modules.json.
 Bisa juga dipicu manual dari tab Actions → "Update APK dari GitHub Releases".
-- LIGHT-Pulse-v1.1.2.zip  LIGHT Pulse v1.1.2 — Plugin AxManager Hybrid Gaming/Daily + Auto Profile, Game Library, Latency Lab (Root/Non-Root)
+- LIGHT-Pulse-v1.1.3.zip  LIGHT Pulse v1.1.3 — Plugin AxManager Hybrid Gaming/Daily + Auto Profile, Game Library, Latency Lab (Root/Non-Root)
