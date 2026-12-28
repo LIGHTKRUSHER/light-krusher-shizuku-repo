@@ -84,7 +84,11 @@
         ]
       }
     ],
-    "downloads": 7
+    "downloads": 7,
+    "screenshots": [
+      "./screenshots/light-pulse-1.png",
+      "./screenshots/light-pulse-2.png"
+    ]
   },
   {
     "id": "light-flow",
@@ -189,7 +193,12 @@
         ]
       }
     ],
-    "downloads": 16
+    "downloads": 16,
+    "package": "com.lightkrusher.flow",
+    "screenshots": [
+      "./screenshots/light-flow-1.png",
+      "./screenshots/light-flow-2.png"
+    ]
   },
   {
     "id": "light-zenith",
@@ -234,7 +243,12 @@
         ]
       }
     ],
-    "downloads": 20
+    "downloads": 20,
+    "package": "com.lightkrusher.zenith",
+    "screenshots": [
+      "./screenshots/light-zenith-1.png",
+      "./screenshots/light-zenith-2.png"
+    ]
   },
   {
     "id": "light-multitool",
@@ -281,7 +295,11 @@
         ]
       }
     ],
-    "downloads": 4
+    "downloads": 4,
+    "screenshots": [
+      "./screenshots/light-multitool-1.png",
+      "./screenshots/light-multitool-2.png"
+    ]
   },
   {
     "id": "light-apex",
@@ -373,7 +391,12 @@
         ]
       }
     ],
-    "downloads": 23
+    "downloads": 23,
+    "package": "com.lightapex.omni",
+    "screenshots": [
+      "./screenshots/light-apex-1.png",
+      "./screenshots/light-apex-2.png"
+    ]
   },
   {
     "id": "light-vanguard",
@@ -417,7 +440,12 @@
         ]
       }
     ],
-    "downloads": 5
+    "downloads": 5,
+    "package": "com.lightkrusher.vanguard",
+    "screenshots": [
+      "./screenshots/light-vanguard-1.png",
+      "./screenshots/light-vanguard-2.png"
+    ]
   },
   {
     "id": "light-repo",
@@ -546,6 +574,11 @@
         ]
       }
     ],
-    "downloads": 16
+    "downloads": 16,
+    "package": "com.lightkrusher.repo",
+    "screenshots": [
+      "./screenshots/light-repo-1.png",
+      "./screenshots/light-repo-2.png"
+    ]
   }
 ]
