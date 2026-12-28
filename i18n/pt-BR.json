@@ -326,6 +326,23 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.9",
+          "changes": [
+            "Catálogo de módulos ao vivo sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline, pesquisa e guias de categoria",
+            "Estatísticas de download de versões totais e por módulo do GitHub, incluindo APK, ZIP e ativos HTML",
+            "Folha de detalhes do módulo com changelog, galeria de capturas de tela com visualização em tela cheia, informações do dispositivo e selo de compatibilidade",
+            "Downloader com pausa/retomar/cancelar, fila de download e verificação de soma de verificação SHA-256 de streaming",
+            "Detecção de módulo instalado com emblemas de atualização e verificações de compatibilidade de dispositivos (Android, RAM, Shizuku, root)",
+            "Favoritos, pacotes predefinidos (Gaming Starter, Daily e bateria) e classificação (mais recente, mais baixado, nome, tamanho)",
+            "Feed de novidades, histórico de download e compartilhamento via link direto lightrepo://module/<id> e URL do site",
+            "Banner de autoatualização mais verificação de atualização em segundo plano de 12 horas com WorkManager (somente opção Wi-Fi) e notificações do FCM",
+            "Seletor de idioma no aplicativo com 9 localidades: inglês, indonésio, vietnamita, filipino, chinês simplificado, chinês tradicional, português do Brasil, japonês e malaio",
+            "Conteúdo do catálogo traduzido automaticamente sempre que um novo módulo entra no catálogo, com cache offline por idioma",
+            "Ícones de módulos reais carregados do catálogo oficial com substituto automático para crachás",
+            "Interface nativa do Compose Material 3 neon escuro ciano/violeta (sem HTML/WebView)"
+          ]
+        },
+        {
           "version": "v1.0.8",
           "changes": [
             "Catálogo de módulos ao vivo sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline, pesquisa e guias de categoria",
@@ -394,25 +411,6 @@
             "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
             "Downloader no aplicativo com barra de progresso, controles de pausa, retomada e cancelamento; nomes de arquivos estáveis ​​mantêm as atualizações no lugar",
             "Os downloads no aplicativo APK vão diretamente para os ativos de lançamentos do GitHub, portanto, cada download de LIGHT Repo conta nas estatísticas de lançamento; nomes de arquivos locais permanecem estáveis",
-            "Os arquivos APK abrem o instalador do pacote Android automaticamente; módulos não APK (zip/html) são salvos e podem ser abertos no aplicativo",
-            "Novo ícone neon do aplicativo lightning e logotipo de cabeçalho da marca LIGHT",
-            "Links sociais de rodapé com ícones de marca: grupo Telegram, perfil do módulo Magisk, GitHub e site LIGHT",
-            "Notificações push do FCM para novos LIGHT Repo lançamentos (tópico light_repo_updates)",
-            "Interface nativa neon escuro ciano/violeta",
-            "Segue o idioma do dispositivo: indonésio nas localidades do sistema indonésio, inglês em todas as outras localidades"
-          ]
-        },
-        {
-          "version": "v1.0.4",
-          "changes": [
-            "Catálogo de módulos ativos sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline",
-            "Contador total de downloads exibido no topo do catálogo",
-            "Contagens de download por módulo em cada cartão de módulo e folha de detalhes, com base nas estatísticas de ativos do GitHub Releases",
-            "Barra de guias de categoria estilo Magisk acima do catálogo com contagens de módulos ativos (Shizuku, AxManager, Desempenho, Ferramentas, Opcional Root, Catálogo)",
-            "A categoria AxManager está pronta para plug-ins e módulos zip/html AxManager por meio da categoria axmanager em módulos.json",
-            "Pesquise nomes de módulos, tags, versões e descrições",
-            "Folha de detalhes do módulo com descrição, versão, tamanho, data de atualização, requisitos do dispositivo, autor, link de origem e changelog por versão",
-            "Downloader no aplicativo com barra de progresso, controles de pausa, retomada e cancelamento; nomes de arquivos estáveis ​​mantêm as atualizações no lugar",
             "Os arquivos APK abrem o instalador do pacote Android automaticamente; módulos não APK (zip/html) são salvos e podem ser abertos no aplicativo",
             "Novo ícone neon do aplicativo lightning e logotipo de cabeçalho da marca LIGHT",
             "Links sociais de rodapé com ícones de marca: grupo Telegram, perfil do módulo Magisk, GitHub e site LIGHT",

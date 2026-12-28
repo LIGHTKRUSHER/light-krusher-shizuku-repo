@@ -461,7 +461,7 @@
     "categories": [
       "catalog"
     ],
-    "version": "v1.0.8",
+    "version": "v1.0.9",
     "subtitle": "Katalog APK Native",
     "description": "Aplikasi katalog APK native (Kotlin + Jetpack Compose, tanpa HTML/WebView) untuk LIGHT Krusher Shizuku Repo. Buka aplikasi langsung lihat daftar modul, total unduhan di atas, jumlah unduhan tiap modul, cari modul, lihat detail + changelog, lalu unduh dan pasang APK langsung dari aplikasi.",
     "author": "LIGHT Krusher",
@@ -475,6 +475,24 @@
     ],
     "file": "./downloads/LIGHT-REPO.apk",
     "changelog": [
+      {
+        "version": "v1.0.9",
+        "date": "2026-12-28",
+        "changes": [
+          "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache, search, and category tabs",
+          "Total and per-module GitHub Releases download statistics, including APK, ZIP, and HTML assets",
+          "Module detail sheet with changelog, screenshot gallery with fullscreen preview, device info, and compatibility badge",
+          "Downloader with pause/resume/cancel, download queue, and streaming SHA-256 checksum verification",
+          "Installed-module detection with update badges plus device compatibility checks (Android, RAM, Shizuku, root)",
+          "Favorites, preset packs (Gaming Starter, Daily & Battery), and sorting (newest, most downloaded, name, size)",
+          "What's New feed, download history, and share via deep link lightrepo://module/<id> and site URL",
+          "Self-update banner plus 12-hour background update check with WorkManager (Wi-Fi only option) and FCM notifications",
+          "In-app language picker with 9 locales: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, and Malay",
+          "Catalog content translated automatically whenever a new module enters the catalog, with per-language offline cache",
+          "Real module icons loaded from the official catalog with automatic letter-badge fallback",
+          "Native dark neon cyan/violet Compose Material 3 interface (no HTML/WebView)"
+        ]
+      },
       {
         "version": "v1.0.8",
         "date": "2026-12-28",
@@ -548,26 +566,6 @@
           "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
           "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
           "In-app APK downloads go directly to GitHub Releases assets, so every download from LIGHT Repo counts in the release statistics; local filenames stay stable",
-          "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
-          "New neon lightning app icon and header logo from LIGHT branding",
-          "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",
-          "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
-          "Native dark neon cyan/violet interface",
-          "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
-        ]
-      },
-      {
-        "version": "v1.0.4",
-        "date": "2026-12-26",
-        "changes": [
-          "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache",
-          "Total download counter displayed at the top of the catalog",
-          "Per-module download counts on every module card and detail sheet, based on GitHub Releases asset statistics",
-          "Magisk-style category tab bar above the catalog with live module counts (Shizuku, AxManager, Performance, Tools, Optional Root, Catalog)",
-          "AxManager category is ready for zip/html AxManager plugins and modules via the axmanager category in modules.json",
-          "Search across module names, tags, versions, and descriptions",
-          "Module detail sheet with description, version, size, update date, device requirements, author, source link, and per-version changelog",
-          "In-app downloader with progress bar, pause, resume, and cancel controls; stable filenames keep updates in place",
           "APK files open the Android package installer automatically; non-APK modules (zip/html) are saved and can be opened from the app",
           "New neon lightning app icon and header logo from LIGHT branding",
           "Footer social links with brand icons: Telegram group, Magisk Module profile, GitHub, and LIGHT site",

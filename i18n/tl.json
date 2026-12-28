@@ -326,6 +326,23 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.9",
+          "changes": [
+            "Live na module catalog na naka-sync mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache, paghahanap, at mga tab ng kategorya",
+            "Kabuuan at bawat-module GitHub Releases download statistics, kabilang ang APK, ZIP, at HTML asset",
+            "Detalye sheet ng module na may changelog, screenshot gallery na may fullscreen preview, impormasyon ng device, at compatibility badge",
+            "Downloader na may pause/resume/cancel, download queue, at streaming SHA-256 checksum verification",
+            "Pag-detect ng naka-install na module na may mga update na badge at mga pagsusuri sa compatibility ng device (Android, RAM, Shizuku, root)",
+            "Mga paborito, preset na pack (Gaming Starter, Daily at Baterya), at pag-uuri (pinakabago, pinakana-download, pangalan, laki)",
+            "Ano ang Bagong feed, kasaysayan ng pag-download, at ibahagi sa pamamagitan ng malalim na link lightrepo://module/<id> at URL ng site",
+            "Self-update na banner at 12-hour background update check gamit ang WorkManager (Wi-Fi lang na opsyon) at mga notification ng FCM",
+            "In-app na tagapili ng wika na may 9 na lokal: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, at Malay",
+            "Awtomatikong isinasalin ang nilalaman ng Catalog sa tuwing may bagong module na papasok sa catalog, na may per-language na offline na cache",
+            "Mga tunay na icon ng module na na-load mula sa opisyal na catalog na may awtomatikong letter-badge fallback",
+            "Native dark neon cyan/violet Compose Material 3 interface (walang HTML/WebView)"
+          ]
+        },
+        {
           "version": "v1.0.8",
           "changes": [
             "Live na module catalog na naka-sync mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache, paghahanap, at mga tab ng kategorya",
@@ -394,25 +411,6 @@
             "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
             "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
             "Ang mga in-app na APK na pag-download ay direktang pumupunta sa mga asset ng GitHub Releases, kaya ang bawat pag-download mula sa LIGHT Repo ay binibilang sa mga istatistika ng release; mananatiling matatag ang mga lokal na filename",
-            "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
-            "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
-            "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
-            "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
-            "Native dark neon cyan/violet interface",
-            "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
-          ]
-        },
-        {
-          "version": "v1.0.4",
-          "changes": [
-            "Naka-sync ang live na module catalog mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache",
-            "Kabuuang download counter na ipinapakita sa itaas ng catalog",
-            "Ang bawat-module na pag-download ay binibilang sa bawat module card at detalye sheet, batay sa mga istatistika ng asset ng GitHub Releases",
-            "Magisk-style category tab bar sa itaas ng catalog na may mga live na bilang ng module (Shizuku, AxManager, Performance, Tools, Opsyonal Root, Catalog)",
-            "Ang AxManager kategorya ay handa na para sa zip/html AxManager na mga plugin at module sa pamamagitan ng axmanager kategorya sa mga module.json",
-            "Maghanap sa mga pangalan ng module, tag, bersyon, at paglalarawan",
-            "Detalye sheet ng module na may paglalarawan, bersyon, laki, petsa ng pag-update, mga kinakailangan sa device, may-akda, source link, at per-version changelog",
-            "In-app na downloader na may progress bar, i-pause, ipagpatuloy, at kanselahin ang mga kontrol; Ang mga matatag na filename ay nagpapanatili ng mga update sa lugar",
             "Ang APK file ay awtomatikong buksan ang Android package installer; hindi APK na mga module (zip/html) ay nai-save at maaaring mabuksan mula sa app",
             "Bagong neon lightning icon ng app at logo ng header mula sa LIGHT pagba-brand",
             "Mga social link sa footer na may mga icon ng brand: Telegram group, Magisk Module profile, GitHub, at LIGHT site",
