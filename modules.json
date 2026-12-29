@@ -263,12 +263,12 @@
       "tools",
       "root"
     ],
-    "version": "v1.1.0",
+    "version": "v1.2.0",
     "subtitle": "Command Center & Workbench",
     "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, dan Shizuku/Root Workbench. Ada Optic Studio, sensor presisi, Field Utilities, telemetri sistem, dan Security Center dengan kunci biometrik.",
     "author": "LIGHT Krusher",
-    "size": "24.0 MB",
-    "updated": "2026-12-16",
+    "size": "24.5 MB",
+    "updated": "2026-12-29",
     "requires": "Android 8+ · Shizuku / Root opsional",
     "tags": [
       "Tools",
@@ -277,6 +277,25 @@
     ],
     "file": "./downloads/LIGHT-Multitool.apk",
     "changelog": [
+      {
+        "version": "v1.2.0",
+        "date": "2026-12-29",
+        "changes": [
+          "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
+          "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+          "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
+          "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
+          "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notif icons",
+          "ci: jangan publish ulang aset rilis yang sudah ada (cegah reset counter unduhan)",
+          "ci: trigger update katalog LIGHT Repo otomatis tiap rilis",
+          "ci(telegram): add DRY_RUN preview, fit full highlight bullets in caption",
+          "ci(telegram): manual announce workflow, auto post off by default (TELEGRAM_AUTO), dedupe marker",
+          "Package: com.lightkrusher.vanguard",
+          "Version: v1.2.0",
+          "Signature: APK Signature Scheme v1 + v2 + v3",
+          "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+        ]
+      },
       {
         "version": "v1.1.0",
         "date": "2026-12-16",
