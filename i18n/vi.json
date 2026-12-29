@@ -403,6 +403,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.11",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với các tab danh mục, tìm kiếm và bộ nhớ đệm ngoại tuyến",
+            "Tổng số và mỗi mô-đun GitHub Công bố số liệu thống kê tải xuống, bao gồm APK, ZIP và nội dung HTML",
+            "Bảng chi tiết mô-đun với nhật ký thay đổi, thư viện ảnh chụp màn hình với bản xem trước toàn màn hình, thông tin thiết bị và huy hiệu tương thích",
+            "Trình tải xuống có tính năng tạm dừng/tiếp tục/hủy, xếp hàng tải xuống và phát trực tuyến xác minh tổng kiểm tra SHA-256",
+            "Phát hiện mô-đun đã cài đặt với huy hiệu cập nhật cộng với kiểm tra khả năng tương thích của thiết bị (Android, RAM, Shizuku, root)",
+            "Mục yêu thích, gói cài sẵn (Gaming Starter, Daily & Pin) và sắp xếp (mới nhất, được tải xuống nhiều nhất, tên, kích thước)",
+            "Có gì mới Nguồn cấp dữ liệu mới, lịch sử tải xuống và chia sẻ qua liên kết sâu lightrepo://module/<id> và URL trang web",
+            "Biểu ngữ tự cập nhật cộng với kiểm tra cập nhật nền trong 12 giờ với WorkManager (tùy chọn chỉ Wi-Fi) và thông báo FCM hiển thị biểu tượng ứng dụng thực",
+            "Thông báo đẩy FCM trên mỗi mô-đun (tiếng Anh) với tên/phiên bản mô-đun, biểu tượng mô-đun thực, hành động \"Tải xuống ngay\" (bắt đầu tải xuống) và \"Xem chi tiết\", cùng với nút chuyển đổi Cài đặt",
+            "Bộ chọn ngôn ngữ trong ứng dụng với 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
+            "Nội dung danh mục được dịch tự động bất cứ khi nào có mô-đun mới vào danh mục, với bộ nhớ đệm ngoại tuyến cho mỗi ngôn ngữ",
+            "Các biểu tượng mô-đun thực được tải từ danh mục chính thức với tính năng dự phòng huy hiệu chữ cái tự động",
+            "Giao diện Compose Material 3 màu lục lam/tím neon đậm gốc (không có HTML/WebView)"
+          ]
+        },
+        {
           "version": "v1.0.10",
           "changes": [
             "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với các tab danh mục, tìm kiếm và bộ nhớ đệm ngoại tuyến",
@@ -471,26 +489,6 @@
             "Giao diện màu lục lam/tím neon đậm nguyên bản",
             "Bản địa hóa giao diện người dùng đầy đủ bằng 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
             "Nội dung danh mục (phụ đề, mô tả, yêu cầu, thẻ và nhật ký thay đổi) được dịch tự động bất cứ khi nào plugin APK hoặc AxManager mới vào danh mục, với bộ đệm ngoại tuyến cho ngôn ngữ đang hoạt động"
-          ]
-        },
-        {
-          "version": "v1.0.6",
-          "changes": [
-            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với bộ nhớ đệm ngoại tuyến",
-            "Tổng số lượt tải xuống được hiển thị ở đầu danh mục",
-            "Số lần tải xuống trên mỗi mô-đun trên mỗi thẻ mô-đun và bảng chi tiết, dựa trên số liệu thống kê tài sản của GitHub phát hành cho APK, ZIP và nội dung HTML",
-            "Thanh tab danh mục kiểu Magisk phía trên danh mục với số lượng mô-đun trực tiếp (Shizuku, AxManager, Hiệu suất, Công cụ, Tùy chọn Root, Danh mục)",
-            "Danh mục AxManager đã sẵn sàng cho zip/html AxManager plugin và mô-đun thông qua danh mục axmanager trong mô-đun.json",
-            "Tìm kiếm trên tên mô-đun, thẻ, phiên bản và mô tả",
-            "Bảng chi tiết mô-đun với mô tả, phiên bản, kích thước, ngày cập nhật, yêu cầu thiết bị, tác giả, liên kết nguồn và nhật ký thay đổi trên mỗi phiên bản",
-            "Trình tải xuống trong ứng dụng với các điều khiển thanh tiến trình, tạm dừng, tiếp tục và hủy; tên tập tin ổn định giữ cập nhật tại chỗ",
-            "Các lượt tải xuống trong ứng dụng APK và plugin ZIP sẽ chuyển trực tiếp đến nội dung GitHub Releases, vì vậy mọi lượt tải xuống từ LIGHT Repo đều được tính vào số liệu thống kê phát hành; tên tập tin địa phương vẫn ổn định",
-            "Các tệp APK sẽ tự động mở trình cài đặt gói Android; mô-đun không phải APK (zip/html) được lưu và có thể mở từ ứng dụng",
-            "Biểu tượng ứng dụng neon lightning và logo tiêu đề mới từ thương hiệu LIGHT",
-            "Liên kết xã hội ở chân trang với các biểu tượng thương hiệu: nhóm Telegram, Magisk Hồ sơ mô-đun, GitHub và trang web LIGHT",
-            "Thông báo đẩy FCM về bản phát hành LIGHT Repo mới (chủ đề light_repo_updates)",
-            "Giao diện màu lục lam/tím neon đậm nguyên bản",
-            "Tuân theo ngôn ngữ của thiết bị: Tiếng Indonesia trên các ngôn ngữ hệ thống của Indonesia, tiếng Anh trên tất cả các ngôn ngữ khác"
           ]
         }
       ]
