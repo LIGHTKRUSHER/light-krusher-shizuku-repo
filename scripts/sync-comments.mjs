@@ -12,6 +12,29 @@ const MAX_PER_MODULE = 100;
 const MAX_COMMENTS = 500;
 const NTFY_BASE = process.env.NTFY_BASE || 'https://ntfy.sh';
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function fetchTopic(topic) {
+  const url = `${NTFY_BASE}/${encodeURIComponent(topic)}/json?poll=1&since=all`;
+  const maxAttempts = 4;
+  let lastError = null;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      if (res.ok) return await res.text();
+      const retryable = res.status === 429 || res.status >= 500;
+      lastError = new Error(`HTTP ${res.status}`);
+      if (!retryable || attempt === maxAttempts) throw lastError;
+    } catch (err) {
+      lastError = err;
+      if (attempt === maxAttempts) throw err;
+    }
+    const delay = 1500 * 2 ** (attempt - 1) + Math.floor(Math.random() * 500);
+    await sleep(delay);
+  }
+  throw lastError || new Error('fetch gagal');
+}
+
 function cleanText(value, maxLen) {
   return String(value ?? '')
     .replace(/[\u0000-\u001F\u007F]+/g, ' ')
@@ -49,16 +72,10 @@ for (const [moduleId, topic] of Object.entries(config.topics)) {
   }
   let text = '';
   try {
-    const res = await fetch(`${NTFY_BASE}/${encodeURIComponent(topic)}/json?poll=1&since=all`, {
-      signal: AbortSignal.timeout(15000),
-    });
-    if (!res.ok) {
-      console.log(`lewati ${moduleId}: HTTP ${res.status}`);
-      continue;
-    }
-    text = await res.text();
+    text = await fetchTopic(topic);
   } catch (err) {
-    console.log(`lewati ${moduleId}: ${err?.message || err}`);
+    const cause = err?.cause?.code || err?.code || '';
+    console.log(`lewati ${moduleId}: ${err?.message || err}${cause ? ` (${cause})` : ''}`);
     continue;
   }
   let changedForModule = false;
