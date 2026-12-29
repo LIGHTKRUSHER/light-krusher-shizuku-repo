@@ -1752,6 +1752,7 @@
   "v4|zh-TW|728298d3dbf4fb2c355b2f052c982ba87532447e": "Daily",
   "v4|zh-TW|729205a5d19e21ce707ea74fb73e13005d6dfb31": "覆蓋 2.0：僅顯示已檢查的遊戲內部，真實 FPS + temp + CPU（可切換），4 個角落位置，會話 report。",
   "v4|zh-TW|732125d42d8f211389eb72ef664dcb8addd346fb": "首次發布 LIGHT Pulse：插件 AxManager 混合 Root/Non-Root",
+  "v4|zh-TW|742f8c5091f4c861ee33a760112c05cef87261cd": "每個模組的 FCM 推播通知（英文），包含模組名稱/版本、真實模組圖示、「立即下載」（開始下載）和「查看詳細資訊」操作，以及設定切換",
   "v4|zh-TW|74dcbaaad0debdcad17957fd752b30ae51880408": "微調滑桿：動畫比例 0.25-1.0x、閾值 Thermal Guard、充電溫度、間隔 Auto Profile",
   "v4|zh-TW|75a0fa932d93b3a1c0768cf2b29cdfdb5ed4b075": "修正了 AxManager 中的引擎錯誤：ksu.moduleInfo() 的 moduleDir 是 {path:...} 對象，現在提取到 cwd 的字串絕對路徑中",
   "v4|zh-TW|75e2b2b29e9aa61a3abc0d88baa9877f364f2e7f": "優化儀表板 non-root、HUD 和生態系統 LIGHT 的 24 個工具，具有 VANTA 的深霓虹紫色外觀。包含 9 組 194 項功能、設定編輯器、手動調諧，並支援 9 種語言。",

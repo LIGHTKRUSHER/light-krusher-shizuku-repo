@@ -413,7 +413,7 @@
             "收藏夾、預設套件（Gaming Starter、Daily 和電池）和排序（最新、下載最多、名稱、大小）",
             "新增功能、下載歷史記錄，並透過深層連結 lightrepo://module/<id> 和網站 URL 分享",
             "自我更新橫幅加上 WorkManager 的 12 小時後台更新檢查（Wi-Fi 唯一選項）和顯示真實應用程式圖示的 FCM 通知",
-            "Per-module FCM push notifications (English) with module name/version, real module icon, \"Download now\" (starts download) and \"View details\" actions, plus a Settings toggle",
+            "每個模組的 FCM 推播通知（英文），包含模組名稱/版本、真實模組圖示、「立即下載」（開始下載）和「查看詳細資訊」操作，以及設定切換",
             "應用內語言選擇器具有 9 種語言環境：英語、印尼語、越南語、菲律賓語、簡體中文、繁體中文、巴西葡萄牙語、日語和馬來語",
             "每當新模組進入目錄時，目錄內容就會自動翻譯，並具有每種語言的離線緩存",
             "從官方目錄加載的真實模組圖標，帶有自動字母徽章回退",
