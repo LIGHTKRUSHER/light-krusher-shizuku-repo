@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.0",
+          "changes": [
+            "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF ​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
+            "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
+            "release: rebrand to LIGHT Debloat v1.3.0 (repo, app label 9 locales, APK, docs)",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notification icons",
+            "ci: do not republish existing release assets (prevent download counter reset)",
+            "ci: trigger automatic catalog update LIGHT Repo every release",
+            "ci(telegram): add DRY_RUN preview, fit full heightlight bullets in caption",
+            "Package: com.lightkrusher.vanguard",
+            "Version: v1.3.0",
+            "Signature: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
           "version": "v1.2.0",
           "changes": [
             "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
