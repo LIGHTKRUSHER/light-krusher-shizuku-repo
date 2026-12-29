@@ -16,6 +16,8 @@ const TOKEN = process.env.GITHUB_TOKEN || '';
 const DRY_RUN = process.argv.includes('--dry-run');
 const ROOT = process.cwd();
 const MODULES_PATH = path.join(ROOT, 'modules.json');
+const CHANGED_MODULES_FILE = process.env.CHANGED_MODULES_FILE || '';
+const CHANGED_MODULES = [];
 
 const baseHeaders = {
   Accept: 'application/vnd.github+json',
@@ -97,6 +99,12 @@ function relativeFile(mod) {
   return String(mod.file || '').replace(/^\.\//, '');
 }
 
+function absoluteIconUrl(icon) {
+  const value = String(icon || '').trim().replace(/^\.?\//, '');
+  if (!value) return '';
+  return `https://lightkrusher.github.io/light-krusher-shizuku-repo/${value}`;
+}
+
 async function updateModule(mod) {
   const res = await request(`${API}/repos/${mod.source}/releases/latest`);
   const release = await res.json();
@@ -154,11 +162,21 @@ async function updateModule(mod) {
     mod.changelog.unshift({ version, date: updated, changes });
     mod.changelog = mod.changelog.slice(0, 5);
   }
+  CHANGED_MODULES.push({
+    id: mod.id,
+    name: mod.name,
+    version,
+    icon: absoluteIconUrl(mod.icon),
+    note: changes[0] || '',
+  });
   return true;
 }
 
 async function main() {
   if (DRY_RUN) console.log('Mode dry-run: file tidak diubah.\n');
+  if (CHANGED_MODULES_FILE && !DRY_RUN) {
+    try { await writeFile(CHANGED_MODULES_FILE, '[]\n'); } catch {}
+  }
 
   const modules = JSON.parse(await readFile(MODULES_PATH, 'utf8'));
   const targets = modules.filter((mod) => mod.source);
@@ -180,6 +198,10 @@ async function main() {
   if (changed && !DRY_RUN) {
     await writeFile(MODULES_PATH, `${JSON.stringify(modules, null, 2)}\n`);
     console.log('\nmodules.json diperbarui.');
+    if (CHANGED_MODULES_FILE) {
+      await writeFile(CHANGED_MODULES_FILE, `${JSON.stringify(CHANGED_MODULES, null, 2)}\n`);
+      console.log(`Daftar modul berubah ditulis ke ${CHANGED_MODULES_FILE} (${CHANGED_MODULES.length} modul).`);
+    }
   } else if (!changed) {
     console.log('\nTidak ada update.');
   }

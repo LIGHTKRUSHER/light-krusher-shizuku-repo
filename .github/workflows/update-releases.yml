@@ -30,6 +30,7 @@ jobs:
       - name: Cek rilis terbaru & perbarui katalog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANGED_MODULES_FILE: ${{ runner.temp }}/changed-modules.json
         run: node scripts/update-releases.mjs
 
       - name: Terjemahkan katalog otomatis (8 bahasa)
@@ -47,3 +48,10 @@ jobs:
           git add -A
           git commit -m "chore: auto-update APK & katalog dari rilis GitHub"
           git push origin HEAD:main
+
+      - name: Kirim notifikasi FCM per modul
+        continue-on-error: true
+        env:
+          CHANGED_MODULES_FILE: ${{ runner.temp }}/changed-modules.json
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node scripts/send-module-fcm.mjs
