@@ -1,0 +1,46 @@
+name: Sinkronkan komentar modul
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-comments
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ambil komentar baru dari ntfy
+        run: node scripts/sync-comments.mjs
+
+      - name: Commit & push komentar baru
+        run: |
+          if [ -z "$(git status --porcelain -- comments.json)" ]; then
+            echo "Tidak ada komentar baru."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add comments.json
+          git commit -m "chore: sinkronkan komentar modul"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

@@ -6,6 +6,8 @@ on:
     branches:
       - catalog-trigger
       - main
+    paths-ignore:
+      - comments.json
   schedule:
     # Tiap hari 03:00 UTC (10:00 WIB)
     - cron: '0 3 * * *'

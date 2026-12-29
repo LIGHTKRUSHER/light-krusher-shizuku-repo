@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "topics": {
+    "light-pulse": "lrcomments_light-pulse_2bdff38c5c7c",
+    "light-flow": "lrcomments_light-flow_c2e07e05992b",
+    "light-zenith": "lrcomments_light-zenith_057772cd45e5",
+    "light-debloat": "lrcomments_light-debloat_5e86f3beb6d4",
+    "light-apex": "lrcomments_light-apex_92bd239edb9b",
+    "light-vanguard": "lrcomments_light-vanguard_05b66a94435e",
+    "light-repo": "lrcomments_light-repo_8538baefab4b"
+  },
+  "comments": {
+    "light-pulse": [],
+    "light-flow": [],
+    "light-zenith": [],
+    "light-debloat": [],
+    "light-apex": [],
+    "light-vanguard": [],
+    "light-repo": []
+  }
+}
