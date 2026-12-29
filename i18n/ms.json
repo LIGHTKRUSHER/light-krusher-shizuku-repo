@@ -403,6 +403,25 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.12",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
+            "Jumlah dan setiap modul GitHub Keluaran statistik muat turun, termasuk APK, ZIP dan aset HTML",
+            "Helaian butiran modul dengan log perubahan, galeri tangkapan skrin dengan pratonton skrin penuh, maklumat peranti dan lencana keserasian",
+            "Pemuat turun dengan jeda/sambung semula/batal, muat turun baris gilir dan penstriman pengesahan semak SHA-256",
+            "Pengesanan modul terpasang dengan lencana kemas kini serta semakan keserasian peranti (Android, RAM, Shizuku, root)",
+            "Kegemaran, pek pratetap (Gaming Pemula, Daily & Bateri) dan pengisihan (terbaru, paling banyak dimuat turun, nama, saiz)",
+            "Suapan Apa yang Baharu, muat turun sejarah dan kongsi melalui pautan dalam lightrepo://module/<id> dan URL tapak",
+            "Sepanduk kemas kini sendiri serta semakan kemas kini latar belakang 12 jam dengan WorkManager (pilihan Wi-Fi sahaja) dan pemberitahuan FCM yang menunjukkan ikon apl sebenar",
+            "Pemberitahuan tolak FCM setiap modul (Bahasa Inggeris) dengan nama/versi modul, ikon modul sebenar, tindakan \"Muat turun sekarang\" (mulakan muat turun) dan \"Lihat butiran\", serta togol Tetapan",
+            "Komen setiap modul dengan Tunjukkan/Sembunyikan bahagian boleh lipat, nama panggilan + borang ulasan, penghantaran ntfy langsung dan pengarkiban automatik ke katalog tapak",
+            "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
+            "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
+            "Ikon modul sebenar dimuatkan daripada katalog rasmi dengan sandaran lencana huruf automatik",
+            "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
+          ]
+        },
+        {
           "version": "v1.0.11",
           "changes": [
             "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
@@ -468,27 +487,6 @@
             "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
             "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
             "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
-          ]
-        },
-        {
-          "version": "v1.0.7",
-          "changes": [
-            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian",
-            "Jumlah kaunter muat turun dipaparkan di bahagian atas katalog",
-            "Muat turun setiap modul dikira pada setiap kad modul dan helaian butiran, berdasarkan statistik aset Keluaran GitHub untuk APK, ZIP dan aset HTML",
-            "Bar tab kategori gaya Magisk di atas katalog dengan kiraan modul langsung (Shizuku, AxManager, Prestasi, Alat, Pilihan Root, Katalog)",
-            "AxManager kategori sedia untuk zip/html AxManager pemalam dan modul melalui kategori axmanager dalam modul.json",
-            "Cari merentasi nama modul, teg, versi dan perihalan",
-            "Helaian butiran modul dengan penerangan, versi, saiz, tarikh kemas kini, keperluan peranti, pengarang, pautan sumber dan log perubahan setiap versi",
-            "Pemuat turun dalam apl dengan bar kemajuan, jeda, sambung semula dan kawalan batal; nama fail yang stabil menyimpan kemas kini di tempatnya",
-            "Muat turun dalam apl APK dan pemalam ZIP pergi terus ke aset Keluaran GitHub, jadi setiap muat turun daripada LIGHT Repo dikira dalam statistik keluaran; nama fail tempatan kekal stabil",
-            "Fail APK membuka pemasang pakej Android secara automatik; modul bukan APK (zip/html) disimpan dan boleh dibuka daripada apl",
-            "Ikon apl lightning neon baharu dan logo pengepala daripada penjenamaan LIGHT.",
-            "Pautan sosial pengaki dengan ikon jenama: Kumpulan Telegram, Magisk Profil modul, GitHub dan tapak LIGHT",
-            "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
-            "Antara muka neon gelap asli cyan/ungu",
-            "Penyetempatan UI penuh dalam 9 bahasa: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
-            "Kandungan katalog (sari kata, penerangan, keperluan, teg dan log perubahan) diterjemahkan secara automatik apabila pemalam APK atau AxManager baharu memasuki katalog, dengan cache luar talian untuk bahasa aktif"
           ]
         }
       ]
