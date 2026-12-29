@@ -184,6 +184,72 @@
         }
       ]
     },
+    "light-debloat": {
+      "subtitle": "Debloater seguro e gerenciador de aplicativos",
+      "description": "Debloater seguro Android baseado em Shizuku/Root com rótulos de risco UAD-ng, ícones de aplicativos nativos, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico e restauração de tudo, desabilitação de fallback de OEM e verificação de integridade. Still complete with Command Center, Optic Studio, precision sensors, Offline Privacy Vault, and Workbench.",
+      "requires": "Android 8+ · Shizuku / Root opcional",
+      "tags": [
+        "Debloater",
+        "Shizuku",
+        "Ferramentas"
+      ],
+      "changelog": [
+        {
+          "version": "v1.3.0",
+          "changes": [
+            "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
+            "Daily & Campo: Estúdio Óptico (Tocha, Strobe, SOS/Morse, Softbox de Tela), Sensores de Precisão + Medidor de dB de Som Ambiente + Cronômetro de Intervalo, Utilitários de Campo (Régua, Gerador de Tom, Conversor) e Cofre de Privacidade Offline (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistema e laboratório: bateria ao vivo/RAM/telemetria de exibição, testador de uniformidade OLED, CPU relógios de cluster, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (sintonizador de animação, ajuste de cache, logcat/dumpsys, gerenciador de aplicativos, CPU governador e ações de energia) e Debloater e App Manager (ícones de aplicativos reais, rótulos de risco UAD, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico, restauração de tudo, fallback de desativação de OEM, verificação de integridade).",
+            "Central de segurança: 3 modos de tema (OLED preto, Obsidian, Light), bloqueio biométrico/PIN, máscara de privacidade de demonstração, proteção de captura de tela FLAG_SECURE e APK + verificação de certificado de assinatura SHA-256.",
+            "lançamento: mudança de marca para LIGHT Debloat v1.3.0 (repo, rótulo do aplicativo 9 localidades, APK, documentos)",
+            "talento: LIGHT Debloater & App Manager (v1.2.0) - riscos UAD, predefinições seguras, restauração, 9 localidades, áudio inicial, ícones de notificação reais",
+            "ci: não republicar ativos de lançamento existentes (evitar a redefinição do contador de downloads)",
+            "ci: aciona a atualização automática do catálogo LIGHT Repo a cada versão",
+            "ci(telegram): adiciona visualização DRY_RUN, ajusta marcadores de altura totallight na legenda",
+            "Pacote: com.lightkrusher.vanguard",
+            "Versão: v1.3.0",
+            "Assinatura: APK Esquema de Assinatura v1 + v2 + v3",
+            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
+          "version": "v1.2.0",
+          "changes": [
+            "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
+            "Daily & Campo: Estúdio Óptico (Tocha, Strobe, SOS/Morse, Softbox de Tela), Sensores de Precisão + Medidor de dB de Som Ambiente + Cronômetro de Intervalo, Utilitários de Campo (Régua, Gerador de Tom, Conversor) e Cofre de Privacidade Offline (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistema e laboratório: bateria ao vivo/RAM/telemetria de exibição, testador de uniformidade OLED, CPU relógios de cluster, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (sintonizador de animação, ajuste de cache, logcat/dumpsys, gerenciador de aplicativos, CPU governador e ações de energia) e Debloater e App Manager (ícones de aplicativos reais, rótulos de risco UAD, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico, restauração de tudo, fallback de desativação de OEM, verificação de integridade).",
+            "Central de segurança: 3 modos de tema (OLED preto, Obsidian, Light), bloqueio biométrico/PIN, máscara de privacidade de demonstração, proteção de captura de tela FLAG_SECURE e APK + verificação de certificado de assinatura SHA-256.",
+            "talento: LIGHT Debloater & App Manager (v1.2.0) - riscos UAD, predefinições seguras, restauração, 9 localidades, áudio inicial, ícones de notificação reais",
+            "ci: não republicar ativos de lançamento existentes (evitar a redefinição do contador de downloads)",
+            "ci: aciona a atualização automática do catálogo LIGHT Repo a cada versão",
+            "ci(telegram): adiciona visualização DRY_RUN, ajusta marcadores de altura totallight na legenda",
+            "ci(telegram): fluxo de trabalho de anúncio manual, postagem automática por padrão (TELEGRAM_AUTO), marcador de desduplicação",
+            "Pacote: com.lightkrusher.vanguard",
+            "Versão: v1.2.0",
+            "Assinatura: APK Esquema de Assinatura v1 + v2 + v3",
+            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Command Center: barra de status SoC ao vivo, pesquisa instantânea de ferramentas, privilégios de ponte Padrão/Shizuku/Root, executor predefinido com Dry-Run",
+            "Field & Daily: Estúdio Óptico, Sensores de Precisão + Medidor de dB de Som Ambiente, Utilitários de Campo, Cofre de Privacidade Offline",
+            "Sistema e laboratório: telemetria de bateria/RAM/display, testador de uniformidade OLED, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+            "Central de segurança: 3 modos de tema, bloqueio biométrico/PIN, máscara de privacidade de demonstração, FLAG_SECURE, verificação SHA-256 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Estúdio: brilho da tocha, estroboscópio, SOS, Morse e preenchimento de tela light",
+            "Sensores de precisão: Luxímetro, nível de bolha de 3 eixos, bússola",
+            "Utilitários de campo: régua de tela, gerador de tons de 20 Hz a 18 kHz, conversor de unidades",
+            "Integração de Shizuku API, biometria e atualizações automáticas de alertas"
+          ]
+        }
+      ]
+    },
     "light-apex": {
       "subtitle": "Sintonizador APEX",
       "description": "Kit de ferramentas de ajuste de desempenho e jogo com 60 funções do sintonizador APEX: modo de jogo, driver e sobreposição, energia e política, SF/HWUI/EGL e ROOT GPU adereços. 50 funções non-root passagem Shizuku, 10 adereços GPU root bloqueados automaticamente no dispositivo non-root.",
@@ -407,72 +473,6 @@
             "Notificações push do FCM para novos LIGHT Repo lançamentos (tópico light_repo_updates)",
             "Interface nativa neon escuro ciano/violeta",
             "Segue o idioma do dispositivo: indonésio nas localidades do sistema indonésio, inglês em todas as outras localidades"
-          ]
-        }
-      ]
-    },
-    "light-debloat": {
-      "subtitle": "Centro de Comando e Bancada de Trabalho",
-      "description": "Centro de comando completo Android, multiferramenta de sensor, cofre de privacidade offline e bancada de trabalho Shizuku/Root. Possui Optic Studio, sensores de precisão, Field Utilities, sistema de telemetria e Central de Segurança com fechadura biométrica.",
-      "requires": "Android 8+ · Shizuku / Root opcional",
-      "tags": [
-        "Ferramentas",
-        "Censura",
-        "Cofre de privacidade"
-      ],
-      "changelog": [
-        {
-          "version": "v1.3.0",
-          "changes": [
-            "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
-            "Daily & Campo: Estúdio Óptico (Tocha, Strobe, SOS/Morse, Softbox de Tela), Sensores de Precisão + Medidor de dB de Som Ambiente + Cronômetro de Intervalo, Utilitários de Campo (Régua, Gerador de Tom, Conversor) e Cofre de Privacidade Offline (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "Sistema e laboratório: bateria ao vivo/RAM/telemetria de exibição, testador de uniformidade OLED, CPU relógios de cluster, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (sintonizador de animação, ajuste de cache, logcat/dumpsys, gerenciador de aplicativos, CPU governador e ações de energia) e Debloater e App Manager (ícones de aplicativos reais, rótulos de risco UAD, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico, restauração de tudo, fallback de desativação de OEM, verificação de integridade).",
-            "Central de segurança: 3 modos de tema (OLED preto, Obsidian, Light), bloqueio biométrico/PIN, máscara de privacidade de demonstração, proteção de captura de tela FLAG_SECURE e APK + verificação de certificado de assinatura SHA-256.",
-            "lançamento: mudança de marca para LIGHT Debloat v1.3.0 (repo, rótulo do aplicativo 9 localidades, APK, documentos)",
-            "talento: LIGHT Debloater & App Manager (v1.2.0) - riscos UAD, predefinições seguras, restauração, 9 localidades, áudio inicial, ícones de notificação reais",
-            "ci: não republicar ativos de lançamento existentes (evitar a redefinição do contador de downloads)",
-            "ci: aciona a atualização automática do catálogo LIGHT Repo a cada versão",
-            "ci(telegram): adiciona visualização DRY_RUN, ajusta marcadores de altura totallight na legenda",
-            "Pacote: com.lightkrusher.vanguard",
-            "Versão: v1.3.0",
-            "Assinatura: APK Esquema de Assinatura v1 + v2 + v3",
-            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
-          ]
-        },
-        {
-          "version": "v1.2.0",
-          "changes": [
-            "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
-            "Daily & Campo: Estúdio Óptico (Tocha, Strobe, SOS/Morse, Softbox de Tela), Sensores de Precisão + Medidor de dB de Som Ambiente + Cronômetro de Intervalo, Utilitários de Campo (Régua, Gerador de Tom, Conversor) e Cofre de Privacidade Offline (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "Sistema e laboratório: bateria ao vivo/RAM/telemetria de exibição, testador de uniformidade OLED, CPU relógios de cluster, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (sintonizador de animação, ajuste de cache, logcat/dumpsys, gerenciador de aplicativos, CPU governador e ações de energia) e Debloater e App Manager (ícones de aplicativos reais, rótulos de risco UAD, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico, restauração de tudo, fallback de desativação de OEM, verificação de integridade).",
-            "Central de segurança: 3 modos de tema (OLED preto, Obsidian, Light), bloqueio biométrico/PIN, máscara de privacidade de demonstração, proteção de captura de tela FLAG_SECURE e APK + verificação de certificado de assinatura SHA-256.",
-            "talento: LIGHT Debloater & App Manager (v1.2.0) - riscos UAD, predefinições seguras, restauração, 9 localidades, áudio inicial, ícones de notificação reais",
-            "ci: não republicar ativos de lançamento existentes (evitar a redefinição do contador de downloads)",
-            "ci: aciona a atualização automática do catálogo LIGHT Repo a cada versão",
-            "ci(telegram): adiciona visualização DRY_RUN, ajusta marcadores de altura totallight na legenda",
-            "ci(telegram): fluxo de trabalho de anúncio manual, postagem automática por padrão (TELEGRAM_AUTO), marcador de desduplicação",
-            "Pacote: com.lightkrusher.vanguard",
-            "Versão: v1.2.0",
-            "Assinatura: APK Esquema de Assinatura v1 + v2 + v3",
-            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
-          ]
-        },
-        {
-          "version": "v1.1.0",
-          "changes": [
-            "Command Center: barra de status SoC ao vivo, pesquisa instantânea de ferramentas, privilégios de ponte Padrão/Shizuku/Root, executor predefinido com Dry-Run",
-            "Field & Daily: Estúdio Óptico, Sensores de Precisão + Medidor de dB de Som Ambiente, Utilitários de Campo, Cofre de Privacidade Offline",
-            "Sistema e laboratório: telemetria de bateria/RAM/display, testador de uniformidade OLED, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
-            "Central de segurança: 3 modos de tema, bloqueio biométrico/PIN, máscara de privacidade de demonstração, FLAG_SECURE, verificação SHA-256 APK"
-          ]
-        },
-        {
-          "version": "v1.0.0",
-          "changes": [
-            "Light Estúdio: brilho da tocha, estroboscópio, SOS, Morse e preenchimento de tela light",
-            "Sensores de precisão: Luxímetro, nível de bolha de 3 eixos, bússola",
-            "Utilitários de campo: régua de tela, gerador de tons de 20 Hz a 18 kHz, conversor de unidades",
-            "Integração de Shizuku API, biometria e atualizações automáticas de alertas"
           ]
         }
       ]
