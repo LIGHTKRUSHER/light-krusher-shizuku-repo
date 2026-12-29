@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.1",
+          "changes": [
+            "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), at Offline Privacy Vault (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System at Lab: Live na Baterya/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clock, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor at power actions, at Debloater na icon ng proteksyon sa panganib na App), at Debloater na icon ng proteksyon sa peligro at mga app ng kapangyarihan. mga ligtas na preset, pag-export/pag-import, kasaysayan, pagpapanumbalik-lahat, OEM disable fallback, pagsusuri sa kalusugan).",
+            "Security Center: 3 theme mode (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, at APK + Signing Certificate SHA-256 verification.",
+            "ayusin: Binubuksan ng button ng Wireless Debugging ang screen ng pagpapares nang direkta + pagpares ng tala at pahintulot ng mDNS (v1.3.1)",
+            "release: rebrand sa LIGHT Debloat v1.3.0 (repo, app label 9 locale, APK, docs)",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — Mga panganib sa UAD, mga ligtas na preset, pag-restore, 9 na lokal, splash audio, mga icon ng totoong notification",
+            "ci: huwag muling i-publish ang mga kasalukuyang asset ng release (pigilan ang pag-download ng counter reset)",
+            "ci: trigger ang awtomatikong pag-update ng catalog LIGHT Repo bawat release",
+            "Package: com.lightkrusher.vanguard",
+            "Bersyon: v1.3.1",
+            "Lagda: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+          ]
+        },
+        {
           "version": "v1.3.0",
           "changes": [
             "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",

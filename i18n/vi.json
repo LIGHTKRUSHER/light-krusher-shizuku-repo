@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.1",
+          "changes": [
+            "Trung tâm chỉ huy: Thanh trạng thái SoC/thiết bị trực tiếp, tìm kiếm công cụ tức thì, bảng cầu nối đặc quyền (Tiêu chuẩn / Shizuku / Root), chip nhanh, các trình chạy cài sẵn với bản xem trước Dry-Run và Mục yêu thích được ghim có thể chỉnh sửa.",
+            "Daily & Trường: Studio quang học (Đèn pin, Nhấp nháy, SOS/Morse, Hộp mềm màn hình), Cảm biến chính xác + Máy đo dB âm thanh xung quanh + Đồng hồ bấm giờ khoảng thời gian, Tiện ích hiện trường (Thước, Bộ tạo giai điệu, Bộ chuyển đổi) và Vault bảo mật ngoại tuyến (Bộ lọc đa phương tiện EXIF ​​​​, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Hệ thống & Phòng thí nghiệm: Pin trực tiếp/RAM/Đo từ xa màn hình, Bộ kiểm tra tính đồng nhất OLED, đồng hồ cụm CPU, TCP Ping Lab, Trình kiểm tra quyền ứng dụng, Shizuku / Root Workbench (bộ điều chỉnh hoạt ảnh, cắt bộ nhớ đệm, logcat/dumpsys, trình quản lý ứng dụng, CPU bộ điều chỉnh & tác vụ nguồn) và Debloater & App Manager (biểu tượng ứng dụng thực, nhãn rủi ro UAD, bảo vệ gói quan trọng, cài đặt trước an toàn, xuất/nhập, lịch sử, khôi phục tất cả, OEM vô hiệu hóa dự phòng, kiểm tra tình trạng).",
+            "Trung tâm bảo mật: 3 chế độ chủ đề (OLED Black, Obsidian, Light), khóa sinh trắc học/PIN, Mặt nạ bảo mật demo, bảo vệ ảnh chụp màn hình FLAG_SECURE và APK + Chứng chỉ ký xác minh SHA-256.",
+            "sửa lỗi: Nút Gỡ lỗi không dây mở trực tiếp màn hình ghép nối + ghi chú ghép nối & quyền mDNS (v1.3.1)",
+            "phát hành: đổi thương hiệu thành LIGHT Debloat v1.3.0 (repo, nhãn ứng dụng 9 ngôn ngữ, APK, tài liệu)",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — Rủi ro UAD, cài đặt trước an toàn, khôi phục, 9 ngôn ngữ, âm thanh giật gân, biểu tượng thông báo thực",
+            "ci: không xuất bản lại nội dung phát hành hiện có (ngăn chặn việc đặt lại bộ đếm tải xuống)",
+            "ci: kích hoạt cập nhật danh mục tự động LIGHT Repo mỗi lần phát hành",
+            "Gói: com.lightkrusher.vanguard",
+            "Phiên bản: v1.3.1",
+            "Chữ ký: APK Sơ đồ chữ ký v1 + v2 + v3",
+            "SHA-256: e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+          ]
+        },
+        {
           "version": "v1.3.0",
           "changes": [
             "Trung tâm chỉ huy: Thanh trạng thái SoC/thiết bị trực tiếp, tìm kiếm công cụ tức thì, bảng cầu nối đặc quyền (Tiêu chuẩn / Shizuku / Root), chip nhanh, các trình chạy cài sẵn với bản xem trước Dry-Run và Mục yêu thích được ghim có thể chỉnh sửa.",

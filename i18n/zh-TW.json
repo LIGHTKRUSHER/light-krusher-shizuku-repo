@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.1",
+          "changes": [
+            "命令中心：即時裝置/SoC 狀態列、即時工具搜尋、特權橋丸（標準/Shizuku/Root）、快速晶片、帶試運行預覽的預設運行器以及可編輯的固定收藏夾。",
+            "Daily 和現場：Optic Studio（手電筒、頻閃燈、SOS/莫爾斯電碼、螢幕柔光箱）、精密感測器 + 環境聲音 dB 計 + 間隔秒錶、現場實用程式（標尺、音調產生器、轉換器）和離線隱私庫（媒體 EXIF Scrubber、CleanLink 和 QR、TOTP 2FA、AMGC）。",
+            "系統與實驗室：即時電池/RAM/顯示遙測、OLED 均勻性測試儀、CPU 叢集時鐘、TCP Ping Lab、應用程式權限審核器、Shizuku / Root 工作台（動畫調諧器、快取修剪、logcat/dumpsys、應用程式管理器、[4] 工作台（動畫調諧器、快取修剪、logcat/dumpsys、應用程式管理器、[4] 應用程式管理器風險標籤、關鍵套件保護、安全預設、匯出/匯入、歷史記錄、全部復原、OEM 停用回退、運作狀況檢查）。",
+            "安全中心：3 種主題模式（OLED Black、Obsidian、Light）、生物識別/PIN 鎖、演示隱私遮罩、FLAG_SECURE 螢幕截圖保護和 APK + 簽名證書 SHA-256 驗證。",
+            "修正：無線偵錯按鈕直接開啟配對畫面+配對備註&mDNS權限（v1.3.1）",
+            "發布：重新命名為 LIGHT Debloat v1.3.0（repo，應用程式標籤 9 語言環境，APK，文件）",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD 風險、安全預設、恢復、9 語言環境、啟動音訊、真實通知圖標",
+            "ci：不要重新發布現有的發布資產（防止下載計數器重置）",
+            "ci：每個版本都會觸發自動目錄更新 LIGHT Repo",
+            "軟體包：com.lightkrusher.vanguard",
+            "版本：v1.3.1",
+            "簽章：APK簽章方案v1 + v2 + v3",
+            "SHA-256：e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+          ]
+        },
+        {
           "version": "v1.3.0",
           "changes": [
             "命令中心：即時裝置/SoC 狀態列、即時工具搜尋、特權橋丸（標準/Shizuku/Root）、快速晶片、帶試運行預覽的預設運行器以及可編輯的固定收藏夾。",

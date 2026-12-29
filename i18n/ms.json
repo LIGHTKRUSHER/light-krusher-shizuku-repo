@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.1",
+          "changes": [
+            "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",
+            "Daily & Medan: Studio Optik (Obor, Strob, SOS/Morse, Kotak Lembut Skrin), Penderia Ketepatan + Meter dB Bunyi Ambien + Jam randik Selang, Utiliti Medan (Pembaris, Gen Nada, Penukar) dan Bilik Kebal Privasi Luar Talian (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistem & Makmal: Bateri Hidup/RAM/telemetri Paparan, Penguji Keseragaman OLED, jam kluster CPU, Makmal TCP Ping, Juruaudit Kebenaran Apl, Shizuku / Root Meja Kerja (penala animasi, pemangkasan cache, logcat/dumpsys, pengurus apl, CPU gabenor & tindakan kuasa, Pengurus Apl perlindungan risiko Apl & Debloater, Apl perlindungan risiko Ureal & amp; pratetap selamat, eksport/import, sejarah, pulihkan-semua, OEM disable fallback, pemeriksaan kesihatan).",
+            "Pusat Keselamatan: 3 mod tema (OLED Black, Obsidian, Light), kunci biometrik/PIN, Topeng Privasi Demo, pengawal tangkapan skrin FLAG_SECURE dan APK + pengesahan Sijil SHA-256.",
+            "betulkan: Butang Penyahpepijatan Wayarles membuka skrin berpasangan terus + nota berpasangan & kebenaran mDNS (v1.3.1)",
+            "keluaran: penjenamaan semula kepada LIGHT Debloat v1.3.0 (repo, label apl 9 tempat, APK, dokumen)",
+            "feat: LIGHT Debloater & Pengurus Apl (v1.2.0) — Risiko UAD, pratetap selamat, pemulihan, 9 tempat, audio percikan, ikon pemberitahuan sebenar",
+            "ci: jangan terbitkan semula aset keluaran sedia ada (halang muat turun tetapan semula balas)",
+            "ci: cetuskan kemas kini katalog automatik LIGHT Repo setiap keluaran",
+            "Pakej: com.lightkrusher.vanguard",
+            "Versi: v1.3.1",
+            "Tandatangan: APK Skim Tandatangan v1 + v2 + v3",
+            "SHA-256: e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+          ]
+        },
+        {
           "version": "v1.3.0",
           "changes": [
             "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",

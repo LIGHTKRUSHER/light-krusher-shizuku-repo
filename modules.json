@@ -263,7 +263,7 @@
       "tools",
       "root"
     ],
-    "version": "v1.3.0",
+    "version": "v1.3.1",
     "subtitle": "Debloater Aman & App Manager",
     "description": "Debloater Android aman berbasis Shizuku/Root dengan label risiko UAD-ng, ikon asli aplikasi, proteksi paket kritis, preset aman, ekspor/impor, riwayat & restore all, fallback disable OEM, serta health check. Tetap lengkap dengan Command Center, Optic Studio, sensor presisi, Offline Privacy Vault, dan Workbench.",
     "author": "LIGHT Krusher",
@@ -277,6 +277,25 @@
     ],
     "file": "./downloads/LIGHT-Debloat.apk",
     "changelog": [
+      {
+        "version": "v1.3.1",
+        "date": "2026-12-29",
+        "changes": [
+          "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
+          "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+          "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
+          "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
+          "fix: Wireless Debugging button opens pairing screen directly + pairing note & mDNS permission (v1.3.1)",
+          "release: rebrand to LIGHT Debloat v1.3.0 (repo, app label 9 locales, APK, docs)",
+          "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notif icons",
+          "ci: jangan publish ulang aset rilis yang sudah ada (cegah reset counter unduhan)",
+          "ci: trigger update katalog LIGHT Repo otomatis tiap rilis",
+          "Package: com.lightkrusher.vanguard",
+          "Version: v1.3.1",
+          "Signature: APK Signature Scheme v1 + v2 + v3",
+          "SHA-256: e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+        ]
+      },
       {
         "version": "v1.3.0",
         "date": "2026-12-29",

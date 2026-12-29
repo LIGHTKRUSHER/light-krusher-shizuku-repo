@@ -195,6 +195,24 @@
       ],
       "changelog": [
         {
+          "version": "v1.3.1",
+          "changes": [
+            "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
+            "Daily & Campo: Estúdio Óptico (Tocha, Strobe, SOS/Morse, Softbox de Tela), Sensores de Precisão + Medidor de dB de Som Ambiente + Cronômetro de Intervalo, Utilitários de Campo (Régua, Gerador de Tom, Conversor) e Cofre de Privacidade Offline (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistema e laboratório: bateria ao vivo/RAM/telemetria de exibição, testador de uniformidade OLED, CPU relógios de cluster, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (sintonizador de animação, ajuste de cache, logcat/dumpsys, gerenciador de aplicativos, CPU governador e ações de energia) e Debloater e App Manager (ícones de aplicativos reais, rótulos de risco UAD, proteção de pacotes críticos, predefinições seguras, exportação/importação, histórico, restauração de tudo, fallback de desativação de OEM, verificação de integridade).",
+            "Central de segurança: 3 modos de tema (OLED preto, Obsidian, Light), bloqueio biométrico/PIN, máscara de privacidade de demonstração, proteção de captura de tela FLAG_SECURE e APK + verificação de certificado de assinatura SHA-256.",
+            "correção: o botão de depuração sem fio abre a tela de emparelhamento diretamente + nota de emparelhamento e permissão mDNS (v1.3.1)",
+            "lançamento: mudança de marca para LIGHT Debloat v1.3.0 (repo, rótulo do aplicativo 9 localidades, APK, documentos)",
+            "talento: LIGHT Debloater & App Manager (v1.2.0) - riscos UAD, predefinições seguras, restauração, 9 localidades, áudio inicial, ícones de notificação reais",
+            "ci: não republicar ativos de lançamento existentes (evitar a redefinição do contador de downloads)",
+            "ci: aciona a atualização automática do catálogo LIGHT Repo a cada versão",
+            "Pacote: com.lightkrusher.vanguard",
+            "Versão: v1.3.1",
+            "Assinatura: APK Esquema de Assinatura v1 + v2 + v3",
+            "SHA-256: e5d9ee5ec655f97c9f3a7c70bd46c67057a05529fa16788c48aae5cbda1155ca"
+          ]
+        },
+        {
           "version": "v1.3.0",
           "changes": [
             "Centro de comando: barra de status de dispositivo/SoC ao vivo, pesquisa instantânea de ferramentas, pílula de ponte de privilégios (Padrão / Shizuku / Root), chips rápidos, executores predefinidos com visualização de simulação e favoritos fixados editáveis.",
