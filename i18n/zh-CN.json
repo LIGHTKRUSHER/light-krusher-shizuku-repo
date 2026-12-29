@@ -184,72 +184,6 @@
         }
       ]
     },
-    "light-multitool": {
-      "subtitle": "指挥中心和工作台",
-      "description": "一体化 Android 命令中心、传感器多功能工具、离线隐私库和 Shizuku/Root 工作台。有光学工作室、精密传感器、现场实用程序、系统遥测和带生物识别锁的安全中心。",
-      "requires": "Android 8+ · Shizuku / Root 可选",
-      "tags": [
-        "工具",
-        "审查制度",
-        "隐私库"
-      ],
-      "changelog": [
-        {
-          "version": "v1.3.0",
-          "changes": [
-            "命令中心：实时设备/SoC 状态栏、即时工具搜索、特权桥丸（标准/Shizuku/Root）、快速芯片、带试运行预览的预设运行器以及可编辑的固定收藏夹。",
-            "Daily 和现场：Optic Studio（手电筒、频闪灯、SOS/莫尔斯电码、屏幕柔光箱）、精密传感器 + 环境声音 dB 计 + 间隔秒表、现场实用程序（标尺、音调生成器、转换器）和离线隐私库（媒体 EXIF Scrubber、CleanLink 和 QR、TOTP 2FA、AES-256-GCM）。",
-            "系统和实验室：实时电池/RAM/显示遥测、OLED 均匀性测试仪、CPU 集群时钟、TCP Ping Lab、应用程序权限审核器、Shizuku / Root 工作台（动画调谐器、缓存修剪、logcat/dumpsys、应用程序管理器、CPU 调速器和电源操作）以及 Debloater 和应用程序管理器（真实应用程序图标、UAD 风险标签、关键包保护、安全预设、导出/导入、历史记录、全部恢复、OEM 禁用回退、运行状况检查）。",
-            "安全中心：3 种主题模式（OLED Black、Obsidian、Light）、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE 屏幕截图保护和 APK + 签名证书 SHA-256 验证。",
-            "发布：重新命名为 LIGHT Debloat v1.3.0（repo，应用程序标签 9 语言环境，APK，文档）",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD 风险、安全预设、恢复、9 个语言环境、启动音频、真实通知图标",
-            "ci：不要重新发布现有的发布资产（防止下载计数器重置）",
-            "ci：每个版本都会触发自动目录更新 LIGHT Repo",
-            "ci(telegram)：添加 DRY_RUN 预览，适合标题中的全高 light 项目符号",
-            "软件包：com.lightkrusher.vanguard",
-            "版本：v1.3.0",
-            "签名：APK签名方案v1 + v2 + v3",
-            "SHA-256：a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
-          ]
-        },
-        {
-          "version": "v1.2.0",
-          "changes": [
-            "命令中心：实时设备/SoC 状态栏、即时工具搜索、特权桥丸（标准/Shizuku/Root）、快速芯片、带试运行预览的预设运行器以及可编辑的固定收藏夹。",
-            "Daily 和现场：Optic Studio（手电筒、频闪灯、SOS/莫尔斯电码、屏幕柔光箱）、精密传感器 + 环境声音 dB 计 + 间隔秒表、现场实用程序（标尺、音调生成器、转换器）和离线隐私库（媒体 EXIF Scrubber、CleanLink 和 QR、TOTP 2FA、AES-256-GCM）。",
-            "系统和实验室：实时电池/RAM/显示遥测、OLED 均匀性测试仪、CPU 集群时钟、TCP Ping Lab、应用程序权限审核器、Shizuku / Root 工作台（动画调谐器、缓存修剪、logcat/dumpsys、应用程序管理器、CPU 调速器和电源操作）以及 Debloater 和应用程序管理器（真实应用程序图标、UAD 风险标签、关键包保护、安全预设、导出/导入、历史记录、全部恢复、OEM 禁用回退、运行状况检查）。",
-            "安全中心：3 种主题模式（OLED Black、Obsidian、Light）、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE 屏幕截图保护和 APK + 签名证书 SHA-256 验证。",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD 风险、安全预设、恢复、9 个语言环境、启动音频、真实通知图标",
-            "ci：不要重新发布现有的发布资产（防止下载计数器重置）",
-            "ci：每个版本都会触发自动目录更新 LIGHT Repo",
-            "ci(telegram)：添加 DRY_RUN 预览，适合标题中的全高 light 项目符号",
-            "ci(telegram)：手动公布工作流程，默认自动发布 (TELEGRAM_AUTO)，重复数据删除标记",
-            "软件包：com.lightkrusher.vanguard",
-            "版本：v1.2.0",
-            "签名：APK签名方案v1 + v2 + v3",
-            "SHA-256：ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
-          ]
-        },
-        {
-          "version": "v1.1.0",
-          "changes": [
-            "命令中心：实时 SoC 状态栏、即时工具搜索、桥接权限标准/Shizuku/Root、带有 Dry-Run 的预设运行器",
-            "现场和 Daily：Optic Studio、精密传感器 + 环境声音分贝计、现场实用程序、离线隐私库",
-            "系统和实验室：电池遥测/RAM/显示器、OLED 均匀性测试仪、TCP Ping 实验室、应用程序权限审核器、Shizuku/Root 工作台",
-            "安全中心：3 种主题模式、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE、SHA-256 验证 APK"
-          ]
-        },
-        {
-          "version": "v1.0.0",
-          "changes": [
-            "Light Studio：手电筒亮度、频闪、SOS、莫尔斯电码和屏幕填充 light",
-            "精密传感器：照度计、3 轴水平仪、指南针",
-            "现场实用工具：屏幕标尺、音频发生器 20 Hz–18 kHz、单位转换器",
-            "集成 Shizuku API、生物识别和自动警报更新"
-          ]
-        }
-      ]
-    },
     "light-apex": {
       "subtitle": "顶点调音器",
       "description": "性能和游戏调整工具包，具有 60 个 APEX 调谐器功能：游戏模式、驱动程序和覆盖、电源和策略、SF/HWUI/EGL 和 ROOT GPU 道具。 50 个函数 non-root 直通 Shizuku，10 个道具 GPU root 自动锁定在设备 non-root 上。",
@@ -473,6 +407,72 @@
             "新 LIGHT Repo 版本的 FCM 推送通知（主题 light_repo_updates）",
             "原生深霓虹青色/紫色界面",
             "遵循设备语言：印度尼西亚语系统区域设置为印度尼西亚语，所有其他区域设置为英语"
+          ]
+        }
+      ]
+    },
+    "light-debloat": {
+      "subtitle": "指挥中心和工作台",
+      "description": "一体化 Android 命令中心、传感器多功能工具、离线隐私库和 Shizuku/Root 工作台。有光学工作室、精密传感器、现场实用程序、系统遥测和带生物识别锁的安全中心。",
+      "requires": "Android 8+ · Shizuku / Root 可选",
+      "tags": [
+        "工具",
+        "审查制度",
+        "隐私库"
+      ],
+      "changelog": [
+        {
+          "version": "v1.3.0",
+          "changes": [
+            "命令中心：实时设备/SoC 状态栏、即时工具搜索、特权桥丸（标准/Shizuku/Root）、快速芯片、带试运行预览的预设运行器以及可编辑的固定收藏夹。",
+            "Daily 和现场：Optic Studio（手电筒、频闪灯、SOS/莫尔斯电码、屏幕柔光箱）、精密传感器 + 环境声音 dB 计 + 间隔秒表、现场实用程序（标尺、音调生成器、转换器）和离线隐私库（媒体 EXIF Scrubber、CleanLink 和 QR、TOTP 2FA、AES-256-GCM）。",
+            "系统和实验室：实时电池/RAM/显示遥测、OLED 均匀性测试仪、CPU 集群时钟、TCP Ping Lab、应用程序权限审核器、Shizuku / Root 工作台（动画调谐器、缓存修剪、logcat/dumpsys、应用程序管理器、CPU 调速器和电源操作）以及 Debloater 和应用程序管理器（真实应用程序图标、UAD 风险标签、关键包保护、安全预设、导出/导入、历史记录、全部恢复、OEM 禁用回退、运行状况检查）。",
+            "安全中心：3 种主题模式（OLED Black、Obsidian、Light）、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE 屏幕截图保护和 APK + 签名证书 SHA-256 验证。",
+            "发布：重新命名为 LIGHT Debloat v1.3.0（repo，应用程序标签 9 语言环境，APK，文档）",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD 风险、安全预设、恢复、9 个语言环境、启动音频、真实通知图标",
+            "ci：不要重新发布现有的发布资产（防止下载计数器重置）",
+            "ci：每个版本都会触发自动目录更新 LIGHT Repo",
+            "ci(telegram)：添加 DRY_RUN 预览，适合标题中的全高 light 项目符号",
+            "软件包：com.lightkrusher.vanguard",
+            "版本：v1.3.0",
+            "签名：APK签名方案v1 + v2 + v3",
+            "SHA-256：a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
+          "version": "v1.2.0",
+          "changes": [
+            "命令中心：实时设备/SoC 状态栏、即时工具搜索、特权桥丸（标准/Shizuku/Root）、快速芯片、带试运行预览的预设运行器以及可编辑的固定收藏夹。",
+            "Daily 和现场：Optic Studio（手电筒、频闪灯、SOS/莫尔斯电码、屏幕柔光箱）、精密传感器 + 环境声音 dB 计 + 间隔秒表、现场实用程序（标尺、音调生成器、转换器）和离线隐私库（媒体 EXIF Scrubber、CleanLink 和 QR、TOTP 2FA、AES-256-GCM）。",
+            "系统和实验室：实时电池/RAM/显示遥测、OLED 均匀性测试仪、CPU 集群时钟、TCP Ping Lab、应用程序权限审核器、Shizuku / Root 工作台（动画调谐器、缓存修剪、logcat/dumpsys、应用程序管理器、CPU 调速器和电源操作）以及 Debloater 和应用程序管理器（真实应用程序图标、UAD 风险标签、关键包保护、安全预设、导出/导入、历史记录、全部恢复、OEM 禁用回退、运行状况检查）。",
+            "安全中心：3 种主题模式（OLED Black、Obsidian、Light）、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE 屏幕截图保护和 APK + 签名证书 SHA-256 验证。",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD 风险、安全预设、恢复、9 个语言环境、启动音频、真实通知图标",
+            "ci：不要重新发布现有的发布资产（防止下载计数器重置）",
+            "ci：每个版本都会触发自动目录更新 LIGHT Repo",
+            "ci(telegram)：添加 DRY_RUN 预览，适合标题中的全高 light 项目符号",
+            "ci(telegram)：手动公布工作流程，默认自动发布 (TELEGRAM_AUTO)，重复数据删除标记",
+            "软件包：com.lightkrusher.vanguard",
+            "版本：v1.2.0",
+            "签名：APK签名方案v1 + v2 + v3",
+            "SHA-256：ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "命令中心：实时 SoC 状态栏、即时工具搜索、桥接权限标准/Shizuku/Root、带有 Dry-Run 的预设运行器",
+            "现场和 Daily：Optic Studio、精密传感器 + 环境声音分贝计、现场实用程序、离线隐私库",
+            "系统和实验室：电池遥测/RAM/显示器、OLED 均匀性测试仪、TCP Ping 实验室、应用程序权限审核器、Shizuku/Root 工作台",
+            "安全中心：3 种主题模式、生物识别/PIN 锁、演示隐私遮罩、FLAG_SECURE、SHA-256 验证 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio：手电筒亮度、频闪、SOS、莫尔斯电码和屏幕填充 light",
+            "精密传感器：照度计、3 轴水平仪、指南针",
+            "现场实用工具：屏幕标尺、音频发生器 20 Hz–18 kHz、单位转换器",
+            "集成 Shizuku API、生物识别和自动警报更新"
           ]
         }
       ]

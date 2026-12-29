@@ -254,9 +254,9 @@
     "icon": "./icons/light-zenith.png"
   },
   {
-    "id": "light-multitool",
-    "source": "LIGHTKRUSHER/LIGHT-Multitool",
-    "name": "LIGHT Multitool",
+    "id": "light-debloat",
+    "source": "LIGHTKRUSHER/LIGHT-Debloat",
+    "name": "LIGHT Debloat",
     "category": "apk",
     "categories": [
       "shizuku",
@@ -264,18 +264,18 @@
       "root"
     ],
     "version": "v1.3.0",
-    "subtitle": "Command Center & Workbench",
-    "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, dan Shizuku/Root Workbench. Ada Optic Studio, sensor presisi, Field Utilities, telemetri sistem, dan Security Center dengan kunci biometrik.",
+    "subtitle": "Debloater Aman & App Manager",
+    "description": "Debloater Android aman berbasis Shizuku/Root dengan label risiko UAD-ng, ikon asli aplikasi, proteksi paket kritis, preset aman, ekspor/impor, riwayat & restore all, fallback disable OEM, serta health check. Tetap lengkap dengan Command Center, Optic Studio, sensor presisi, Offline Privacy Vault, dan Workbench.",
     "author": "LIGHT Krusher",
     "size": "24.5 MB",
     "updated": "2026-12-29",
     "requires": "Android 8+ · Shizuku / Root opsional",
     "tags": [
-      "Tools",
-      "Sensor",
-      "Privacy Vault"
+      "Debloater",
+      "Shizuku",
+      "Tools"
     ],
-    "file": "./downloads/LIGHT-Multitool.apk",
+    "file": "./downloads/LIGHT-Debloat.apk",
     "changelog": [
       {
         "version": "v1.3.0",
@@ -338,10 +338,10 @@
     ],
     "downloads": 4,
     "screenshots": [
-      "./screenshots/light-multitool-1.png",
-      "./screenshots/light-multitool-2.png"
+      "./screenshots/light-debloat-1.png",
+      "./screenshots/light-debloat-2.png"
     ],
-    "icon": "./icons/light-multitool.png"
+    "icon": "./icons/light-debloat.png"
   },
   {
     "id": "light-apex",

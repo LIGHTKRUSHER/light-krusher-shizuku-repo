@@ -9,7 +9,7 @@ file versi lama yang menumpuk.
 Daftar APK (sesuai modules.json):
 - LIGHT-Flow.apk        LIGHT-Flow v1.0.5 — Smooth 60Hz Engine (Shizuku)
 - LIGHT-Zenith.apk      LIGHT-Zenith v2.6.0 — VANTA Edition
-- LIGHT-Multitool.apk   LIGHT Multitool v1.1.0
+- LIGHT-Debloat.apk   LIGHT Debloat v1.1.0
 - LIGHT-APEX.apk        LIGHT-APEX v7.6 — APEX Tuner
 - LIGHT-Vanguard.apk    LIGHT-VANGUARD v1.0.4
 - LIGHT-REPO.apk        LIGHT Repo v1.0.0 — Katalog APK native (Jetpack Compose)

@@ -184,72 +184,6 @@
         }
       ]
     },
-    "light-multitool": {
-      "subtitle": "Pusat Perintah & Meja Kerja",
-      "description": "Semua-dalam-satu Android Pusat Perintah, alat berbilang penderia, Bilik Kebal Privasi Luar Talian dan Meja Kerja Shizuku/Root. Terdapat Studio Optik, penderia ketepatan, Utiliti Medan, telemetri sistem dan Pusat Keselamatan dengan kunci biometrik.",
-      "requires": "Android 8+ · Shizuku / Root pilihan",
-      "tags": [
-        "Alatan",
-        "Penapisan",
-        "Bilik Kebal Privasi"
-      ],
-      "changelog": [
-        {
-          "version": "v1.3.0",
-          "changes": [
-            "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",
-            "Daily & Medan: Studio Optik (Obor, Strob, SOS/Morse, Kotak Lembut Skrin), Penderia Ketepatan + Meter dB Bunyi Ambien + Jam randik Selang, Utiliti Medan (Pembaris, Gen Nada, Penukar) dan Bilik Kebal Privasi Luar Talian (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "Sistem & Makmal: Bateri Hidup/RAM/telemetri Paparan, Penguji Keseragaman OLED, jam kluster CPU, Makmal TCP Ping, Juruaudit Kebenaran Apl, Shizuku / Root Meja Kerja (penala animasi, pemangkasan cache, logcat/dumpsys, pengurus apl, CPU gabenor & tindakan kuasa, Pengurus Apl perlindungan risiko Apl & Debloater, Apl perlindungan risiko Ureal & amp; pratetap selamat, eksport/import, sejarah, pulihkan-semua, OEM disable fallback, pemeriksaan kesihatan).",
-            "Pusat Keselamatan: 3 mod tema (OLED Black, Obsidian, Light), kunci biometrik/PIN, Topeng Privasi Demo, pengawal tangkapan skrin FLAG_SECURE dan APK + pengesahan Sijil SHA-256.",
-            "keluaran: penjenamaan semula kepada LIGHT Debloat v1.3.0 (repo, label apl 9 tempat, APK, dokumen)",
-            "feat: LIGHT Debloater & Pengurus Apl (v1.2.0) — Risiko UAD, pratetap selamat, pemulihan, 9 tempat, audio percikan, ikon pemberitahuan sebenar",
-            "ci: jangan terbitkan semula aset keluaran sedia ada (halang muat turun tetapan semula balas)",
-            "ci: cetuskan kemas kini katalog automatik LIGHT Repo setiap keluaran",
-            "ci(telegram): tambahkan pratonton DRY_RUN, muatkan peluru ketinggian penuhlight dalam kapsyen",
-            "Pakej: com.lightkrusher.vanguard",
-            "Versi: v1.3.0",
-            "Tandatangan: APK Skim Tandatangan v1 + v2 + v3",
-            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
-          ]
-        },
-        {
-          "version": "v1.2.0",
-          "changes": [
-            "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",
-            "Daily & Medan: Studio Optik (Obor, Strob, SOS/Morse, Kotak Lembut Skrin), Penderia Ketepatan + Meter dB Bunyi Ambien + Jam randik Selang, Utiliti Medan (Pembaris, Gen Nada, Penukar) dan Bilik Kebal Privasi Luar Talian (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "Sistem & Makmal: Bateri Hidup/RAM/telemetri Paparan, Penguji Keseragaman OLED, jam kluster CPU, Makmal TCP Ping, Juruaudit Kebenaran Apl, Shizuku / Root Meja Kerja (penala animasi, pemangkasan cache, logcat/dumpsys, pengurus apl, CPU gabenor & tindakan kuasa, Pengurus Apl perlindungan risiko Apl & Debloater, Apl perlindungan risiko Ureal & amp; pratetap selamat, eksport/import, sejarah, pulihkan-semua, OEM disable fallback, pemeriksaan kesihatan).",
-            "Pusat Keselamatan: 3 mod tema (OLED Black, Obsidian, Light), kunci biometrik/PIN, Topeng Privasi Demo, pengawal tangkapan skrin FLAG_SECURE dan APK + pengesahan Sijil SHA-256.",
-            "feat: LIGHT Debloater & Pengurus Apl (v1.2.0) — Risiko UAD, pratetap selamat, pemulihan, 9 tempat, audio percikan, ikon pemberitahuan sebenar",
-            "ci: jangan terbitkan semula aset keluaran sedia ada (halang muat turun tetapan semula balas)",
-            "ci: cetuskan kemas kini katalog automatik LIGHT Repo setiap keluaran",
-            "ci(telegram): tambahkan pratonton DRY_RUN, muatkan peluru ketinggian penuhlight dalam kapsyen",
-            "ci(telegram): umum umum aliran kerja, siaran automatik dimatikan secara lalai (TELEGRAM_AUTO), penanda dedupe",
-            "Pakej: com.lightkrusher.vanguard",
-            "Versi: v1.2.0",
-            "Tandatangan: APK Skim Tandatangan v1 + v2 + v3",
-            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
-          ]
-        },
-        {
-          "version": "v1.1.0",
-          "changes": [
-            "Pusat Perintah: bar status SoC langsung, carian alat segera, keistimewaan jambatan Standard/Shizuku/Root, pelari pratetap dengan Dry-Run",
-            "Medan & Daily: Studio Optik, Penderia Ketepatan + Meter dB Bunyi Ambien, Utiliti Medan, Bilik Kebal Privasi Luar Talian",
-            "Sistem & Makmal: telemetri bateri/RAM/paparan, Penguji Keseragaman OLED, Makmal Ping TCP, Juruaudit Kebenaran Apl, Shizuku/Root Meja Kerja",
-            "Pusat Keselamatan: 3 mod tema, kunci biometrik/PIN, Topeng Privasi Demo, FLAG_SECURE, pengesahan SHA-256 APK"
-          ]
-        },
-        {
-          "version": "v1.0.0",
-          "changes": [
-            "Light Studio: kecerahan obor, strob, SOS, Morse dan pengisian skrin light",
-            "Penderia Ketepatan: Meter lux, aras semangat 3 paksi, kompas",
-            "Utiliti Medan: pembaris skrin, penjana nada 20 Hz–18 kHz, penukar unit",
-            "Penyepaduan Shizuku API, biometrik dan kemas kini makluman automatik"
-          ]
-        }
-      ]
-    },
     "light-apex": {
       "subtitle": "Penala APEX",
       "description": "Kit alat penalaan prestasi dan permainan dengan 60 fungsi Penala APEX: Mod Permainan, Pemacu & Tindanan, Kuasa & Dasar, SF/HWUI/EGL dan ROOT GPU Props. 50 fungsi non-root lalui Shizuku, 10 prop GPU root dikunci secara automatik pada peranti non-root.",
@@ -473,6 +407,72 @@
             "Pemberitahuan tolak FCM untuk keluaran LIGHT Repo baharu (topik light_repo_kemas kini)",
             "Antara muka neon gelap asli cyan/ungu",
             "Mengikuti bahasa peranti: Bahasa Indonesia pada tempat sistem Indonesia, bahasa Inggeris pada semua tempat lain"
+          ]
+        }
+      ]
+    },
+    "light-debloat": {
+      "subtitle": "Pusat Perintah & Meja Kerja",
+      "description": "Semua-dalam-satu Android Pusat Perintah, alat berbilang penderia, Bilik Kebal Privasi Luar Talian dan Meja Kerja Shizuku/Root. Terdapat Studio Optik, penderia ketepatan, Utiliti Medan, telemetri sistem dan Pusat Keselamatan dengan kunci biometrik.",
+      "requires": "Android 8+ · Shizuku / Root pilihan",
+      "tags": [
+        "Alatan",
+        "Penapisan",
+        "Bilik Kebal Privasi"
+      ],
+      "changelog": [
+        {
+          "version": "v1.3.0",
+          "changes": [
+            "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",
+            "Daily & Medan: Studio Optik (Obor, Strob, SOS/Morse, Kotak Lembut Skrin), Penderia Ketepatan + Meter dB Bunyi Ambien + Jam randik Selang, Utiliti Medan (Pembaris, Gen Nada, Penukar) dan Bilik Kebal Privasi Luar Talian (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistem & Makmal: Bateri Hidup/RAM/telemetri Paparan, Penguji Keseragaman OLED, jam kluster CPU, Makmal TCP Ping, Juruaudit Kebenaran Apl, Shizuku / Root Meja Kerja (penala animasi, pemangkasan cache, logcat/dumpsys, pengurus apl, CPU gabenor & tindakan kuasa, Pengurus Apl perlindungan risiko Apl & Debloater, Apl perlindungan risiko Ureal & amp; pratetap selamat, eksport/import, sejarah, pulihkan-semua, OEM disable fallback, pemeriksaan kesihatan).",
+            "Pusat Keselamatan: 3 mod tema (OLED Black, Obsidian, Light), kunci biometrik/PIN, Topeng Privasi Demo, pengawal tangkapan skrin FLAG_SECURE dan APK + pengesahan Sijil SHA-256.",
+            "keluaran: penjenamaan semula kepada LIGHT Debloat v1.3.0 (repo, label apl 9 tempat, APK, dokumen)",
+            "feat: LIGHT Debloater & Pengurus Apl (v1.2.0) — Risiko UAD, pratetap selamat, pemulihan, 9 tempat, audio percikan, ikon pemberitahuan sebenar",
+            "ci: jangan terbitkan semula aset keluaran sedia ada (halang muat turun tetapan semula balas)",
+            "ci: cetuskan kemas kini katalog automatik LIGHT Repo setiap keluaran",
+            "ci(telegram): tambahkan pratonton DRY_RUN, muatkan peluru ketinggian penuhlight dalam kapsyen",
+            "Pakej: com.lightkrusher.vanguard",
+            "Versi: v1.3.0",
+            "Tandatangan: APK Skim Tandatangan v1 + v2 + v3",
+            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
+          "version": "v1.2.0",
+          "changes": [
+            "Pusat Perintah: Bar status peranti/SoC langsung, carian alat segera, pil jambatan keistimewaan (Standard / Shizuku / Root), cip pantas, pelari pratetap dengan pratonton Dry-Run dan Kegemaran Disemat boleh diedit.",
+            "Daily & Medan: Studio Optik (Obor, Strob, SOS/Morse, Kotak Lembut Skrin), Penderia Ketepatan + Meter dB Bunyi Ambien + Jam randik Selang, Utiliti Medan (Pembaris, Gen Nada, Penukar) dan Bilik Kebal Privasi Luar Talian (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "Sistem & Makmal: Bateri Hidup/RAM/telemetri Paparan, Penguji Keseragaman OLED, jam kluster CPU, Makmal TCP Ping, Juruaudit Kebenaran Apl, Shizuku / Root Meja Kerja (penala animasi, pemangkasan cache, logcat/dumpsys, pengurus apl, CPU gabenor & tindakan kuasa, Pengurus Apl perlindungan risiko Apl & Debloater, Apl perlindungan risiko Ureal & amp; pratetap selamat, eksport/import, sejarah, pulihkan-semua, OEM disable fallback, pemeriksaan kesihatan).",
+            "Pusat Keselamatan: 3 mod tema (OLED Black, Obsidian, Light), kunci biometrik/PIN, Topeng Privasi Demo, pengawal tangkapan skrin FLAG_SECURE dan APK + pengesahan Sijil SHA-256.",
+            "feat: LIGHT Debloater & Pengurus Apl (v1.2.0) — Risiko UAD, pratetap selamat, pemulihan, 9 tempat, audio percikan, ikon pemberitahuan sebenar",
+            "ci: jangan terbitkan semula aset keluaran sedia ada (halang muat turun tetapan semula balas)",
+            "ci: cetuskan kemas kini katalog automatik LIGHT Repo setiap keluaran",
+            "ci(telegram): tambahkan pratonton DRY_RUN, muatkan peluru ketinggian penuhlight dalam kapsyen",
+            "ci(telegram): umum umum aliran kerja, siaran automatik dimatikan secara lalai (TELEGRAM_AUTO), penanda dedupe",
+            "Pakej: com.lightkrusher.vanguard",
+            "Versi: v1.2.0",
+            "Tandatangan: APK Skim Tandatangan v1 + v2 + v3",
+            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Pusat Perintah: bar status SoC langsung, carian alat segera, keistimewaan jambatan Standard/Shizuku/Root, pelari pratetap dengan Dry-Run",
+            "Medan & Daily: Studio Optik, Penderia Ketepatan + Meter dB Bunyi Ambien, Utiliti Medan, Bilik Kebal Privasi Luar Talian",
+            "Sistem & Makmal: telemetri bateri/RAM/paparan, Penguji Keseragaman OLED, Makmal Ping TCP, Juruaudit Kebenaran Apl, Shizuku/Root Meja Kerja",
+            "Pusat Keselamatan: 3 mod tema, kunci biometrik/PIN, Topeng Privasi Demo, FLAG_SECURE, pengesahan SHA-256 APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: kecerahan obor, strob, SOS, Morse dan pengisian skrin light",
+            "Penderia Ketepatan: Meter lux, aras semangat 3 paksi, kompas",
+            "Utiliti Medan: pembaris skrin, penjana nada 20 Hz–18 kHz, penukar unit",
+            "Penyepaduan Shizuku API, biometrik dan kemas kini makluman automatik"
           ]
         }
       ]

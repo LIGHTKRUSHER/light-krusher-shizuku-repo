@@ -184,72 +184,6 @@
         }
       ]
     },
-    "light-multitool": {
-      "subtitle": "Command Center & Workbench",
-      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, and Shizuku/Root Workbench. There is Optic Studio, precision sensors, Field Utilities, system telemetry, and Security Center with biometric lock.",
-      "requires": "Android 8+ · Shizuku / Root optional",
-      "tags": [
-        "Tools",
-        "Censorship",
-        "Privacy Vault"
-      ],
-      "changelog": [
-        {
-          "version": "v1.3.0",
-          "changes": [
-            "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
-            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF ​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
-            "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
-            "release: rebrand to LIGHT Debloat v1.3.0 (repo, app label 9 locales, APK, docs)",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notification icons",
-            "ci: do not republish existing release assets (prevent download counter reset)",
-            "ci: trigger automatic catalog update LIGHT Repo every release",
-            "ci(telegram): add DRY_RUN preview, fit full heightlight bullets in caption",
-            "Package: com.lightkrusher.vanguard",
-            "Version: v1.3.0",
-            "Signature: APK Signature Scheme v1 + v2 + v3",
-            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
-          ]
-        },
-        {
-          "version": "v1.2.0",
-          "changes": [
-            "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
-            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF ​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
-            "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notification icons",
-            "ci: do not republish existing release assets (prevent download counter reset)",
-            "ci: trigger automatic catalog update LIGHT Repo every release",
-            "ci(telegram): add DRY_RUN preview, fit full heightlight bullets in caption",
-            "ci(telegram): manual announce workflow, auto post off by default (TELEGRAM_AUTO), dedupe marker",
-            "Package: com.lightkrusher.vanguard",
-            "Version: v1.2.0",
-            "Signature: APK Signature Scheme v1 + v2 + v3",
-            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
-          ]
-        },
-        {
-          "version": "v1.1.0",
-          "changes": [
-            "Command Center: live SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner with Dry-Run",
-            "Field & Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utilities, Offline Privacy Vault",
-            "System & Lab: battery telemetry/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
-            "Security Center: 3 theme modes, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
-          ]
-        },
-        {
-          "version": "v1.0.0",
-          "changes": [
-            "Light Studio: torch brightness, strobe, SOS, Morse, and screen fill light",
-            "Precision Sensors: Lux meter, 3-axis spirit level, compass",
-            "Field Utilities: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
-            "Integration of Shizuku API, biometrics, and automatic alert updates"
-          ]
-        }
-      ]
-    },
     "light-apex": {
       "subtitle": "APEX Tuner",
       "description": "Performance and game tuning toolkit with 60 APEX Tuner functions: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props. 50 functions non-root passthrough Shizuku, 10 props GPU root auto-locked on the device non-root.",
@@ -473,6 +407,72 @@
             "FCM push notifications for new LIGHT Repo releases (topic light_repo_updates)",
             "Native dark neon cyan/violet interface",
             "Follows the device language: Indonesian on Indonesian system locales, English on all other locales"
+          ]
+        }
+      ]
+    },
+    "light-debloat": {
+      "subtitle": "Command Center & Workbench",
+      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, and Shizuku/Root Workbench. There is Optic Studio, precision sensors, Field Utilities, system telemetry, and Security Center with biometric lock.",
+      "requires": "Android 8+ · Shizuku / Root optional",
+      "tags": [
+        "Tools",
+        "Censorship",
+        "Privacy Vault"
+      ],
+      "changelog": [
+        {
+          "version": "v1.3.0",
+          "changes": [
+            "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF ​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
+            "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
+            "release: rebrand to LIGHT Debloat v1.3.0 (repo, app label 9 locales, APK, docs)",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notification icons",
+            "ci: do not republish existing release assets (prevent download counter reset)",
+            "ci: trigger automatic catalog update LIGHT Repo every release",
+            "ci(telegram): add DRY_RUN preview, fit full heightlight bullets in caption",
+            "Package: com.lightkrusher.vanguard",
+            "Version: v1.3.0",
+            "Signature: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
+          "version": "v1.2.0",
+          "changes": [
+            "Command Center: Live device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF ​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System & Lab: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and Debloater & App Manager (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).",
+            "Security Center: 3 theme modes (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, and APK + Signing Certificate SHA-256 verification.",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — UAD risks, safe presets, restore, 9 locales, splash audio, real notification icons",
+            "ci: do not republish existing release assets (prevent download counter reset)",
+            "ci: trigger automatic catalog update LIGHT Repo every release",
+            "ci(telegram): add DRY_RUN preview, fit full heightlight bullets in caption",
+            "ci(telegram): manual announce workflow, auto post off by default (TELEGRAM_AUTO), dedupe marker",
+            "Package: com.lightkrusher.vanguard",
+            "Version: v1.2.0",
+            "Signature: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Command Center: live SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner with Dry-Run",
+            "Field & Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utilities, Offline Privacy Vault",
+            "System & Lab: battery telemetry/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+            "Security Center: 3 theme modes, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: torch brightness, strobe, SOS, Morse, and screen fill light",
+            "Precision Sensors: Lux meter, 3-axis spirit level, compass",
+            "Field Utilities: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
+            "Integration of Shizuku API, biometrics, and automatic alert updates"
           ]
         }
       ]

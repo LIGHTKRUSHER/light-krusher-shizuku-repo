@@ -184,72 +184,6 @@
         }
       ]
     },
-    "light-multitool": {
-      "subtitle": "Command Center at Workbench",
-      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, at Shizuku/Root Workbench. Mayroong Optic Studio, mga precision sensor, Field Utilities, system telemetry, at Security Center na may biometric lock.",
-      "requires": "Android 8+ · Shizuku / Root opsyonal",
-      "tags": [
-        "Mga gamit",
-        "censorship",
-        "Privacy Vault"
-      ],
-      "changelog": [
-        {
-          "version": "v1.3.0",
-          "changes": [
-            "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",
-            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), at Offline Privacy Vault (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "System at Lab: Live na Baterya/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clock, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor at power actions, at Debloater na icon ng proteksyon sa panganib na App), at Debloater na icon ng proteksyon sa peligro at mga app ng kapangyarihan. mga ligtas na preset, pag-export/pag-import, kasaysayan, pagpapanumbalik-lahat, OEM disable fallback, pagsusuri sa kalusugan).",
-            "Security Center: 3 theme mode (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, at APK + Signing Certificate SHA-256 verification.",
-            "release: rebrand sa LIGHT Debloat v1.3.0 (repo, app label 9 locale, APK, docs)",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — Mga panganib sa UAD, mga ligtas na preset, pag-restore, 9 na lokal, splash audio, mga icon ng totoong notification",
-            "ci: huwag muling i-publish ang mga kasalukuyang asset ng release (pigilan ang pag-download ng counter reset)",
-            "ci: trigger ang awtomatikong pag-update ng catalog LIGHT Repo bawat release",
-            "ci(telegram): magdagdag ng DRY_RUN preview, magkasya sa buong taaslight bullet sa caption",
-            "Package: com.lightkrusher.vanguard",
-            "Bersyon: v1.3.0",
-            "Lagda: APK Signature Scheme v1 + v2 + v3",
-            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
-          ]
-        },
-        {
-          "version": "v1.2.0",
-          "changes": [
-            "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",
-            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), at Offline Privacy Vault (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
-            "System at Lab: Live na Baterya/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clock, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor at power actions, at Debloater na icon ng proteksyon sa panganib na App), at Debloater na icon ng proteksyon sa peligro at mga app ng kapangyarihan. mga ligtas na preset, pag-export/pag-import, kasaysayan, pagpapanumbalik-lahat, OEM disable fallback, pagsusuri sa kalusugan).",
-            "Security Center: 3 theme mode (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, at APK + Signing Certificate SHA-256 verification.",
-            "feat: LIGHT Debloater & App Manager (v1.2.0) — Mga panganib sa UAD, mga ligtas na preset, pag-restore, 9 na lokal, splash audio, mga icon ng totoong notification",
-            "ci: huwag muling i-publish ang mga kasalukuyang asset ng release (pigilan ang pag-download ng counter reset)",
-            "ci: trigger ang awtomatikong pag-update ng catalog LIGHT Repo bawat release",
-            "ci(telegram): magdagdag ng DRY_RUN preview, magkasya sa buong taaslight bullet sa caption",
-            "ci(telegram): manual announce workflow, auto post off bilang default (TELEGRAM_AUTO), dedupe marker",
-            "Package: com.lightkrusher.vanguard",
-            "Bersyon: v1.2.0",
-            "Lagda: APK Signature Scheme v1 + v2 + v3",
-            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
-          ]
-        },
-        {
-          "version": "v1.1.0",
-          "changes": [
-            "Command Center: live na SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner na may Dry-Run",
-            "Field at Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utility, Offline Privacy Vault",
-            "System at Lab: telemetry ng baterya/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
-            "Security Center: 3 theme mode, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
-          ]
-        },
-        {
-          "version": "v1.0.0",
-          "changes": [
-            "Light Studio: torch brightness, strobe, SOS, Morse, at screen fill light",
-            "Mga Precision Sensor: Lux meter, 3-axis spirit level, compass",
-            "Mga Field Utility: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
-            "Pagsasama ng Shizuku API, biometrics, at awtomatikong pag-update ng alerto"
-          ]
-        }
-      ]
-    },
     "light-apex": {
       "subtitle": "APEX Tuner",
       "description": "Performance at game tuning toolkit na may 60 APEX Tuner function: Game Mode, Driver at Overlay, Power & Policy, SF/HWUI/EGL, at ROOT GPU Props. 50 function non-root passthrough Shizuku, 10 props GPU root awtomatikong naka-lock sa device non-root.",
@@ -473,6 +407,72 @@
             "Mga push notification ng FCM para sa mga bagong LIGHT Repo release (paksa light_repo_updates)",
             "Native dark neon cyan/violet interface",
             "Sinusundan ang wika ng device: Indonesian sa mga lokal na sistema ng Indonesia, Ingles sa lahat ng iba pang lokal"
+          ]
+        }
+      ]
+    },
+    "light-debloat": {
+      "subtitle": "Command Center at Workbench",
+      "description": "All-in-one Android Command Center, sensor multitool, Offline Privacy Vault, at Shizuku/Root Workbench. Mayroong Optic Studio, mga precision sensor, Field Utilities, system telemetry, at Security Center na may biometric lock.",
+      "requires": "Android 8+ · Shizuku / Root opsyonal",
+      "tags": [
+        "Mga gamit",
+        "censorship",
+        "Privacy Vault"
+      ],
+      "changelog": [
+        {
+          "version": "v1.3.0",
+          "changes": [
+            "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), at Offline Privacy Vault (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System at Lab: Live na Baterya/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clock, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor at power actions, at Debloater na icon ng proteksyon sa panganib na App), at Debloater na icon ng proteksyon sa peligro at mga app ng kapangyarihan. mga ligtas na preset, pag-export/pag-import, kasaysayan, pagpapanumbalik-lahat, OEM disable fallback, pagsusuri sa kalusugan).",
+            "Security Center: 3 theme mode (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, at APK + Signing Certificate SHA-256 verification.",
+            "release: rebrand sa LIGHT Debloat v1.3.0 (repo, app label 9 locale, APK, docs)",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — Mga panganib sa UAD, mga ligtas na preset, pag-restore, 9 na lokal, splash audio, mga icon ng totoong notification",
+            "ci: huwag muling i-publish ang mga kasalukuyang asset ng release (pigilan ang pag-download ng counter reset)",
+            "ci: trigger ang awtomatikong pag-update ng catalog LIGHT Repo bawat release",
+            "ci(telegram): magdagdag ng DRY_RUN preview, magkasya sa buong taaslight bullet sa caption",
+            "Package: com.lightkrusher.vanguard",
+            "Bersyon: v1.3.0",
+            "Lagda: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca"
+          ]
+        },
+        {
+          "version": "v1.2.0",
+          "changes": [
+            "Command Center: Live na device/SoC status bar, instant tool search, privilege bridge pill (Standard / Shizuku / Root), quick chips, preset runners na may Dry-Run preview, at nae-edit na Pinned Favorites.",
+            "Daily & Field: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), at Offline Privacy Vault (Media EXIF ​​​​Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).",
+            "System at Lab: Live na Baterya/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clock, TCP Ping Lab, App Permission Auditor, Shizuku / Root Workbench (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor at power actions, at Debloater na icon ng proteksyon sa panganib na App), at Debloater na icon ng proteksyon sa peligro at mga app ng kapangyarihan. mga ligtas na preset, pag-export/pag-import, kasaysayan, pagpapanumbalik-lahat, OEM disable fallback, pagsusuri sa kalusugan).",
+            "Security Center: 3 theme mode (OLED Black, Obsidian, Light), Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE screenshot guard, at APK + Signing Certificate SHA-256 verification.",
+            "feat: LIGHT Debloater & App Manager (v1.2.0) — Mga panganib sa UAD, mga ligtas na preset, pag-restore, 9 na lokal, splash audio, mga icon ng totoong notification",
+            "ci: huwag muling i-publish ang mga kasalukuyang asset ng release (pigilan ang pag-download ng counter reset)",
+            "ci: trigger ang awtomatikong pag-update ng catalog LIGHT Repo bawat release",
+            "ci(telegram): magdagdag ng DRY_RUN preview, magkasya sa buong taaslight bullet sa caption",
+            "ci(telegram): manual announce workflow, auto post off bilang default (TELEGRAM_AUTO), dedupe marker",
+            "Package: com.lightkrusher.vanguard",
+            "Bersyon: v1.2.0",
+            "Lagda: APK Signature Scheme v1 + v2 + v3",
+            "SHA-256: ce560829634504e6e11ba263563436eee1b3fd43928d132aa7df855e590567b3"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "changes": [
+            "Command Center: live na SoC status bar, instant tool search, bridge privileges Standard/Shizuku/Root, preset runner na may Dry-Run",
+            "Field at Daily: Optic Studio, Precision Sensors + Ambient Sound dB Meter, Field Utility, Offline Privacy Vault",
+            "System at Lab: telemetry ng baterya/RAM/display, OLED Uniformity Tester, TCP Ping Lab, App Permission Auditor, Shizuku/Root Workbench",
+            "Security Center: 3 theme mode, Biometric/PIN lock, Demo Privacy Mask, FLAG_SECURE, SHA-256 verification APK"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "changes": [
+            "Light Studio: torch brightness, strobe, SOS, Morse, at screen fill light",
+            "Mga Precision Sensor: Lux meter, 3-axis spirit level, compass",
+            "Mga Field Utility: screen ruler, tone generator 20 Hz–18 kHz, unit converter",
+            "Pagsasama ng Shizuku API, biometrics, at awtomatikong pag-update ng alerto"
           ]
         }
       ]
