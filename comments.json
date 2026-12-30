@@ -15,7 +15,14 @@
     "light-zenith": [],
     "light-debloat": [],
     "light-apex": [],
-    "light-vanguard": [],
+    "light-vanguard": [
+      {
+        "id": "5f838b49-4f35-405a-ac27-980a80595e4d",
+        "name": "ADMIN",
+        "text": "Thank you to those of you who have trusted my LIGHT Team🙏",
+        "time": 1798627597
+      }
+    ],
     "light-repo": [
       {
         "id": "c6dfc922-825a-471e-970e-39f816a5e788",
