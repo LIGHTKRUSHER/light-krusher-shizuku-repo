@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Pemberitahuan kemas kini FCM kini menunjukkan LIGHT ikon apl Vanguard sebenar (ikon besar), ikon bar status PNG monokrom dan warna aksen jenama.",
+            "Kebenaran pemberitahuan diminta sekali pada pelancaran pertama supaya makluman keluaran baharu tidak pernah terlepas; ia masih boleh didayakan daripada Perihal.",
+            "Menambahkan butang \"Pemberitahuan Ujian\" dalam Perihal untuk mengesahkan pemberitahuan kemas kini serta-merta.",
+            "Peningkatan kebolehpercayaan pemberitahuan keluaran latar belakang dan aliran kemas kini APK terbina dalam.",
+            "Pemberitahuan kemas kini FCM kini muncul dengan ikon apl Vanguard LIGHT asal (ikon besar), ikon bar status PNG monokrom dan warna aksen jenama.",
+            "Kebenaran pemberitahuan diminta sebaik kali pertama anda membukanya supaya anda tidak terlepas sebarang maklumat keluaran baharu; masih boleh diaktifkan daripada Perihal.",
+            "Butang \"Pemberitahuan Ujian\" dalam Perihal untuk memastikan pemberitahuan kemas kini berfungsi dengan segera.",
+            "Peningkatan kebolehpercayaan pemberitahuan keluaran latar belakang dan aliran kemas kini APK terbina dalam.",
+            "Pemberitahuan kemas kini FCM menggunakan totoong LIGHT Ikon apl Vanguard (ikon besar), ikon bar status PNG monokrom, pada warna aksen jenama.",
+            "Hihingin dalam beberapa kali keizinan pemberitahuan untuk pertama kali dibuka untuk tidak menerima amaran keluaran baharu; boleh pa ring i-dayakan pada Perihal.",
+            "Tambah butang \"Pemberitahuan Ujian\" pada Perihal untuk segera mencuba pemberitahuan kemas kini.",
+            "Lebih baik kebolehpercayaan pemberitahuan keluaran latar belakang dan aliran kemas kini APK terbina dalam.",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật (ikon besar), biểu tượng thanh trạng thái PNG đắn thái thương hiệu.",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hành mới; vẫn có thể bật lại trong About.",
+            "Thêm nút \"Thử thông báo\" trong Mengenai để kiểm tra thông báo cập nhật ngay lập tức.",
+            "Cải thiện độ tin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp.",
+            "FCM 更新通知で実際の LIGHT Vanguard アプリアイコン（ラージアイコン）、モノクロPNGのステータスバーアイコン、ブランドアクセントカラーが表示されるようになりました。",
+            "初回起動時に通知権限を一度だけ要求し、新しいリリース通知を逃さないようにしました（Mengenaiからも有効化可能）。",
+            "Mengenai に「通知をテスト」ボタンを追加し、更新通知をすぐ確認できます。",
+            "バックグラウンドのリリース通知と内蔵 APK 更新フローの信頼性を向ま上。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "Menambah Pemalam Lab (Hab Plugin) pada skrin Utama: pasang pemalam ZIPs daripada mana-mana pembangun dengan customize.sh berjalan semasa pemasangan dan log terminal langsung skrin penuh.",

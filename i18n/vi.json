@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Thông báo cập nhật FCM hiện hiển thị biểu tượng ứng dụng Vanguard LIGHT thực (biểu tượng lớn), biểu tượng thanh trạng thái PNG đơn sắc và màu nhấn thương hiệu.",
+            "Quyền thông báo được yêu cầu một lần trong lần khởi chạy đầu tiên để không bao giờ bỏ lỡ thông báo phát hành mới; nó vẫn có thể được kích hoạt từ Giới thiệu.",
+            "Đã thêm nút \"Thông báo kiểm tra\" trong Giới thiệu để xác minh thông báo cập nhật ngay lập tức.",
+            "Cải thiện độ tin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp.",
+            "Thông báo cập nhật FCM hiện xuất hiện với biểu tượng ứng dụng Vanguard LIGHT ban đầu (biểu tượng lớn), biểu tượng thanh trạng thái PNG đơn sắc và màu nhấn thương hiệu.",
+            "Quyền thông báo được yêu cầu ngay lần đầu tiên bạn mở nó để bạn không bỏ lỡ bất kỳ thông tin phát hành mới nào; vẫn có thể được kích hoạt từ Giới thiệu.",
+            "Nút \"Kiểm tra thông báo\" trong Giới thiệu để đảm bảo ngay lập tức thông báo cập nhật hoạt động.",
+            "Cải thiện độ tin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp.",
+            "Thông báo cập nhật FCM ay gumagamit na ng totoong LIGHT Biểu tượng ứng dụng Vanguard (biểu tượng lớn), biểu tượng thanh trạng thái PNG đơn sắc, có màu nhấn thương hiệu.",
+            "Hihingin không thể chấp nhận được sự cho phép thông báo khi có một số trang được cung cấp cho tiếng Hin-ddi makaligtaan ang mga bagong phát hành cảnh báo; maaari pa ring i-enable sa About.",
+            "Nút \"Thông báo kiểm tra\" được thêm vào Giới thiệu về thông báo cập nhật của bạn.",
+            "Thông báo phát hành nền đáng tin cậy ở quy trình cập nhật APK tích hợp.",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật (biểu tượng lớn), biểu tượng thanh trạng thái PNG đơn sắc và biểu tượng thương hiệu màu sắc.",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ hành động phát hiện thông báo mới; vẫn có thể bật lại trong Giới thiệu.",
+            "Thêm nút \"Thử thông báo\" trong Giới thiệu để kiểm tra thông tin cập nhật thông báo ngay lập tức.",
+            "Cải thiện độ tin cậy của nền tảng phát thông báo và cập nhật luồng APK.",
+            "FCM 更新通知で実際の LIGHT Vanguard アプリアイコン（ラージアイコン）、モノクロPNGのステータスバーアイコン、ブランドアクセントカラーが表示されるようになりました。",
+            "初回起動時に通知権限を一度だけ要求し、新しいリリース通知を逃さないようにしました（Giới thiệu vềからも有効化可能）。",
+            "Giới thiệu về に 「通知をテスト」ボタンを追加し、更新通知をすぐ確認できます。",
+            "バックグラウンドのリリース通知と内蔵 APK 更新フローの信頼性を向上しました。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "Đã thêm Lab Plugin (Plugin Hub) trên Màn hình chính: cài đặt plugin ZIP từ bất kỳ nhà phát triển nào có custom.sh chạy trong khi cài đặt và nhật ký thiết bị đầu cuối trực tiếp toàn màn hình.",

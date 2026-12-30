@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "FCM update notifications now show the real LIGHT Vanguard app icon (large icon), a monochrome PNG status-bar icon, and the brand accent color.",
+            "Notification permission is requested once on first launch so new release alerts are never missed; it can still be enabled from About.",
+            "Added a \"Test Notification\" button in About to verify update notifications instantly.",
+            "Improved reliability of background release notifications and the built-in APK update flow.",
+            "Notifikasi update FCM sekarang tampil dengan ikon aplikasi LIGHT Vanguard asli (large icon), ikon status bar PNG monokrom, dan warna aksen brand.",
+            "Izin notifikasi diminta sekali saat pertama buka agar info rilis baru tidak terlewat; tetap bisa diaktifkan dari About.",
+            "Tombol \"Tes Notifikasi\" di About untuk langsung memastikan notifikasi update berfungsi.",
+            "Peningkatan keandalan notifikasi rilis latar belakang dan alur update APK bawaan.",
+            "Ang mga FCM 更新通知 ay gutagamit na ng totoong LIGHT Vanguard 應用程式圖標（大圖標），單色 PNG 狀態欄圖標，採用品牌強調色。",
+            "Hihingin nang isang beses ang 通知許可 sa unang pagbukas para Hindi makaligtaan ang mga bagong 發布警報； maaari pa 環我啟用 sa 關於。",
+            "Nagdagdag ng「測試通知」按鈕有關關於 para agad masubukan 和更新通知。",
+            "Mas pinahusay ang 可靠性 ng 內建 APK 更新流程中的後台發布通知。",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật（大圖示），biể῎᡹ ora​​got​​n a​​not​​n a​​heftn t na​​nn otn sot​​ấ và màu nhấn thương hiệu。",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hà trong 關於。",
+            "Thêm nut「Thử thông báo」trong 關於 để kiểm tra thông báo cập nhật ngay lập tức。",
+            "Cải thiện độtin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp。",
+            "FCM 更新通知で実際の LIGHT Vanguard プriaaikon（ラーヸ",
+            "初回啟動時に通知権限を短暫だけ要求し、新しいiririsu通知を逃さないようにしました（關於か有效可能。",
+            "關於に「通知をテsuto」ボタンを追加し、更新通知をすぐ確認できます。",
+            "バkkuguraウンドのoririsu通知と內蔵APK更新furoの信頼性を向上しました。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "在主畫面上新增了實驗室插件（插件中心）：安裝任何開發人員的插件 ZIP，並在安裝過程中運行customize.sh 和全螢幕即時終端日誌。",

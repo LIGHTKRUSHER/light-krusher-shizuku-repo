@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "As notificações de atualização do FCM agora mostram o ícone real do aplicativo LIGHT Vanguard (ícone grande), um ícone monocromático da barra de status PNG e a cor de destaque da marca.",
+            "A permissão de notificação é solicitada uma vez no primeiro lançamento para que alertas de novos lançamentos nunca sejam perdidos; ele ainda pode ser ativado em Sobre.",
+            "Adicionado um botão \"Notificação de teste\" em Sobre para verificar notificações de atualização instantaneamente.",
+            "Maior confiabilidade das notificações de lançamento em segundo plano e do fluxo de atualização integrado APK.",
+            "As notificações de atualização do FCM agora aparecem com o ícone original do aplicativo LIGHT Vanguard (ícone grande), ícone monocromático da barra de status PNG e cor de destaque da marca.",
+            "A permissão de notificação é solicitada na primeira vez que você o abre, para que você não perca nenhuma informação de novo lançamento; ainda pode ser ativado em Sobre.",
+            "Botão \"Notificação de teste\" em Sobre para garantir imediatamente o funcionamento das notificações de atualização.",
+            "Maior confiabilidade de notificações de lançamento em segundo plano e fluxo de atualização APK integrado.",
+            "A notificação de atualização do FCM é usada por todos LIGHT Ícone do aplicativo Vanguard (ícone grande), ícone da barra de status PNG monocromático e cor de destaque da marca.",
+            "Você precisa de uma permissão de notificação em uma mensagem para não receber novos alertas de lançamento; maaari pa ring i-enable sa About.",
+            "Adicione o botão \"Notificação de teste\" em Sobre para receber notificações de atualização novamente.",
+            "Melhore a confiabilidade das notificações de lançamento em segundo plano e do fluxo de atualização integrado APK.",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật (ícone grande), biểu tượng thanh trạng thái PNG đơn sắc e màu nhấn thương hiệu.",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hành mới; vẫn có thể bật lại trong Sobre.",
+            "O botão \"Thử thông báo\" em Sobre để kiểm tra thông báo cập nhật ngay lập tức.",
+            "Cải thiện độ tin cậy của thông báo phát hành nền e luồng cập nhật APK tích hợp.",
+            "FCM 更新通知で実際の LIGHT Vanguard アプリアイコン(ラージアイコン）、モノクロPNGのステータスバーアイコン、ブランドアクセントカラーが表示されるようになりました。",
+            "初回起動時に通知権限を一度だけ要求し、新しいリリース通知を逃さないようにしました（Sobreからも有効化可能）。",
+            "Sobre に「通知をテスト」ボタンを追加し、更新通知をすぐ確認できます。",
+            "バックグラウンドのリリース通知と内蔵 APK 更新フローの信頼性を向上しました。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "Adicionado Lab Plugin (Plugin Hub) na tela inicial: instale plugins ZIPs de qualquer desenvolvedor com customize.sh em execução durante a instalação e um log de terminal ao vivo em tela inteira.",

@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "FCM 更新通知现在显示真实的 LIGHT Vanguard 应用程序图标（大图标）、单色 PNG 状态栏图标和品牌强调色。",
+            "首次启动时会请求一次通知权限，这样就不会错过新版本的提醒；仍然可以从“关于”中启用它。",
+            "关于中添加了“测试通知”按钮，可立即验证更新通知。",
+            "提高了后台发布通知和内置 APK 更新流程的可靠性。",
+            "FCM 更新通知现在显示为原始 LIGHT Vanguard 应用程序图标（大图标）、单色 PNG 状态栏图标和品牌强调色。",
+            "第一次打开时会请求通知权限，这样您就不会错过任何新的发布信息；仍然可以从“关于”激活。",
+            "关于中的“测试通知”按钮可立即确保更新通知正常工作。",
+            "提高了后台发布通知和内置 APK 更新流程的可靠性。",
+            "Ang mga FCM 更新通知 ay gutagamit na ng totoong LIGHT Vanguard 应用程序图标（大图标），单色 PNG 状态栏图标，采用品牌强调色。",
+            "Hihingin nang isang beses ang 通知许可 sa unang pagbukas para Hindi makaligtaan ang mga bagong 发布警报； maaari pa 环我启用 sa 关于。",
+            "Nagdagdag ng“测试通知”按钮有关关于 para agad masubukan 和更新通知。",
+            "Mas pinahusay ang 可靠性 ng 内置 APK 更新流程中的后台发布通知。",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật（大图标），biểu tượng Thanh trạng thái PNG đơn sắc và màu nhấn thương hiệu。",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hành mới； vẫn có thể bật lại trong 关于。",
+            "Thêm nut“Thử thông báo”trong 关于 để kiểm tra thông báo cập nhật ngay lập tức。",
+            "Cải thiện độtin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp。",
+            "FCM 更新通知で実际の LIGHT Vanguard プriaaikon（ラージaikon）、モノクロPNGのsutetasubaaikon、burandoakusentokaraが表示されるようになりました。",
+            "初回启动时に通知権限を短暂だけ要求し、新しいiririsu通知を逃さないようにしました（关于からも有效化可能）。",
+            "关于に「通知をテsuto」ボタンを追加し、更新通知をすぐ确认できます。",
+            "バkkuguraウンドのoririsu通知と内蔵APK更新furoの信頼性を向上しました。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "在主屏幕上添加了实验室插件（插件中心）：安装来自任何开发人员的插件 ZIP，并在安装过程中运行customize.sh 和全屏实时终端日志。",

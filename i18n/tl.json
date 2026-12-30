@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.7",
+          "changes": [
+            "Ipinapakita na ngayon ng mga notification sa pag-update ng FCM ang tunay na LIGHT icon ng Vanguard app (malaking icon), isang icon na status-bar ng monochrome PNG, at ang kulay ng accent ng brand.",
+            "Ang pahintulot sa pag-abiso ay hinihiling nang isang beses sa unang paglulunsad upang ang mga bagong alerto sa paglabas ay hindi kailanman napalampas; maaari pa rin itong paganahin mula sa Tungkol sa.",
+            "Nagdagdag ng button na \"Test Notification\" sa About para ma-verify agad ang mga notification sa update.",
+            "Pinahusay na pagiging maaasahan ng mga notification sa paglabas sa background at ang built-in na APK daloy ng pag-update.",
+            "Lumilitaw na ngayon ang mga notification sa pag-update ng FCM kasama ang orihinal na LIGHT icon ng Vanguard app (malaking icon), icon ng status bar ng monochrome PNG, at kulay ng accent ng brand.",
+            "Humihingi ng pahintulot sa pag-abiso sa sandaling buksan mo ito upang hindi ka makaligtaan ng anumang bagong impormasyon sa paglabas; maaari pa ring i-activate mula sa Tungkol sa.",
+            "Button na \"Test Notification\" sa About para matiyak agad na gumagana ang mga notification sa pag-update.",
+            "Pinahusay na pagiging maaasahan ng mga notification sa paglabas sa background at built-in na APK daloy ng pag-update.",
+            "Ang mga FCM update notification ay gumagamit ng totoong LIGHT Vanguard app icon (large icon), monochrome PNG status-bar icon, at brand accent color.",
+            "Hihingin nang isang beses ang notification permission sa unang pagbukas para hindi makaligtaan ang mga bagong release alert; maaari pa ring i-enable sa About.",
+            "Nagdagdag ng \"Test Notification\" button sa About para masubukan agad ang update notifications.",
+            "Mas pinahusay ang reliability ng background release notifications at built-in APK update flow.",
+            "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật (malaking icon), biểu tượng thanh trạng thái PNG sấn thái thương hiệu.",
+            "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hành mới; vẫn có thể bật lại trong Tungkol sa.",
+            "Thêm nút \"Thử thông báo\" trong Tungkol sa để kiểm tra thông báo cập nhật ngay lập tức.",
+            "Cải thiện độ tin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp.",
+            "FCM 更新通知で実際の LIGHT Vanguard アプリアイコン（ラージアイコン）、モノクロPNGのステータスバーアイコン、ブランドアクセントカラーが表示されるようになりました。",
+            "初回起動時に通知権限を一度だけ要求し、新しいリリース通知を逃さないようにしました（Tungkol saからも有効化可能）。",
+            "Tungkol sa に「通知をテスト」ボタンを追加し、更新通知をすぐ確認できます。",
+            "バックグラウンドのリリース通知と内蔵 APK 更新フローの信頼性をしま上。"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "changes": [
             "Nagdagdag ng Lab Plugin (Plugin Hub) sa Home screen: i-install ang plugin ZIPs mula sa anumang developer na may customize.sh na tumatakbo habang nag-i-install at isang full-screen na live na terminal log.",

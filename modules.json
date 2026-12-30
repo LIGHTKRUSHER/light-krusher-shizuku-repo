@@ -469,11 +469,11 @@
       "shizuku",
       "tools"
     ],
-    "version": "v1.0.6",
+    "version": "v1.0.7",
     "subtitle": "Shizuku Control & Updater",
     "description": "Aplikasi Android dengan kontrol berbasis Shizuku, Shell Terminal, Game Lab, dan update checker bawaan. Mendukung Android 8.0+ dengan lokalisasi 9 bahasa.",
     "author": "LIGHT Krusher",
-    "size": "16.7 MB",
+    "size": "17.0 MB",
     "updated": "2026-12-30",
     "requires": "Android 8+ · Shizuku",
     "tags": [
@@ -483,6 +483,32 @@
     ],
     "file": "./downloads/LIGHT-Vanguard.apk",
     "changelog": [
+      {
+        "version": "v1.0.7",
+        "date": "2026-12-30",
+        "changes": [
+          "FCM update notifications now show the real LIGHT Vanguard app icon (large icon), a monochrome PNG status-bar icon, and the brand accent color.",
+          "Notification permission is requested once on first launch so new release alerts are never missed; it can still be enabled from About.",
+          "Added a \"Test Notification\" button in About to verify update notifications instantly.",
+          "Improved reliability of background release notifications and the built-in APK update flow.",
+          "Notifikasi update FCM sekarang tampil dengan ikon aplikasi LIGHT Vanguard asli (large icon), ikon status bar PNG monokrom, dan warna aksen brand.",
+          "Izin notifikasi diminta sekali saat pertama buka agar info rilis baru tidak terlewat; tetap bisa diaktifkan dari About.",
+          "Tombol \"Tes Notifikasi\" di About untuk langsung memastikan notifikasi update berfungsi.",
+          "Peningkatan keandalan notifikasi rilis latar belakang dan alur update APK bawaan.",
+          "Ang mga FCM update notification ay gumagamit na ng totoong LIGHT Vanguard app icon (large icon), monochrome PNG status-bar icon, at brand accent color.",
+          "Hihingin nang isang beses ang notification permission sa unang pagbukas para hindi makaligtaan ang mga bagong release alert; maaari pa ring i-enable sa About.",
+          "Nagdagdag ng \"Test Notification\" button sa About para agad masubukan ang update notifications.",
+          "Mas pinahusay ang reliability ng background release notifications at built-in APK update flow.",
+          "Thông báo cập nhật FCM giờ hiển thị biểu tượng ứng dụng LIGHT Vanguard thật (large icon), biểu tượng thanh trạng thái PNG đơn sắc và màu nhấn thương hiệu.",
+          "Quyền thông báo được hỏi một lần khi mở lần đầu để không bỏ lỡ thông báo phát hành mới; vẫn có thể bật lại trong About.",
+          "Thêm nút \"Thử thông báo\" trong About để kiểm tra thông báo cập nhật ngay lập tức.",
+          "Cải thiện độ tin cậy của thông báo phát hành nền và luồng cập nhật APK tích hợp.",
+          "FCM 更新通知で実際の LIGHT Vanguard アプリアイコン（ラージアイコン）、モノクロ PNG のステータスバーアイコン、ブランドアクセントカラーが表示されるようになりました。",
+          "初回起動時に通知権限を一度だけ要求し、新しいリリース通知を逃さないようにしました（About からも有効化可能）。",
+          "About に「通知をテスト」ボタンを追加し、更新通知をすぐ確認できます。",
+          "バックグラウンドのリリース通知と内蔵 APK 更新フローの信頼性を向上しました。"
+        ]
+      },
       {
         "version": "v1.0.6",
         "date": "2026-12-30",
