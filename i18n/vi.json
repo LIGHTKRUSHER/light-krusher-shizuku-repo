@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "Đã thêm Lab Plugin (Plugin Hub) trên Màn hình chính: cài đặt plugin ZIP từ bất kỳ nhà phát triển nào có custom.sh chạy trong khi cài đặt và nhật ký thiết bị đầu cuối trực tiếp toàn màn hình.",
+            "Điều khiển plugin: bật/tắt, hành động, kích hoạt lại (post-fs-data + dịch vụ), gỡ cài đặt và kiểu AxManager toàn màn hình WebUI với cầu nối ksu/Axeron.",
+            "Phím tắt \"Vanguard Plugins\" được ghim với biểu tượng riêng sẽ mở Trình quản lý plugin độc lập.",
+            "Cải thiện bản địa hóa trên 9 ngôn ngữ.",
+            "Đã thêm Phòng thí nghiệm plugin (Trung tâm plugin) trên Trang chủ: cài đặt plugin ZIP từ bất kỳ nhà phát triển nào, custom.sh chạy khi cài đặt với nhật ký thiết bị đầu cuối trực tiếp toàn màn hình.",
+            "Điều khiển plugin: bật/tắt, hành động, kích hoạt lại (post-fs-data + dịch vụ), xóa và WebUI toàn màn hình ala AxManager với cầu nối ksu/Axeron.",
+            "Phím tắt \"Plugin Vanguard\" với biểu tượng riêng sẽ mở Trình quản lý plugin riêng.",
+            "Cải thiện bản địa hóa của 9 ngôn ngữ.",
+            "Nagdagdag ng Lab Plugin (Plugin Hub) trên Màn hình chính: mag-install ng plugin ZIP mula sa kahit anong nhà phát triển, tumatakbo ang tùy chỉnh.sh đã hoàn tất cài đặt với nhật ký thiết bị đầu cuối trực tiếp toàn màn hình.",
+            "Plugin điều khiển Mga: bật/tắt, hành động, kích hoạt lại (post-fs-data + dịch vụ), gỡ cài đặt, ở toàn màn hình với WebUI và parang AxManager với cầu nối ksu/Axeron.",
+            "Nút tắt của phím tắt \"Vanguard Plugins\" với biểu tượng nổi bật được tìm thấy trong Trình quản lý plugin độc lập.",
+            "Định vị bản địa hóa theo cách thứ 9.",
+            "Thêm Lab Plugin (Plugin Hub). toàn màn hình.",
+            "Các tính năng của plugin: bật/tắt, hành động, kích hoạt lại (post-fs-data + dịch vụ), cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron.",
+            "Tìm \"Plugin Vanguard\" được ghi bằng biểu tượng mở Trình quản lý plugin độc lập.",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+            "Phòng thí nghiệm plugin (Trung tâm plugin)を追加:任意の開発者のZIPプラグインをインストールでき、customize.s h.",
+            "AxManager風フルスクリーン WebUI。",
+            "を開けます。",
+            "9 言語のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Đã nâng cấp lên Android Plugin cho Gradle 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 và Compose BOM 2026.12.00.",

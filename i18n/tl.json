@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "Nagdagdag ng Lab Plugin (Plugin Hub) sa Home screen: i-install ang plugin ZIPs mula sa anumang developer na may customize.sh na tumatakbo habang nag-i-install at isang full-screen na live na terminal log.",
+            "Mga kontrol sa plugin: paganahin/paganahin, pagkilos, muling pag-apoy (post-fs-data + serbisyo), pag-uninstall, at full-screen na AxManager-style WebUI na may mga ksu/Axeron bridges.",
+            "Ang naka-pin na shortcut na \"Vanguard Plugin\" na may sarili nitong icon ay nagbubukas ng standalone na Plugin Manager.",
+            "Pinahusay na lokalisasyon sa 9 na wika.",
+            "Idinagdag ang Plugin Lab (Plugin Hub) sa Home: i-install ang ZIP mga plugin mula sa anumang developer, tumatakbo ang customize.sh sa pag-install na may full screen na live na terminal log.",
+            "Mga kontrol sa plugin: paganahin/huwag paganahin, pagkilos, muling pagsiklab (post-fs-data + serbisyo), tanggalin, at WebUI full-screen ala AxManager na may ksu/Axeron bridge.",
+            "Ang shortcut na \"Vanguard Plugin\" na may sariling icon ay nagbubukas ng hiwalay na Plugin Manager.",
+            "Pinahusay na lokalisasyon ng 9 na wika.",
+            "Nagdagdag ng Lab Plugin (Plugin Hub) sa Home screen: mag-install ng plugin ZIP mula sa kahit anong developer, tumatakbo ang customize.sh finished install na may full-screen live terminal log.",
+            "Mga control ng plugin: enable/disable, action, re-ignite (post-fs-data + service), uninstall, at full-screen na WebUI na parang AxManager na may ksu/Axeron bridges.",
+            "Naka-pin na \"Vanguard Plugins\" shortcut na may sariling icon na nagbubukas ng standalone Plugin Manager.",
+            "Pinabuting localization sa 9 na wika.",
+            "Plugin ng Thêm Lab (Plugin Hub). toàn manàn hình.",
+            "Mga feature ng plugin: bật/tắt, hành động, muling i-ignite (post-fs-data + service), gỡ cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron.",
+            "Hanapin ang \"Vanguard Plugin\" được ghim với biểu tượng riêng mở Plugin Manager độc lập.",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+            "ホーム画面に Plugin Lab（Plugin Hub）を追加：任意の開発者のZIPプラグインをインストールでき、customize.s hがインストール時に実行され、全画面のライブログを表示します。",
+            "プラグイン操作：有効/無効、アクション、re-ignite（post-fs-data + service）、削除、ksu/AxeronヘリAxManager 風フルスクリーン WebUI.",
+            "を開けます.",
+            "9 言語のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Na-upgrade sa Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, at Compose BOM 2026.12.00.",

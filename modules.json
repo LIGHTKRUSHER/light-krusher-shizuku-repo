@@ -469,12 +469,12 @@
       "shizuku",
       "tools"
     ],
-    "version": "v1.0.5",
+    "version": "v1.0.6",
     "subtitle": "Shizuku Control & Updater",
     "description": "Aplikasi Android dengan kontrol berbasis Shizuku, Shell Terminal, Game Lab, dan update checker bawaan. Mendukung Android 8.0+ dengan lokalisasi 9 bahasa.",
     "author": "LIGHT Krusher",
-    "size": "16.2 MB",
-    "updated": "2026-12-28",
+    "size": "16.7 MB",
+    "updated": "2026-12-30",
     "requires": "Android 8+ · Shizuku",
     "tags": [
       "Shizuku",
@@ -483,6 +483,32 @@
     ],
     "file": "./downloads/LIGHT-Vanguard.apk",
     "changelog": [
+      {
+        "version": "v1.0.6",
+        "date": "2026-12-30",
+        "changes": [
+          "Added Lab Plugin (Plugin Hub) on the Home screen: install plugin ZIPs from any developer with customize.sh running during install and a full-screen live terminal log.",
+          "Plugin controls: enable/disable, action, re-ignite (post-fs-data + service), uninstall, and full-screen AxManager-style WebUI with ksu/Axeron bridges.",
+          "Pinned \"Vanguard Plugins\" shortcut with its own icon opens a standalone Plugin Manager.",
+          "Improved localization across 9 languages.",
+          "Menambahkan Lab Plugin (Plugin Hub) di Beranda: install ZIP plugin dari developer mana pun, customize.sh jalan saat install dengan log terminal live layar penuh.",
+          "Kontrol plugin: aktif/nonaktif, aksi, re-ignite (post-fs-data + service), hapus, dan WebUI full-screen ala AxManager dengan bridge ksu/Axeron.",
+          "Pintasan \"Vanguard Plugins\" dengan ikon sendiri membuka Plugin Manager terpisah.",
+          "Peningkatan lokalisasi 9 bahasa.",
+          "Nagdagdag ng Lab Plugin (Plugin Hub) sa Home screen: mag-install ng plugin ZIP mula sa kahit anong developer, tumatakbo ang customize.sh habis install na may full-screen live terminal log.",
+          "Mga kontrol ng plugin: enable/disable, action, re-ignite (post-fs-data + service), uninstall, at full-screen na WebUI na parang AxManager na may ksu/Axeron bridges.",
+          "Naka-pin na \"Vanguard Plugins\" shortcut na may sariling icon na nagbubukas ng standalone Plugin Manager.",
+          "Pinabuting localization sa 9 na wika.",
+          "Thêm Lab Plugin (Plugin Hub) trên màn hình Trang chủ: cài ZIP plugin từ bất kỳ nhà phát triển nào, customize.sh chạy khi cài với nhật ký terminal trực tiếp toàn màn hình.",
+          "Điều khiển plugin: bật/tắt, hành động, re-ignite (post-fs-data + service), gỡ cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron.",
+          "Lối tắt \"Vanguard Plugins\" được ghim với biểu tượng riêng mở Plugin Manager độc lập.",
+          "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+          "ホーム画面に Lab Plugin（Plugin Hub）を追加：任意の開発者の ZIP プラグインをインストールでき、customize.sh がインストール時に実行され、全画面のライブログを表示します。",
+          "プラグイン操作：有効/無効、アクション、re-ignite（post-fs-data + service）、削除、ksu/Axeron ブリッジ付きの AxManager 風フルスクリーン WebUI。",
+          "専用アイコンの「Vanguard Plugins」ショートカットから独立した Plugin Manager を開けます。",
+          "9 言語のローカライゼーションを改善。"
+        ]
+      },
       {
         "version": "v1.0.5",
         "date": "2026-12-28",

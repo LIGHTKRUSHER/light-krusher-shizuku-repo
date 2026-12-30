@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "Added Lab Plugin (Plugin Hub) on the Home screen: install plugin ZIPs from any developer with customize.sh running during install and a full-screen live terminal log.",
+            "Plugin controls: enable/disable, action, re-ignite (post-fs-data + service), uninstall, and full-screen AxManager-style WebUI with ksu/Axeron bridges.",
+            "Pinned \"Vanguard Plugins\" shortcut with its own icon opens a standalone Plugin Manager.",
+            "Improved localization across 9 languages.",
+            "Added Plugin Lab (Plugin Hub) on Home: install ZIP plugins from any developer, customize.sh runs on install with full screen live terminal log.",
+            "Plugin controls: enable/disable, action, re-ignite (post-fs-data + service), delete, and WebUI full-screen ala AxManager with ksu/Axeron bridge.",
+            "The \"Vanguard Plugins\" shortcut with its own icon opens a separate Plugin Manager.",
+            "Improved localization of 9 languages.",
+            "Nagdagdag ng Lab Plugin (Plugin Hub) sa Home screen: mag-install ng plugin ZIP mula sa kahit anong developer, tumatakbo ang customize.sh finished install na may full-screen live terminal log.",
+            "Mga control ng plugin: enable/disable, action, re-ignite (post-fs-data + service), uninstall, at full-screen na WebUI na parang AxManager na may ksu/Axeron bridges.",
+            "Naka-pin na \"Vanguard Plugins\" shortcut na may sariling icon na nagbubukas ng standalone Plugin Manager.",
+            "Pinabuting localization sa 9 na wika.",
+            "Thêm Lab Plugin (Plugin Hub). toàn manàn hình.",
+            "Plugin features: bật/tắt, hành động, re-ignite (post-fs-data + service), gỡ cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron.",
+            "Find \"Vanguard Plugins\" được ghim với biểu tượng riêng mở Plugin Manager độc lập.",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+            "ホーム画面に Plugin Lab（Plugin Hub）を追加：任意の開発者の ZIPプラグインをインストールでき、customize.shがインストール時に実行され、全画面のライブログを表示します。",
+            "プラグイン操作：有効/無効、アクション、re-ignite（post-fs-data + service）、削除、ksu/Axeronブリッジ付きの AxManager 風フルスクリーン WebUI。",
+            "を開けます。",
+            "9 言語のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Upgraded to Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0, and Compose BOM 2026.12.00.",

@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "Menambah Pemalam Lab (Hab Plugin) pada skrin Utama: pasang pemalam ZIPs daripada mana-mana pembangun dengan customize.sh berjalan semasa pemasangan dan log terminal langsung skrin penuh.",
+            "Kawalan pemalam: dayakan/lumpuhkan, tindakan, nyalakan semula (pasca-fs-data + perkhidmatan), nyahpasang dan skrin penuh AxManager-gaya WebUI dengan jambatan ksu/Axeron.",
+            "Pintasan \"Vanguard Plugins\" yang disematkan dengan ikonnya sendiri membuka Pengurus Pemalam kendiri.",
+            "Penyetempatan dipertingkat merentas 9 bahasa.",
+            "Menambahkan Plugin Lab (Plugin Hub) pada Laman Utama: pasang ZIP pemalam daripada mana-mana pembangun, customize.sh berjalan pada pemasangan dengan log terminal langsung skrin penuh.",
+            "Kawalan pemalam: dayakan/dayakan, tindakan, nyalakan semula (perkhidmatan + pasca-fs-data), padam dan WebUI ala skrin penuh AxManager dengan jambatan ksu/Axeron.",
+            "Pintasan \"Vanguard Plugins\" dengan ikonnya sendiri membuka Pengurus Plugin yang berasingan.",
+            "Penyetempatan 9 bahasa dipertingkat.",
+            "Menambah Pemalam Lab (Hab Plugin) pada Skrin utama: memasang pemalam ZIP daripada apa-apa pemaju, menjalankan customize.sh selesai memasang dengan log terminal langsung skrin penuh.",
+            "Kawalan pemalam: dayakan/lumpuhkan, tindakan, nyalakan semula (pasca-fs-data + perkhidmatan), nyahpasang, pada skrin penuh WebUI seperti AxManager dengan jambatan ksu/Axeron.",
+            "Pinkan pintasan \"Vanguard Plugins\" dengan ikon sendiri yang membuka Pengurus Pemalam kendiri.",
+            "Pinabut penyetempatan pada 9 bahasa.",
+            "Pemalam Thêm Lab (Hab Plugin). toàn manàn hình.",
+            "Ciri pemalam: bật/tắt, hành động, nyalakan semula (post-fs-data + service), gỡ cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron",
+            "Cari \"Vanguard Plugins\" được ghim với biểu tượng riêng mở Plugin Manager độc lập.",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+            "ホーム画面に Plugin Lab（Plugin Hub）を追加：任意の開発者のZIPプラグインをインストールでき、customize.s hがインストール時に実行され、全画面のライブログを表示します。",
+            "プラグイン操作：有効/無効、アクション、re-ignite（post-fs-data + service）、削除、ksu/AxeronヘなAxManager 風フルスクリーン WebUI.",
+            "を開けます。",
+            "9 言語のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Dinaik taraf kepada Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 dan Compose BOM 2026.12.00.",

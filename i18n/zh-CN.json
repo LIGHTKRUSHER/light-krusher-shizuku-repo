@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "在主屏幕上添加了实验室插件（插件中心）：安装来自任何开发人员的插件 ZIP，并在安装过程中运行customize.sh 和全屏实时终端日志。",
+            "插件控件：启用/禁用、操作、重新启动（后文件系统数据 + 服务）、卸载以及带有 ksu/Axeron 桥的全屏 AxManager 样式 WebUI。",
+            "固定的“Vanguard Plugins”快捷方式及其自己的图标将打开一个独立的插件管理器。",
+            "改进了 9 种语言的本地化。",
+            "在主页上添加了插件实验室（插件中心）：安装来自任何开发人员的 ZIP 插件，customize.sh 在安装时运行并带有全屏实时终端日志。",
+            "插件控件：启用/禁用、操作、重新启动（后文件系统数据 + 服务）、删除以及带有 ksu/Axeron 桥的 WebUI 全屏 ala AxManager。",
+            "带有自己图标的“Vanguard Plugins”快捷方式会打开一个单独的插件管理器。",
+            "改进了 9 种语言的本地化。",
+            "Nagdagdag ng 实验室插件（插件中心）sa 主屏幕：mag-install ng 插件 ZIP mula sa kahit anong 开发人员，tumatakbo ang custom.sh 完成安装，可能会全屏实时终端日志。",
+            "Mga control ng 插件：启用/禁用、操作、重新点燃（后文件系统数据 + 服务）、卸载、全屏 na WebUI na parang AxManager na 可能 ksu/Axeron 桥。",
+            "Naka-pin 是“Vanguard Plugins”快捷方式，可能是 sariling 图标，nagbubukas ng 独立插件管理器。",
+            "Pinabuting 本地化 sa 9 na wika。",
+            "Thêm Lab 插件（插件中心）。 toàn manàn hình。",
+            "插件功能：bật/tắt、hành động、重新点燃（后FS数据+服务）、gỡ cài đặt và WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron。",
+            "找到“Vanguard Plugins”并打开插件管理器。",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ。",
+            "ホーム画面に Plugin Lab（Plugin Hub）を追加：任意の开発者のZIPプラグインをインストールでき、customize.shがインストール时に実行され、全画面のライブログを表示します。",
+            "プラグイン操作：有效/无效、akushon、re-ignite（后fs数据+服务）、削除、ksu/Axeronブritジ付きの AxManager 风furusukurin WebUI。",
+            "を开けます。",
+            "9言语のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "升级到 Android Gradle 插件 9.5.3、Gradle 9.6.1、Kotlin 2.5.0 和 Compose BOM 2026.12.00。",

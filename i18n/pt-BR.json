@@ -352,6 +352,31 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.6",
+          "changes": [
+            "Adicionado Lab Plugin (Plugin Hub) na tela inicial: instale plugins ZIPs de qualquer desenvolvedor com customize.sh em execução durante a instalação e um log de terminal ao vivo em tela inteira.",
+            "Controles de plug-in: ativar/desativar, ação, reativar (post-fs-data + serviço), desinstalar e estilo AxManager de tela inteira WebUI com pontes ksu/Axeron.",
+            "O atalho \"Vanguard Plugins\" fixado com seu próprio ícone abre um gerenciador de plug-ins independente.",
+            "Localização aprimorada em 9 idiomas.",
+            "Adicionado Plugin Lab (Plugin Hub) na página inicial: instale ZIP plug-ins de qualquer desenvolvedor, personalize.sh é executado na instalação com log de terminal ao vivo em tela cheia.",
+            "Controles de plug-in: ativar/desativar, ação, reativar (post-fs-data + serviço), excluir e WebUI tela cheia ala AxManager com ponte ksu/Axeron.",
+            "O atalho \"Vanguard Plugins\" com seu próprio ícone abre um Gerenciador de Plugins separado.",
+            "Localização aprimorada de 9 idiomas.",
+            "Adicionando Lab Plugin (Plugin Hub) na tela inicial: instale o plugin ZIP de qualquer desenvolvedor, selecione o customize.sh instalação concluída com log de terminal ao vivo em tela cheia.",
+            "Controle de plugin: ativar/desativar, ação, reativar (pós-fs-data + serviço), desinstalar, em tela cheia em WebUI para AxManager com pontes ksu/Axeron.",
+            "Insira o atalho \"Vanguard Plugins\" com o mesmo ícone que contém o Gerenciador de Plugins autônomo.",
+            "Aprimorando localização em 9 na Wiki.",
+            "Plug-in do Thêm Lab (Plugin Hub). toàn manàn hình.",
+            "Recursos do plug-in: bật/tắt, hành động, re-ignite (post-fs-data + service), gỡ cài đặt e WebUI toàn màn hình kiểu AxManager với cầu ksu/Axeron.",
+            "Encontre \"Plugins Vanguard\" no diretório do Gerenciador de Plug-ins.",
+            "Cải thiện bản địa hóa cho 9 ngôn ngữ.",
+            "ホーム画面に Plugin Lab（Plugin Hub）を追加：任意の開発者のZIPプラグインをインストールでき、personalizar.s hがインストール時に実行され、全画面のライブログを表示します。",
+            "プラグイン操作：有効/無効、アクション、re-ignite（post-fs-data + service）、削除、ksu/Axeronブリッジ付きの AxManager風フルスクリーン WebUI。",
+            "を開けます。",
+            "9 言語のローカライゼーションを改善。"
+          ]
+        },
+        {
           "version": "v1.0.5",
           "changes": [
             "Atualizado para Android Gradle Plugin 9.5.3, Gradle 9.6.1, Kotlin 2.5.0 e Compose BOM 2026.12.00.",
