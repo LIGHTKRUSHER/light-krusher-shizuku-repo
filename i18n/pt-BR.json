@@ -453,25 +453,6 @@
       ],
       "changelog": [
         {
-          "version": "v1.0.13",
-          "changes": [
-            "Catálogo de módulos ao vivo sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline, pesquisa e guias de categoria",
-            "Estatísticas de download de versões totais e por módulo do GitHub, incluindo APK, ZIP e ativos HTML",
-            "Folha de detalhes do módulo com changelog, galeria de capturas de tela com visualização em tela cheia, informações do dispositivo e selo de compatibilidade",
-            "Downloader com pausa/retomar/cancelar, fila de download e verificação de soma de verificação SHA-256 de streaming",
-            "Detecção de módulo instalado com emblemas de atualização e verificações de compatibilidade de dispositivos (Android, RAM, Shizuku, root)",
-            "Favoritos, pacotes predefinidos (Gaming Starter, Daily e bateria) e classificação (mais recente, mais baixado, nome, tamanho)",
-            "Feed de novidades, histórico de download e compartilhamento via link direto lightrepo://module/<id> e URL do site",
-            "Banner de autoatualização, além de verificação de atualização em segundo plano de 12 horas com WorkManager (somente opção Wi-Fi) e notificações do FCM mostrando o ícone real do aplicativo",
-            "Notificações push FCM por módulo (inglês) com nome/versão do módulo, ícone real do módulo, ações \"Baixar agora\" (inicia o download) e \"Ver detalhes\", além de uma alternância de configurações",
-            "Comentários por módulo com seção recolhível Mostrar/Ocultar, apelido + formulário de comentários, entrega ntfy ao vivo e arquivamento automático no catálogo do site",
-            "Seletor de idioma no aplicativo com 9 localidades: inglês, indonésio, vietnamita, filipino, chinês simplificado, chinês tradicional, português do Brasil, japonês e malaio",
-            "Conteúdo do catálogo traduzido automaticamente sempre que um novo módulo entra no catálogo, com cache offline por idioma",
-            "Ícones de módulos reais carregados do catálogo oficial com substituto automático para crachás",
-            "Interface nativa do Compose Material 3 neon escuro ciano/violeta (sem HTML/WebView)"
-          ]
-        },
-        {
           "version": "v1.0.12",
           "changes": [
             "Catálogo de módulos ao vivo sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline, pesquisa e guias de categoria",
@@ -539,6 +520,22 @@
             "Seletor de idioma no aplicativo com 9 localidades: inglês, indonésio, vietnamita, filipino, chinês simplificado, chinês tradicional, português do Brasil, japonês e malaio",
             "Conteúdo do catálogo traduzido automaticamente sempre que um novo módulo entra no catálogo, com cache offline por idioma",
             "Ícones de módulos reais carregados do catálogo oficial com substituto automático para crachás",
+            "Interface nativa do Compose Material 3 neon escuro ciano/violeta (sem HTML/WebView)"
+          ]
+        },
+        {
+          "version": "v1.0.8",
+          "changes": [
+            "Catálogo de módulos ao vivo sincronizado do catálogo oficial do LIGHT Krusher Shizuku Repo, com cache offline, pesquisa e guias de categoria",
+            "Estatísticas de download de versões totais e por módulo do GitHub, incluindo APK, ZIP e ativos HTML",
+            "Folha de detalhes do módulo com changelog, galeria de capturas de tela com visualização em tela cheia, informações do dispositivo e selo de compatibilidade",
+            "Downloader com pausa/retomar/cancelar, fila de download e verificação de soma de verificação SHA-256 de streaming",
+            "Detecção de módulo instalado com emblemas de atualização e verificações de compatibilidade de dispositivos (Android, RAM, Shizuku, root)",
+            "Favoritos, pacotes predefinidos (Gaming Starter, Daily e bateria) e classificação (mais recente, mais baixado, nome, tamanho)",
+            "Feed de novidades, histórico de download e compartilhamento via link direto lightrepo://module/<id> e URL do site",
+            "Banner de autoatualização mais verificação de atualização em segundo plano de 12 horas com WorkManager (somente opção Wi-Fi) e notificações do FCM",
+            "Seletor de idioma no aplicativo com 9 localidades: inglês, indonésio, vietnamita, filipino, chinês simplificado, chinês tradicional, português do Brasil, japonês e malaio",
+            "Conteúdo do catálogo traduzido automaticamente sempre que um novo módulo entra no catálogo, com cache offline por idioma",
             "Interface nativa do Compose Material 3 neon escuro ciano/violeta (sem HTML/WebView)"
           ]
         }

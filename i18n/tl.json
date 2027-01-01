@@ -453,25 +453,6 @@
       ],
       "changelog": [
         {
-          "version": "v1.0.13",
-          "changes": [
-            "Live na module catalog na naka-sync mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache, paghahanap, at mga tab ng kategorya",
-            "Kabuuan at bawat-module GitHub Releases download statistics, kabilang ang APK, ZIP, at HTML asset",
-            "Detalye sheet ng module na may changelog, screenshot gallery na may fullscreen preview, impormasyon ng device, at compatibility badge",
-            "Downloader na may pause/resume/cancel, download queue, at streaming SHA-256 checksum verification",
-            "Pag-detect ng naka-install na module na may mga update na badge at mga pagsusuri sa compatibility ng device (Android, RAM, Shizuku, root)",
-            "Mga paborito, preset na pack (Gaming Starter, Daily at Baterya), at pag-uuri (pinakabago, pinakana-download, pangalan, laki)",
-            "Ano ang Bagong feed, kasaysayan ng pag-download, at ibahagi sa pamamagitan ng malalim na link lightrepo://module/<id> at URL ng site",
-            "Self-update na banner at 12 oras na pagsusuri sa pag-update sa background gamit ang WorkManager (Wi-Fi lang na opsyon) at mga notification ng FCM na nagpapakita ng totoong icon ng app",
-            "Mga push notification sa bawat module ng FCM (Ingles) na may pangalan/bersyon ng module, icon ng tunay na module, \"I-download ngayon\" (magsisimulang mag-download) at mga aksyong \"Tingnan ang mga detalye,\" kasama ang toggle ng Mga Setting",
-            "Mga komento sa bawat module na may Ipakita/Itago ang nati-collaps na seksyon, palayaw + form ng komento, live na paghahatid ng ntfy, at awtomatikong pag-archive sa catalog ng site",
-            "In-app na tagapili ng wika na may 9 na lokal: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, at Malay",
-            "Awtomatikong isinasalin ang nilalaman ng Catalog sa tuwing may bagong module na papasok sa catalog, na may per-language na offline na cache",
-            "Mga tunay na icon ng module na na-load mula sa opisyal na catalog na may awtomatikong letter-badge fallback",
-            "Native dark neon cyan/violet Compose Material 3 interface (walang HTML/WebView)"
-          ]
-        },
-        {
           "version": "v1.0.12",
           "changes": [
             "Live na module catalog na naka-sync mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache, paghahanap, at mga tab ng kategorya",
@@ -539,6 +520,22 @@
             "In-app na tagapili ng wika na may 9 na lokal: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, at Malay",
             "Awtomatikong isinasalin ang nilalaman ng Catalog sa tuwing may bagong module na papasok sa catalog, na may per-language na offline na cache",
             "Mga tunay na icon ng module na na-load mula sa opisyal na catalog na may awtomatikong letter-badge fallback",
+            "Native dark neon cyan/violet Compose Material 3 interface (walang HTML/WebView)"
+          ]
+        },
+        {
+          "version": "v1.0.8",
+          "changes": [
+            "Live na module catalog na naka-sync mula sa opisyal na LIGHT Krusher Shizuku Repo catalog, na may offline na cache, paghahanap, at mga tab ng kategorya",
+            "Kabuuan at bawat-module GitHub Releases download statistics, kabilang ang APK, ZIP, at HTML asset",
+            "Detalye sheet ng module na may changelog, screenshot gallery na may fullscreen preview, impormasyon ng device, at compatibility badge",
+            "Downloader na may pause/resume/cancel, download queue, at streaming SHA-256 checksum verification",
+            "Pag-detect ng naka-install na module na may mga update na badge at mga pagsusuri sa compatibility ng device (Android, RAM, Shizuku, root)",
+            "Mga paborito, preset na pack (Gaming Starter, Daily at Baterya), at pag-uuri (pinakabago, pinakana-download, pangalan, laki)",
+            "Ano ang Bagong feed, kasaysayan ng pag-download, at ibahagi sa pamamagitan ng malalim na link lightrepo://module/<id> at URL ng site",
+            "Self-update na banner at 12-hour background update check gamit ang WorkManager (Wi-Fi lang na opsyon) at mga notification ng FCM",
+            "In-app na tagapili ng wika na may 9 na lokal: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, at Malay",
+            "Awtomatikong isinasalin ang nilalaman ng Catalog sa tuwing may bagong module na papasok sa catalog, na may per-language na offline na cache",
             "Native dark neon cyan/violet Compose Material 3 interface (walang HTML/WebView)"
           ]
         }
