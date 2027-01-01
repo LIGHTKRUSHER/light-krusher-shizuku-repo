@@ -279,6 +279,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.9",
+          "changes": [
+            "Crosshair Aim Overlay: Nako-customize na center-screen crosshair (cross, tuldok, bilog, o X) na may mga preset na kulay, center gap, laki, opacity, at target-game-only na mode sa pamamagitan ng Usage Access; iginuhit ng isang foreground overlay na serbisyo.",
+            "Gyro at Touch Input Lab: Sinusukat ang tunay na rate ng pag-update ng gyroscope at timing jitter sa loob ng 3 segundo, kasama ang isang touch test pad na nagbibilang ng mga makasaysayang sample ng MotionEvent upang matantya ang rate ng touch sampling.",
+            "Bufferbloat at Loaded-Latency Test: Sinusukat ang idle latency kasama ang latency sa ilalim ng pag-download at pag-upload ng load, throughput sa Mbps, idinagdag na latency, at isang A+ hanggang F na bufferbloat na grado.",
+            "Network Signal Inspector: Ipinapakita ang Wi-Fi SSID, RSSI, bilis ng link, at banda, kasama ang cellular carrier, uri ng network, antas ng signal, at dBm na may mga kahilingan sa on-demand na pahintulot.",
+            "Match Firewall: Lokal na VpnService firewall na humaharang sa trapiko sa network para sa bawat app maliban sa napiling target na laro at LIGHT APEX habang aktibo ang isang laban.",
+            "Gaming Auto-DND: Awtomatikong pinapagana ang Huwag Istorbohin habang ang target na laro ay nasa foreground at ibinabalik ito kapag umalis ka, gamit ang DND policy access o Shizuku.",
+            "Bawat-laro Auto Profiles: Sine-save ang kasalukuyang FPS, render scale, AA, animation scale, at mga setting ng blur para sa bawat target na laro at awtomatikong ilalapat ang mga ito kapag nagbukas ang larong iyon.",
+            "Listahan ng I-freeze: Nag-freeze ng mga napiling app gamit ang pm disable-user sa pamamagitan ng Shizuku/root habang pinapanatili ang data, naglilista ng mga frozen na app, sinusuportahan ang one-tap unfreeze, at maaaring mag-auto-unfreeze pagkatapos ng isang laban.",
+            "Auto Speed ​​​​Compile: JobScheduler job na nagpapatakbo ng speed-profile compilation habang nagcha-charge at idle tuwing 6 na oras, muling nagko-compile pagkatapos ng update sa laro, at sumusuporta sa manual run at reset.",
+            "Config Export / Import: Bina-back up at nire-restore ang lahat ng kagustuhan sa app, profile, profile sa bawat laro, tuner mark, at listahan ng freeze bilang JSON na file sa pamamagitan ng system file picker.",
+            "Shizuku Health Guard: Background watchdog na nakakakita kung kailan huminto ang Shizuku, nagpo-post ng mataas na priyoridad na notification na may mga aksyong OPEN SHIZUKU at OPEN APEX, at maaaring muling ilapat ang naka-save na profile sa pagbawi.",
+            "Limitasyon sa Pagsingil sa Pag-aalaga ng Baterya [ROOT]: Root-lamang na slider ng limitasyon sa pagsingil (60-100%) sa SYSTEM > THERMAL na nagsusulat ng karaniwang charge_control_end_threshold sysfs node, na may malinaw na naka-lock na notice sa non-root na mga device.",
+            "Pindutin ang Sampling Boost [ROOT]: Bagong root-tanging tuner function #61 sa grupong ROOT GPU & HARDWARE; Ang APEX Tuner ay mayroon na ngayong 61 function (50 non-root + 11 root).",
+            "Mag-apply at I-verify + Crash-Safe Restore Guard: Ang bawat setting/prop write ay binabasa pagkatapos mag-apply at repona-rate bilang \"inilapat at na-verify\" o \"walang epekto\"; unang na-snapshot ang mga orihinal na value, na may crash auto-recovery, boot-time restore, in-app RESTORE DEFAULT SYSTEM rollback, at patuloy na RESTORE ALL notification action.",
+            "Ping & Jitter Test (War Net): Bagong TCP latency diagnostic sa TOOLS › NETWORK na may Cloudflare/Google/Quad9 preset o custom na host:port, live na progress, min/avg/max latency, jitter, packet loss, at isang hatol na may kalidad ng koneksyon.",
+            "Quick Settings Tile \"APEX BOOST\": Ilapat ang iyong naka-save na Baterya, Balanse, o Maximum na profile (Hz lock, FPS cap, render scale, AA, engine config) mula mismo sa notification panel, na may live na profile/Hz subtitle at Shizuku/root status feedback.",
+            "Mga shortcut sa profile sa home screen: Ang mga shortcut ng Baterya (60Hz), Balanse (90Hz), at Maximum (120Hz + FXAA) ay dynamic na nakarehistro at maaaring i-pin sa home screen mula sa GAME › TARGET; Ang pag-tap sa isa ay naglulunsad ng LIGHT APEX at inilalapat kaagad ang profile na iyon.",
+            "APEX Tuner — Kategorya 1 (60 function): Bagong TUNER tab na may 60 registry-driven na function sa Game Mode, Driver at Overlay, Power & Policy, SF/HWUI/EGL, at ROOT GPU Props — bawat isa ay may apply/reset, per-game active state, Reset Group, at Reset All Tuner.",
+            "Awtomatikong root pag-detect at pag-lock: Awtomatikong nakikita ang root at pinapanatili ang 10 root-lamang GPU na props na naka-lock gamit ang isang ROOT badge sa non-root na device, habang tumatakbo ang 50 non-root function sa Shizuku/ADB.",
+            "Changelog in update dialog: I-update ang mga notification at ang in-app na update dialog ay nagpapakita na ngayon ng release na mataaslights bago mag-download."
+          ]
+        },
+        {
           "version": "v7.8",
           "changes": [
             "Mag-apply at I-verify + Crash-Safe Restore Guard: Ang bawat setting/prop write ay binabasa pagkatapos mag-apply at repona-rate bilang \"inilapat at na-verify\" o \"walang epekto\"; unang na-snapshot ang mga orihinal na value, na may crash auto-recovery, boot-time restore, in-app RESTORE DEFAULT SYSTEM rollback, at patuloy na RESTORE ALL notification action.",

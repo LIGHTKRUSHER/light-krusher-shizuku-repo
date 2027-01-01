@@ -279,6 +279,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.9",
+          "changes": [
+            "Tindanan Matlamat Crosshair: Crosshair skrin tengah boleh disesuaikan (silang, titik, bulatan atau X) dengan pratetap warna, jurang tengah, saiz, kelegapan dan mod permainan sasaran sahaja melalui Akses Penggunaan; dilukis oleh perkhidmatan tindanan latar depan.",
+            "Makmal Input Gyro & Sentuh: Mengukur kadar kemas kini giroskop sebenar dan jitter masa dalam 3 saat, serta pad ujian sentuh yang mengira sampel sejarah MotionEvent untuk menganggarkan kadar pensampelan sentuhan.",
+            "Ujian Bufferbloat & Loaded-Latency: Mengukur kependaman melahu ditambah kependaman di bawah beban muat turun dan muat naik, daya pemprosesan dalam Mbps, kependaman tambahan dan gred bufferbloat A+ hingga F.",
+            "Pemeriksa Isyarat Rangkaian: Menunjukkan Wi-Fi SSID, RSSI, kelajuan pautan dan jalur, serta pembawa selular, jenis rangkaian, tahap isyarat dan dBm dengan permintaan kebenaran atas permintaan.",
+            "Match Firewall: Tembok api VpnService Tempatan yang menyekat trafik rangkaian untuk setiap apl kecuali permainan sasaran yang dipilih dan LIGHT APEX semasa perlawanan sedang aktif.",
+            "Gaming Auto-DND: Dayakan Do Not Disturb secara automatik semasa permainan sasaran berada di latar depan dan memulihkannya apabila anda keluar, menggunakan akses dasar DND atau Shizuku.",
+            "Setiap permainan Auto Profiles: Menyimpan tetapan semasa FPS, skala pemaparan, AA, skala animasi dan kabur untuk setiap permainan sasaran dan menggunakannya semula secara automatik apabila permainan itu dibuka.",
+            "Bekukan Senarai: Membekukan apl terpilih dengan pm disable-user melalui Shizuku/root sambil menyimpan data, menyenaraikan apl beku, menyokong penyahbekuan sekali ketik dan boleh auto-nyahbeku selepas perlawanan.",
+            "Auto Speed ​​​​Compile: Kerja JobScheduler yang menjalankan kompilasi profil kelajuan semasa mengecas dan melahu setiap 6 jam, menyusun semula selepas kemas kini permainan dan menyokong larian dan set semula manual.",
+            "Eksport / Import Konfig: Menyandarkan dan memulihkan semua pilihan apl, profil, profil setiap permainan, tanda penala dan senarai beku sebagai fail JSON melalui pemilih fail sistem.",
+            "Shizuku Pengawal Kesihatan: Pengawal latar belakang yang mengesan apabila Shizuku berhenti, menyiarkan pemberitahuan keutamaan tinggi dengan tindakan OPEN SHIZUKU dan OPEN APEX, dan boleh menggunakan semula profil yang disimpan pada pemulihan.",
+            "Had Caj Penjagaan Bateri [ROOT]: Root-peluncur had pengecasan sahaja (60-100%) dalam SYSTEM > THERMAL yang menulis nod sysfs charge_control_end_threshold standard, dengan notis terkunci yang jelas pada peranti non-root.",
+            "Sentuh Rangsangan Pensampelan [ROOT]: Fungsi penala root sahaja #61 dalam kumpulan ROOT GPU & PERKAKASAN; APEX Tuner kini mempunyai 61 fungsi (50 non-root + 11 root).",
+            "Guna & Sahkan + Pengawal Pemulihan Selamat Ranap: Setiap tetapan/tulisan prop dibaca semula selepas memohon dan repoditakrifkan sebagai \"digunakan & disahkan\" atau \"tiada kesan\"; nilai asal diambil gambar dahulu, dengan pemulihan automatik ranap, pemulihan masa but, pengembalian semula SISTEM LALAI dalam apl dan PULIH SEMUA tindakan pemberitahuan yang berterusan.",
+            "Ujian Ping & Jitter (War Net): Diagnostik kependaman TCP baharu dalam TOOLS › NETWORK dengan pratetap Cloudflare/Google/Quad9 atau hos tersuai:port, kemajuan langsung, kependaman min/avg/maks, jitter, kehilangan paket dan keputusan kualiti sambungan.",
+            "Jubin Tetapan Pantas \"APEX BOOST\": Gunakan profil Bateri, Baki atau Maksimum anda yang disimpan (kunci Hz, penutup FPS, skala pemaparan, AA, konfigurasi enjin) terus dari panel pemberitahuan, dengan profil langsung/sari kata Hz dan maklum balas status Shizuku/root.",
+            "Pintasan profil skrin utama: Pintasan Bateri (60Hz), Baki (90Hz) dan Maksimum (120Hz + FXAA) didaftarkan secara dinamik dan boleh disematkan pada skrin utama daripada GAME › TARGET; mengetik satu melancarkan LIGHT APEX dan menggunakan profil itu serta-merta.",
+            "Penala APEX — Kategori 1 (60 fungsi): Tab TUNER baharu dengan 60 fungsi dipacu pendaftaran merentas Mod Permainan, Pemacu & Tindanan, Kuasa & Dasar, SF/HWUI/EGL dan ROOT GPU Prop — masing-masing dengan penggunaan/set semula, keadaan aktif setiap permainan, Tetapkan Semula Kumpulan dan Tetapkan Semula Semua Penala.",
+            "Pengesanan & penguncian root automatik: Mengesan root secara automatik dan memastikan 10 root-sahaja GPU prop dikunci dengan lencana ROOT pada peranti non-root, manakala fungsi 50 non-root dijalankan melalui Shizuku/ADB.",
+            "Changelog dalam dialog kemas kini: Pemberitahuan kemas kini dan dialog kemas kini dalam apl kini menunjukkan keluaran tinggilights sebelum memuat turun."
+          ]
+        },
+        {
           "version": "v7.8",
           "changes": [
             "Guna & Sahkan + Pengawal Pemulihan Selamat Ranap: Setiap tetapan/tulisan prop dibaca semula selepas memohon dan repoditakrifkan sebagai \"digunakan & disahkan\" atau \"tiada kesan\"; nilai asal diambil gambar dahulu, dengan pemulihan automatik ranap, pemulihan masa but, pengembalian semula SISTEM LALAI dalam apl dan PULIH SEMUA tindakan pemberitahuan yang berterusan.",

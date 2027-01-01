@@ -372,12 +372,12 @@
       "performance",
       "root"
     ],
-    "version": "v7.8",
+    "version": "v7.9",
     "subtitle": "APEX Tuner",
     "description": "Toolkit tuning performa dan game dengan 60 fungsi APEX Tuner: Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, dan ROOT GPU Props. 50 fungsi non-root jalan lewat Shizuku, 10 prop GPU root dikunci otomatis di perangkat non-root.",
     "author": "LIGHT Krusher",
-    "size": "12.2 MB",
-    "updated": "2026-12-27",
+    "size": "12.3 MB",
+    "updated": "2027-01-01",
     "requires": "Android 8+ · Shizuku (root opsional)",
     "tags": [
       "Tuner",
@@ -386,6 +386,32 @@
     ],
     "file": "./downloads/LIGHT-APEX.apk",
     "changelog": [
+      {
+        "version": "v7.9",
+        "date": "2027-01-01",
+        "changes": [
+          "Crosshair Aim Overlay: Customizable center-screen crosshair (cross, dot, circle, or X) with color presets, center gap, size, opacity, and target-game-only mode via Usage Access; drawn by a foreground overlay service.",
+          "Gyro & Touch Input Lab: Measures real gyroscope update rate and timing jitter in 3 seconds, plus a touch test pad that counts MotionEvent historical samples to estimate touch sampling rate.",
+          "Bufferbloat & Loaded-Latency Test: Measures idle latency plus latency under download and upload load, throughput in Mbps, added latency, and an A+ to F bufferbloat grade.",
+          "Network Signal Inspector: Shows Wi-Fi SSID, RSSI, link speed, and band, plus cellular carrier, network type, signal level, and dBm with on-demand permission requests.",
+          "Match Firewall: Local VpnService firewall that blocks network traffic for every app except the selected target game and LIGHT APEX while a match is active.",
+          "Gaming Auto-DND: Automatically enables Do Not Disturb while the target game is in the foreground and restores it when you leave, using DND policy access or Shizuku.",
+          "Per-game Auto Profiles: Saves the current FPS, render scale, AA, animation scale, and blur settings for each target game and re-applies them automatically when that game opens.",
+          "Freeze List: Freezes selected apps with pm disable-user through Shizuku/root while keeping data, lists frozen apps, supports one-tap unfreeze, and can auto-unfreeze after a match.",
+          "Auto Speed Compile: JobScheduler job that runs speed-profile compilation while charging and idle every 6 hours, recompiles after a game update, and supports manual run and reset.",
+          "Config Export / Import: Backs up and restores all app preferences, profiles, per-game profiles, tuner marks, and freeze list as a JSON file through the system file picker.",
+          "Shizuku Health Guard: Background watchdog that detects when Shizuku stops, posts a high-priority notification with OPEN SHIZUKU and OPEN APEX actions, and can re-apply the saved profile on recovery.",
+          "Battery Care Charge Limit [ROOT]: Root-only charge limit slider (60-100%) in SYSTEM > THERMAL that writes the standard charge_control_end_threshold sysfs node, with a clear locked notice on non-root devices.",
+          "Touch Sampling Boost [ROOT]: New root-only tuner function #61 in the ROOT GPU & HARDWARE group; APEX Tuner now has 61 functions (50 non-root + 11 root).",
+          "Apply & Verify + Crash-Safe Restore Guard: Every settings/prop write is read back after applying and reported as \"applied & verified\" or \"no effect\"; original values are snapshotted first, with crash auto-recovery, boot-time restore, in-app RESTORE DEFAULT SYSTEM rollback, and a persistent RESTORE ALL notification action.",
+          "Ping & Jitter Test (War Net): New TCP latency diagnostic in TOOLS › NETWORK with Cloudflare/Google/Quad9 presets or custom host:port, live progress, min/avg/max latency, jitter, packet loss, and a connection-quality verdict.",
+          "Quick Settings Tile \"APEX BOOST\": Apply your saved Battery, Balance, or Maximum profile (Hz lock, FPS cap, render scale, AA, engine config) straight from the notification panel, with live profile/Hz subtitle and Shizuku/root status feedback.",
+          "Home screen profile shortcuts: Battery (60Hz), Balance (90Hz), and Maximum (120Hz + FXAA) shortcuts are registered dynamically and can be pinned to the home screen from GAME › TARGET; tapping one launches LIGHT APEX and applies that profile immediately.",
+          "APEX Tuner — Category 1 (60 functions): New TUNER tab with 60 registry-driven functions across Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL, and ROOT GPU Props — each with apply/reset, per-game active state, Reset Group, and Reset All Tuner.",
+          "Automatic root detection & locking: Detects root automatically and keeps the 10 root-only GPU props locked with a ROOT badge on non-root devices, while the 50 non-root functions run through Shizuku/ADB.",
+          "Changelog in update dialog: Update notifications and the in-app update dialog now show release highlights before downloading."
+        ]
+      },
       {
         "version": "v7.8",
         "date": "2026-12-27",

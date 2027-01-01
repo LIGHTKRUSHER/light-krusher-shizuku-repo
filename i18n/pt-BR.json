@@ -279,6 +279,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.9",
+          "changes": [
+            "Sobreposição de mira de mira: mira personalizável na tela central (cruz, ponto, círculo ou X) com predefinições de cores, espaço central, tamanho, opacidade e modo somente jogo de destino via acesso de uso; desenhado por um serviço de sobreposição de primeiro plano.",
+            "Laboratório de entrada de giroscópio e toque: mede a taxa real de atualização do giroscópio e o jitter de tempo em 3 segundos, além de um painel de teste de toque que conta amostras históricas de MotionEvent para estimar a taxa de amostragem de toque.",
+            "Teste de Bufferbloat e Loaded-Latency: Mede a latência ociosa mais a latência sob carga de download e upload, taxa de transferência em Mbps, latência adicionada e uma nota de bufferbloat de A+ a F.",
+            "Inspetor de sinal de rede: mostra Wi-Fi SSID, RSSI, velocidade do link e banda, além de operadora de celular, tipo de rede, nível de sinal e dBm com solicitações de permissão sob demanda.",
+            "Match Firewall: Firewall VpnService local que bloqueia o tráfego de rede para todos os aplicativos, exceto o jogo alvo selecionado e LIGHT APEX enquanto uma partida está ativa.",
+            "Gaming Auto-DND: ativa automaticamente o modo Não perturbe enquanto o jogo alvo está em primeiro plano e o restaura quando você sai, usando o acesso à política DND ou Shizuku.",
+            "Auto Profiles por jogo: salva as FPS atuais, escala de renderização, AA, escala de animação e configurações de desfoque para cada jogo de destino e as reaplica automaticamente quando o jogo é aberto.",
+            "Lista de congelamento: congela aplicativos selecionados com pm desabilitar usuário por meio de Shizuku/root enquanto mantém os dados, lista aplicativos congelados, suporta descongelamento com um toque e pode descongelar automaticamente após uma partida.",
+            "Compilação automática de velocidade: trabalho JobScheduler que executa compilação de perfil de velocidade durante o carregamento e ocioso a cada 6 horas, recompila após uma atualização do jogo e suporta execução e redefinição manuais.",
+            "Exportação/importação de configuração: faz backup e restaura todas as preferências de aplicativos, perfis, perfis por jogo, marcas de sintonizador e lista congelada como um arquivo JSON por meio do seletor de arquivos do sistema.",
+            "Shizuku Health Guard: Watchdog em segundo plano que detecta quando Shizuku para, publica uma notificação de alta prioridade com ações OPEN SHIZUKU e OPEN APEX e pode reaplicar o perfil salvo na recuperação.",
+            "Limite de carga de cuidados com a bateria [ROOT]: controle deslizante de limite de carga apenas Root (60-100%) em SYSTEM > THERMAL que grava o nó sysfs charge_control_end_threshold padrão, com um aviso claro de bloqueio em non-root dispositivos.",
+            "Touch Sampling Boost [ROOT]: Nova função de sintonizador somente root nº 61 no grupo ROOT GPU & HARDWARE; O APEX Tuner agora possui 61 funções (50 non-root + 11 root).",
+            "Aplicar e verificar + Crash-Safe Restore Guard: Cada gravação de configurações/prop é lida após a aplicação e repo avaliada como \"aplicada e verificada\" ou \"sem efeito\"; os valores originais são capturados primeiro, com recuperação automática de falhas, restauração no momento da inicialização, reversão RESTORE DEFAULT SYSTEM no aplicativo e uma ação de notificação persistente RESTORE ALL.",
+            "Teste de Ping e Jitter (War Net): Novo diagnóstico de latência TCP em TOOLS › NETWORK com predefinições Cloudflare/Google/Quad9 ou host:port personalizado, progresso ao vivo, latência mínima/média/máxima, jitter, perda de pacotes e um veredicto de qualidade de conexão.",
+            "Bloco de configurações rápidas \"APEX BOOST\": aplique seu perfil salvo de bateria, equilíbrio ou máximo (bloqueio de Hz, limite FPS, escala de renderização, AA, configuração do mecanismo) diretamente do painel de notificação, com perfil ao vivo/legenda em Hz e feedback de status Shizuku/root.",
+            "Atalhos de perfil da tela inicial: os atalhos Bateria (60Hz), Balanço (90 Hz) e Máximo (120 Hz + FXAA) são registrados dinamicamente e podem ser fixados na tela inicial em GAME › TARGET; tocar em um inicia o LIGHT APEX e aplica esse perfil imediatamente.",
+            "APEX Tuner — Categoria 1 (60 funções): Nova guia TUNER com 60 funções controladas por registro em Game Mode, Driver & Overlay, Power & Policy, SF/HWUI/EGL e ROOT GPU Props — cada um com aplicação/redefinição, estado ativo por jogo, Reset Group e Reset All Tuner.",
+            "Detecção e bloqueio automático de root: Detecta root automaticamente e mantém os 10 root adereços GPU bloqueados com um emblema ROOT em non-root dispositivos, enquanto as 50 funções non-root são executadas através de Shizuku/ADB.",
+            "Log de alterações na caixa de diálogo de atualização: as notificações de atualização e a caixa de diálogo de atualização no aplicativo agora mostram o máximo de lançamentolights antes do download."
+          ]
+        },
+        {
           "version": "v7.8",
           "changes": [
             "Aplicar e verificar + Crash-Safe Restore Guard: Cada gravação de configurações/prop é lida após a aplicação e repo avaliada como \"aplicada e verificada\" ou \"sem efeito\"; os valores originais são capturados primeiro, com recuperação automática de falhas, restauração no momento da inicialização, reversão RESTORE DEFAULT SYSTEM no aplicativo e uma ação de notificação persistente RESTORE ALL.",

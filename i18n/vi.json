@@ -279,6 +279,31 @@
       ],
       "changelog": [
         {
+          "version": "v7.9",
+          "changes": [
+            "Lớp phủ mục tiêu của Crosshair: Crosshair của màn hình trung tâm có thể tùy chỉnh (chữ thập, dấu chấm, hình tròn hoặc X) với các cài đặt trước màu sắc, khoảng cách giữa, kích thước, độ mờ và chế độ chỉ dành cho trò chơi mục tiêu thông qua Quyền truy cập sử dụng; được vẽ bởi dịch vụ lớp phủ nền trước.",
+            "Phòng thí nghiệm đầu vào cảm ứng và con quay hồi chuyển: Đo tốc độ cập nhật con quay hồi chuyển thực và độ biến động thời gian trong 3 giây, cùng với bảng kiểm tra cảm ứng đếm các mẫu lịch sử MotionEvent để ước tính tốc độ lấy mẫu cảm ứng.",
+            "Kiểm tra độ trễ khi tải và Bufferbloat: Đo độ trễ không tải cộng với độ trễ khi tải xuống và tải lên, thông lượng tính bằng Mbps, độ trễ bổ sung và cấp độ đệmbloat từ A+ đến F.",
+            "Trình kiểm tra tín hiệu mạng: Hiển thị Wi-Fi SSID, RSSI, tốc độ liên kết và băng tần, cộng với sóng mang di động, loại mạng, mức tín hiệu và dBm cùng với các yêu cầu cấp phép theo yêu cầu.",
+            "Tường lửa đối sánh: Tường lửa VpnService cục bộ chặn lưu lượng mạng cho mọi ứng dụng ngoại trừ trò chơi mục tiêu đã chọn và LIGHT APEX trong khi trận đấu đang diễn ra.",
+            "Gaming Auto-DND: Tự động bật Không làm phiền khi trò chơi mục tiêu đang ở nền trước và khôi phục trò chơi đó khi bạn rời khỏi, sử dụng quyền truy cập chính sách DND hoặc Shizuku.",
+            "Auto Profiles trên mỗi trò chơi: Lưu cài đặt FPS hiện tại, tỷ lệ kết xuất, AA, tỷ lệ hoạt ảnh và độ mờ cho từng trò chơi mục tiêu và tự động áp dụng lại chúng khi trò chơi đó mở.",
+            "Danh sách đóng băng: Đóng băng các ứng dụng đã chọn với người dùng vô hiệu hóa chiều thông qua Shizuku/root trong khi vẫn giữ dữ liệu, liệt kê các ứng dụng bị đóng băng, hỗ trợ giải phóng bằng một chạm và có thể tự động hủy đóng băng sau một trận đấu.",
+            "Biên dịch tốc độ tự động: Công việc Lập lịch công việc chạy biên dịch hồ sơ tốc độ trong khi sạc và không hoạt động cứ sau 6 giờ, biên dịch lại sau khi cập nhật trò chơi, đồng thời hỗ trợ chạy và đặt lại thủ công.",
+            "Xuất / Nhập Cấu hình: Sao lưu và khôi phục tất cả tùy chọn ứng dụng, cấu hình, cấu hình mỗi trò chơi, dấu điều chỉnh và danh sách đóng băng dưới dạng tệp JSON thông qua bộ chọn tệp hệ thống.",
+            "Shizuku Health Guard: Cơ quan giám sát nền phát hiện khi Shizuku dừng, đăng thông báo có mức độ ưu tiên cao với các hành động OPEN SHIZUKU và OPEN APEX, đồng thời có thể áp dụng lại cấu hình đã lưu khi khôi phục.",
+            "Giới hạn sạc chăm sóc pin [ROOT]: Thanh trượt giới hạn sạc chỉ Root (60-100%) trong HỆ THỐNG > NHIỆT ghi nút sysfs charge_control_end_threshold tiêu chuẩn, với thông báo khóa rõ ràng trên thiết bị non-root.",
+            "Touch Sampling Boost [ROOT]: Chức năng điều chỉnh chỉ root mới #61 trong nhóm ROOT GPU & PHẦN CỨNG; APEX Tuner hiện có 61 chức năng (50 non-root + 11 root).",
+            "Áp dụng & Xác minh + Bảo vệ khôi phục an toàn khi gặp sự cố: Mọi cài đặt/ghi prop đều được đọc lại sau khi áp dụng và reported là \"đã áp dụng & xác minh\" hoặc \"không có hiệu lực\"; các giá trị ban đầu được chụp nhanh trước tiên, với tính năng tự động khôi phục khi gặp sự cố, khôi phục trong thời gian khởi động, khôi phục HỆ THỐNG MẶC ĐỊNH KHÔI PHỤC trong ứng dụng và hành động thông báo KHÔI PHỤC TẤT CẢ liên tục.",
+            "Kiểm tra Ping & Jitter (War Net): Chẩn đoán độ trễ TCP mới trong TOOLS > NETWORK với cài đặt trước Cloudflare/Google/Quad9 hoặc máy chủ: cổng tùy chỉnh, tiến trình trực tiếp, độ trễ tối thiểu/trung bình/tối đa, giật hình, mất gói và đánh giá chất lượng kết nối.",
+            "Ô cài đặt nhanh \"APEX BOOST\": Áp dụng cấu hình Pin, Số dư hoặc Tối đa đã lưu của bạn (khóa Hz, giới hạn FPS, tỷ lệ hiển thị, AA, cấu hình động cơ) ngay từ bảng thông báo, với cấu hình trực tiếp/phụ đề Hz và phản hồi trạng thái Shizuku/root.",
+            "Phím tắt cấu hình màn hình chính: Phím tắt Pin (60Hz), Cân bằng (90Hz) và Tối đa (120Hz + FXAA) được đăng ký động và có thể được ghim vào màn hình chính từ GAME > TARGET; nhấn một cái sẽ khởi chạy LIGHT APEX và áp dụng cấu hình đó ngay lập tức.",
+            "Bộ điều chỉnh APEX — Danh mục 1 (60 chức năng): Tab TUNER mới với 60 chức năng dựa trên đăng ký trong Chế độ trò chơi, Trình điều khiển & Lớp phủ, Nguồn & Chính sách, SF/HWUI/EGL và ROOT GPU Đạo cụ - mỗi chức năng có áp dụng/đặt lại, trạng thái hoạt động cho mỗi trò chơi, Nhóm đặt lại và Đặt lại tất cả bộ điều chỉnh.",
+            "Tự động phát hiện và khóa root: Tự động phát hiện root và khóa 10 đạo cụ root chỉ GPU bằng huy hiệu ROOT trên các thiết bị non-root, trong khi 50 non-root chức năng chạy qua Shizuku/ADB.",
+            "Nhật ký thay đổi trong hộp thoại cập nhật: Thông báo cập nhật và hộp thoại cập nhật trong ứng dụng hiện hiển thị mức phát hành caolight trước khi tải xuống."
+          ]
+        },
+        {
           "version": "v7.8",
           "changes": [
             "Áp dụng & Xác minh + Bảo vệ khôi phục an toàn khi gặp sự cố: Mọi cài đặt/ghi prop đều được đọc lại sau khi áp dụng và reported là \"đã áp dụng & xác minh\" hoặc \"không có hiệu lực\"; các giá trị ban đầu được chụp nhanh trước tiên, với tính năng tự động khôi phục khi gặp sự cố, khôi phục trong thời gian khởi động, khôi phục HỆ THỐNG MẶC ĐỊNH KHÔI PHỤC trong ứng dụng và hành động thông báo KHÔI PHỤC TẤT CẢ liên tục.",
