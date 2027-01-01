@@ -453,6 +453,25 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.13",
+          "changes": [
+            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache, search, and category tabs",
+            "Total and per-module GitHub Releases download statistics, including APK, ZIP, and HTML assets",
+            "Module detail sheet with changelog, screenshot gallery with fullscreen preview, device info, and compatibility badge",
+            "Downloader with pause/resume/cancel, download queue, and streaming SHA-256 checksum verification",
+            "Installed-module detection with update badges plus device compatibility checks (Android, RAM, Shizuku, root)",
+            "Favorites, preset packs (Gaming Starter, Daily & Battery), and sorting (newest, most downloaded, name, size)",
+            "What's New feed, download history, and share via deep link lightrepo://module/<id> and site URL",
+            "Self-update banner plus 12-hour background update check with WorkManager (Wi-Fi only option) and FCM notifications showing the real app icon",
+            "Per-module FCM push notifications (English) with module name/version, real module icon, \"Download now\" (starts download) and \"View details\" actions, plus a Settings toggle",
+            "Per-module comments with Show/Hide collapsible section, nickname + comment form, live ntfy delivery, and automatic archiving to the site catalog",
+            "In-app language picker with 9 locales: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, and Malay",
+            "Catalog content translated automatically whenever a new module enters the catalog, with per-language offline cache",
+            "Real module icons loaded from the official catalog with automatic letter-badge fallback",
+            "Native dark neon cyan/violet Compose Material 3 interface (no HTML/WebView)"
+          ]
+        },
+        {
           "version": "v1.0.12",
           "changes": [
             "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache, search, and category tabs",
@@ -520,22 +539,6 @@
             "In-app language picker with 9 locales: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, and Malay",
             "Catalog content translated automatically whenever a new module enters the catalog, with per-language offline cache",
             "Real module icons loaded from the official catalog with automatic letter-badge fallback",
-            "Native dark neon cyan/violet Compose Material 3 interface (no HTML/WebView)"
-          ]
-        },
-        {
-          "version": "v1.0.8",
-          "changes": [
-            "Live module catalog synced from the official LIGHT Krusher Shizuku Repo catalog, with offline cache, search, and category tabs",
-            "Total and per-module GitHub Releases download statistics, including APK, ZIP, and HTML assets",
-            "Module detail sheet with changelog, screenshot gallery with fullscreen preview, device info, and compatibility badge",
-            "Downloader with pause/resume/cancel, download queue, and streaming SHA-256 checksum verification",
-            "Installed-module detection with update badges plus device compatibility checks (Android, RAM, Shizuku, root)",
-            "Favorites, preset packs (Gaming Starter, Daily & Battery), and sorting (newest, most downloaded, name, size)",
-            "What's New feed, download history, and share via deep link lightrepo://module/<id> and site URL",
-            "Self-update banner plus 12-hour background update check with WorkManager (Wi-Fi only option) and FCM notifications",
-            "In-app language picker with 9 locales: English, Indonesian, Vietnamese, Filipino, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Japanese, and Malay",
-            "Catalog content translated automatically whenever a new module enters the catalog, with per-language offline cache",
             "Native dark neon cyan/violet Compose Material 3 interface (no HTML/WebView)"
           ]
         }

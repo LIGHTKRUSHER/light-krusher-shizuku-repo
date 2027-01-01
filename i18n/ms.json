@@ -453,6 +453,25 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.13",
+          "changes": [
+            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
+            "Jumlah dan setiap modul GitHub Keluaran statistik muat turun, termasuk APK, ZIP dan aset HTML",
+            "Helaian butiran modul dengan log perubahan, galeri tangkapan skrin dengan pratonton skrin penuh, maklumat peranti dan lencana keserasian",
+            "Pemuat turun dengan jeda/sambung semula/batal, muat turun baris gilir dan penstriman pengesahan semak SHA-256",
+            "Pengesanan modul terpasang dengan lencana kemas kini serta semakan keserasian peranti (Android, RAM, Shizuku, root)",
+            "Kegemaran, pek pratetap (Gaming Pemula, Daily & Bateri) dan pengisihan (terbaru, paling banyak dimuat turun, nama, saiz)",
+            "Suapan Apa yang Baharu, muat turun sejarah dan kongsi melalui pautan dalam lightrepo://module/<id> dan URL tapak",
+            "Sepanduk kemas kini sendiri serta semakan kemas kini latar belakang 12 jam dengan WorkManager (pilihan Wi-Fi sahaja) dan pemberitahuan FCM yang menunjukkan ikon apl sebenar",
+            "Pemberitahuan tolak FCM setiap modul (Bahasa Inggeris) dengan nama/versi modul, ikon modul sebenar, tindakan \"Muat turun sekarang\" (mulakan muat turun) dan \"Lihat butiran\", serta togol Tetapan",
+            "Komen setiap modul dengan Tunjukkan/Sembunyikan bahagian boleh lipat, nama panggilan + borang ulasan, penghantaran ntfy langsung dan pengarkiban automatik ke katalog tapak",
+            "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
+            "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
+            "Ikon modul sebenar dimuatkan daripada katalog rasmi dengan sandaran lencana huruf automatik",
+            "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
+          ]
+        },
+        {
           "version": "v1.0.12",
           "changes": [
             "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
@@ -520,22 +539,6 @@
             "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
             "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
             "Ikon modul sebenar dimuatkan daripada katalog rasmi dengan sandaran lencana huruf automatik",
-            "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
-          ]
-        },
-        {
-          "version": "v1.0.8",
-          "changes": [
-            "Katalog modul langsung disegerakkan daripada katalog rasmi LIGHT Krusher Shizuku Repo, dengan cache luar talian, carian dan tab kategori",
-            "Jumlah dan setiap modul GitHub Keluaran statistik muat turun, termasuk APK, ZIP dan aset HTML",
-            "Helaian butiran modul dengan log perubahan, galeri tangkapan skrin dengan pratonton skrin penuh, maklumat peranti dan lencana keserasian",
-            "Pemuat turun dengan jeda/sambung semula/batal, muat turun baris gilir dan penstriman pengesahan semak SHA-256",
-            "Pengesanan modul terpasang dengan lencana kemas kini serta semakan keserasian peranti (Android, RAM, Shizuku, root)",
-            "Kegemaran, pek pratetap (Gaming Pemula, Daily & Bateri) dan pengisihan (terbaru, paling banyak dimuat turun, nama, saiz)",
-            "Suapan Apa yang Baharu, muat turun sejarah dan kongsi melalui pautan dalam lightrepo://module/<id> dan URL tapak",
-            "Sepanduk kemas kini sendiri ditambah semakan kemas kini latar belakang 12 jam dengan WorkManager (pilihan Wi-Fi sahaja) dan pemberitahuan FCM",
-            "Pemilih bahasa dalam apl dengan 9 tempat: Inggeris, Indonesia, Vietnam, Filipina, Cina Ringkas, Cina Tradisional, Portugis Brazil, Jepun dan Melayu",
-            "Kandungan katalog diterjemahkan secara automatik apabila modul baharu memasuki katalog, dengan cache luar talian setiap bahasa",
             "Antara muka Karang Bahan 3 neon gelap asli/ungu (tiada HTML/Paparan Web)"
           ]
         }

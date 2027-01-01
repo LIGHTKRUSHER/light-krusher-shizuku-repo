@@ -453,6 +453,25 @@
       ],
       "changelog": [
         {
+          "version": "v1.0.13",
+          "changes": [
+            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với các tab danh mục, tìm kiếm và bộ nhớ đệm ngoại tuyến",
+            "Tổng số và mỗi mô-đun GitHub Công bố số liệu thống kê tải xuống, bao gồm APK, ZIP và nội dung HTML",
+            "Bảng chi tiết mô-đun với nhật ký thay đổi, thư viện ảnh chụp màn hình với bản xem trước toàn màn hình, thông tin thiết bị và huy hiệu tương thích",
+            "Trình tải xuống có tính năng tạm dừng/tiếp tục/hủy, xếp hàng tải xuống và phát trực tuyến xác minh tổng kiểm tra SHA-256",
+            "Phát hiện mô-đun đã cài đặt với huy hiệu cập nhật cộng với kiểm tra khả năng tương thích của thiết bị (Android, RAM, Shizuku, root)",
+            "Mục yêu thích, gói cài sẵn (Gaming Starter, Daily & Pin) và sắp xếp (mới nhất, được tải xuống nhiều nhất, tên, kích thước)",
+            "Có gì mới Nguồn cấp dữ liệu mới, lịch sử tải xuống và chia sẻ qua liên kết sâu lightrepo://module/<id> và URL trang web",
+            "Biểu ngữ tự cập nhật cộng với kiểm tra cập nhật nền trong 12 giờ với WorkManager (tùy chọn chỉ Wi-Fi) và thông báo FCM hiển thị biểu tượng ứng dụng thực",
+            "Thông báo đẩy FCM trên mỗi mô-đun (tiếng Anh) với tên/phiên bản mô-đun, biểu tượng mô-đun thực, hành động \"Tải xuống ngay\" (bắt đầu tải xuống) và \"Xem chi tiết\", cùng với nút chuyển đổi Cài đặt",
+            "Nhận xét trên mỗi mô-đun với phần Hiển thị/Ẩn có thể thu gọn, biệt hiệu + biểu mẫu nhận xét, phân phối trực tiếp và lưu trữ tự động vào danh mục trang web",
+            "Bộ chọn ngôn ngữ trong ứng dụng với 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
+            "Nội dung danh mục được dịch tự động bất cứ khi nào có mô-đun mới vào danh mục, với bộ nhớ đệm ngoại tuyến cho mỗi ngôn ngữ",
+            "Các biểu tượng mô-đun thực được tải từ danh mục chính thức với tính năng dự phòng huy hiệu chữ cái tự động",
+            "Giao diện Compose Material 3 màu lục lam/tím neon đậm gốc (không có HTML/WebView)"
+          ]
+        },
+        {
           "version": "v1.0.12",
           "changes": [
             "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với các tab danh mục, tìm kiếm và bộ nhớ đệm ngoại tuyến",
@@ -520,22 +539,6 @@
             "Bộ chọn ngôn ngữ trong ứng dụng với 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
             "Nội dung danh mục được dịch tự động bất cứ khi nào có mô-đun mới vào danh mục, với bộ nhớ đệm ngoại tuyến cho mỗi ngôn ngữ",
             "Các biểu tượng mô-đun thực được tải từ danh mục chính thức với tính năng dự phòng huy hiệu chữ cái tự động",
-            "Giao diện Compose Material 3 màu lục lam/tím neon đậm gốc (không có HTML/WebView)"
-          ]
-        },
-        {
-          "version": "v1.0.8",
-          "changes": [
-            "Danh mục mô-đun trực tiếp được đồng bộ hóa từ danh mục LIGHT Krusher Shizuku Repo chính thức, với các tab danh mục, tìm kiếm và bộ nhớ đệm ngoại tuyến",
-            "Tổng số và mỗi mô-đun GitHub Công bố số liệu thống kê tải xuống, bao gồm APK, ZIP và nội dung HTML",
-            "Bảng chi tiết mô-đun với nhật ký thay đổi, thư viện ảnh chụp màn hình với bản xem trước toàn màn hình, thông tin thiết bị và huy hiệu tương thích",
-            "Trình tải xuống có tính năng tạm dừng/tiếp tục/hủy, xếp hàng tải xuống và phát trực tuyến xác minh tổng kiểm tra SHA-256",
-            "Phát hiện mô-đun đã cài đặt với huy hiệu cập nhật cộng với kiểm tra khả năng tương thích của thiết bị (Android, RAM, Shizuku, root)",
-            "Mục yêu thích, gói cài sẵn (Gaming Starter, Daily & Pin) và sắp xếp (mới nhất, được tải xuống nhiều nhất, tên, kích thước)",
-            "Có gì mới Nguồn cấp dữ liệu mới, lịch sử tải xuống và chia sẻ qua liên kết sâu lightrepo://module/<id> và URL trang web",
-            "Biểu ngữ tự cập nhật cộng với kiểm tra cập nhật nền trong 12 giờ với WorkManager (tùy chọn chỉ Wi-Fi) và thông báo FCM",
-            "Bộ chọn ngôn ngữ trong ứng dụng với 9 ngôn ngữ: tiếng Anh, tiếng Indonesia, tiếng Việt, tiếng Philipin, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Bồ Đào Nha Brazil, tiếng Nhật và tiếng Mã Lai",
-            "Nội dung danh mục được dịch tự động bất cứ khi nào có mô-đun mới vào danh mục, với bộ nhớ đệm ngoại tuyến cho mỗi ngôn ngữ",
             "Giao diện Compose Material 3 màu lục lam/tím neon đậm gốc (không có HTML/WebView)"
           ]
         }
